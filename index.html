@@ -198,7 +198,7 @@
   <button id="backBtn" title="返回首页" style="display:none">‹ 首页</button>
   <div class="hgroup">
     <h1 id="hdTitle">📰 你的 AI 日报</h1>
-    <p id="hdSub">2026年11月27日 周五<br>你的私人 AI / 市场 / 趋势仪表盘</p>
+    <p id="hdSub">2026年11月30日 周一<br>你的私人 AI / 市场 / 趋势仪表盘</p>
   </div>
   <button id="fsBtn" title="全屏">⛶</button>
   <button id="themeBtn" title="切换主页风格">☀️ 浅色</button>
@@ -390,14 +390,14 @@
 
   <!-- 今日 60 秒：每天最值得看的 3-5 条，每条一句话 + 为什么值得看 + 跳对应模块（每日自动化更新本页） -->
   <div class="page" id="p-60s">
-<div class="section-title">11月27日 · 预计阅读 1 分钟</div>
+<div class="section-title">11月30日 · 预计阅读 1 分钟</div>
 
     <div class="card">
-      <div class="srow" data-go="p-ai"><b>01</b><div class="stx"><p>OpenAI 证明矩阵乘法指数恰好 9/4：57 年悬案画上终点，比黎曼猜想更"干净"</p><span>为什么值得看：AI 攻克的不只是难题，是给全行业算力画了条"理论天花板"</span><em>→ AI 日报</em></div><i>›</i></div>
-      <div class="srow" data-go="p-mkt"><b>02</b><div class="stx"><p>A股缩量十字星：三大指数几乎平收、3642 只个股下跌；美方拟对华关税升至 20%</p><span>为什么值得看：指数稳、个股弱，缩量市里"护盘的银行"和"跌的题材股"是两个世界</span><em>→ 行情</em></div><i>›</i></div>
-      <div class="srow" data-go="p-tv"><b>03</b><div class="stx"><p>三部门印发《新一代通信网建设实施方案》：2030 年建成，适时启动 6G</p><span>为什么值得看：6G、低轨卫星互联网进入国家时间表，这是未来五年的政策底座</span><em>→ 新闻联播速览</em></div><i>›</i></div>
-      <div class="srow" data-go="p-geo"><b>04</b><div class="stx"><p>胡塞袭击沙特吉赞炼油厂、两艘油轮霍尔木兹触雷起火，油价三连涨</p><span>为什么值得看：能源通道风险升级直接写进加油站价格；今晚 OPEC+ 周日还要议产量</span><em>→ 地缘热点</em></div><i>›</i></div>
-      <div class="srow" data-go="p-myth"><b>05</b><div class="stx"><p>"板蓝根、维C 能防流感"是谣言：真正管用的还是流感疫苗和勤洗手</p><span>为什么值得看：流感中等流行季，一句话帮家里长辈省下囤药钱</span><em>→ 每日一问</em></div><i>›</i></div>
+      <div class="srow" data-go="p-mkt"><b>01</b><div class="stx"><p>国常会点火：沪指单日 +3.73%、创业板 +11.61%，成交重返 2 万亿；今日两融降杠杆落地</p><span>为什么值得看：政策底已现，今天早盘科技续强是第一个"接不接得住"的验证</span><em>→ 行情</em></div><i>›</i></div>
+      <div class="srow" data-go="p-ai"><b>02</b><div class="stx"><p>中国电信用 8192 张昇腾训出 285B 开源模型，32 页训练手册全公开</p><span>为什么值得看：国产算力从"跑通"走向"给图纸"，讨论焦点变成怎么高效训</span><em>→ AI 日报</em></div><i>›</i></div>
+      <div class="srow" data-go="p-cal"><b>03</b><div class="stx"><p>本周两只靴子：12/1 黄仁勋国会质询、12/4 非农，12 月加息已定价 99%</p><span>为什么值得看：真正能掀波动的是措辞——非农强弱与出口管制表态</span><em>→ 财经日历</em></div><i>›</i></div>
+      <div class="srow" data-go="p-geo"><b>04</b><div class="stx"><p>泽连斯基首次愿"沿接触线停火"；霍尔木兹单日第三艘油轮触雷</p><span>为什么值得看：一个松动、一个强硬，谈判桌上的人事与海峡数据比表态诚实</span><em>→ 地缘热点</em></div><i>›</i></div>
+      <div class="srow" data-go="p-myth"><b>05</b><div class="stx"><p>"手机放枕边辐射致癌"是谣言：非电离辐射伤不了细胞，世卫多年未证致癌</p><span>为什么值得看：一句话帮家里长辈放下焦虑，真正该改的是睡前刷手机</span><em>→ 每日一问</em></div><i>›</i></div>
     </div>
   </div>
 
@@ -405,254 +405,244 @@
 
   <!-- AI 日报 -->
   <div class="page" id="p-ai">
-<div class="section-title">数据截至 11月27日 · 国内要闻 + 海外一手源</div>
+<div class="section-title">数据截至 11月30日 · 国内要闻 + 海外一手源</div>
 
     <div class="card">
-      <span class="tag hot">🧠 AI 数学浪潮</span>
-      <h3>OpenAI 证明矩阵乘法指数恰好 9/4：1969 年悬案的"最终速度极限"被画出来了</h3>
-      <p>11 月 24 日 OpenAI 发布预印论文：矩阵乘法指数 ω <b>恰好等于 9/4（2.25）</b>——不仅给出上界，还给出匹配的下界，证明"任何方法都不可能更快"。这个自 1969 年斯特拉森算法以来悬置 57 年的问题终于定论（此前最好纪录 2.3712，学界一度普遍猜 ω=2）。同批还发布了 VP≠VNP 分离、傅里叶变换下界等成果，全部附 Lean 形式化验证。</p>
-      <ul><li><b>为什么下界更震撼</b>：上界是"找到了更快算法"，下界是"证明了没人能更快"——后者此前几乎一无所知</li><li><b>Google 跟进</b>：11 月 25 日 Gemini 4 研究智能体也发布六篇论文（整数分解、离散对数、图论等）</li><li><b>对现实的影响</b>：手机电脑不会立刻变快——极限算法要到超大规模矩阵才划算，但它给芯片、算法设计画出了终点线</li></ul>
-      <div class="ai"><b>💡 为什么值得看：</b>每个 AI 模型都靠矩阵乘法干活，"它最快能多快"是全行业的地基问题。理论计算机科学家 Scott Aaronson 感慨"从未想过有生之年能看到"，HN 讨论 1981 分。<b>判断这类新闻认准一条：有没有 Lean 机器验证</b>——这次有。</div>
-      <a class="src" href="https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf">🔗 来源：OpenAI math 仓库（ω=9/4 预印论文）· 11月24日</a><br>
-      <a class="src" href="https://scottaaronson.blog/?p=10379">🔗 来源：Scott Aaronson 博客（The magnitude of what's happening）· 11月25日</a>
+      <span class="tag hot">🇨🇳 国产算力</span>
+      <h3>8192 张昇腾训出 285B 开源大模型：中国电信 Xing4.1-Preview 把 32 页训练手册一起公开</h3>
+      <p>中国电信开源千亿参数模型 <b>Xing4.1-Preview</b>：MoE 架构、总参数 2850 亿、单 token 激活 170 亿、原生支持百万 token 上下文，全程用 <b>8192 张昇腾 910C + 昇思 MindSpore</b> 训练完成。团队同步放出 32 页技术报告，把架构选型、八千卡集群方案与 Agent 后训练方法悉数公开，权重、API 与 PyTorch 格式一并开放。</p>
+      <ul><li><b>跑分</b>：SuperCLUE 11 月榜智能体场景 96.2 分、代码场景 73.3 分，均为第三</li><li><b>为谁设计</b>：主打代码编程与长程 Agent 任务，"宽浅化"网络把 45 层专家加宽以喂饱昇腾矩阵算力，训练吞吐提升约 10%</li></ul>
+      <div class="ai"><b>💡 为什么值得看：</b>以往"国产算力训大模型"只有一句"成功跑通"，这次<b>连图纸带施工过程一起交出来</b>——把行业讨论从"能不能训"推向"怎么高效训"。对想搭国产集群的团队，这份手册比榜单排名更值钱。</div>
+      <a class="src" href="https://tech.ifeng.com/c/8yQcadH6kIQ">🔗 来源：凤凰网科技（Xing4.1 开源与 32 页技术报告）· 11月30日</a><br>
+      <a class="src" href="https://news.qq.com/rain/a/20261130A01MC900">🔗 来源：腾讯新闻（8192 张昇腾训出 285B 大模型）· 11月30日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">🚗 车载智能体</span>
-      <h3>蔚来发布 NOMI Intelligence 4.0：大模型接管整车决策，可调用约 3000 项原子能力</h3>
-      <p>11 月 25 日蔚来创新科技日发布 NOMI 4.0：不再是"听指令、做动作"的静态规则，改由大模型承担任务决策，结合实时车况调用车辆功能并持续调整。<b>AgentLoop 智能体循环</b>维护任务目标、信息不足会追问，ToolHub 管理约 3000 项原子能力；全双工对话端到端响应 1 秒内。搭载 4.0 的首个版本"Cedar 雪松 2.0.0"将于 12 月初提交备案、通过后陆续推送。</p>
-      <div class="ai"><b>💡 为什么值得看：</b>这是"智能体"概念第一次被整车厂做成系统级架构——<b>座舱从"语音助手"变成"能自己把事办成的代办员"</b>。推送节奏写明了时间表（12 月备案、2027Q2 覆盖更多系统），不是期货发布会。</div>
-      <a class="src" href="https://original.ifeng.com/c/8yL5KTIrOnL">🔗 来源：凤凰网科技（NOMI Intelligence 4.0 技术细节）· 11月25日</a>
+      <span class="tag hot">🎨 图像生成</span>
+      <h3>阿里发布 Wan2.7-Image：图像生成与编辑统一模型，能一页 A4 纸渲染表格公式</h3>
+      <p>11 月 29 日阿里大模型团队在云百炼上线 <b>Wan2.7-Image</b> API，万相官网同步开放体验。新模型在人像定制、色彩控制和长文本渲染上升级：可用提示词精准控制骨相、眼形等五官做虚拟角色定制；可提取参考图颜色占比复刻大师配色；支持 <b>12 种语言</b>，最高可渲染一页 A4 纸大小的复杂文字、表格或公式，达到印刷级质量。</p>
+      <div class="ai"><b>💡 为什么值得看：</b>AI 生图长期卡在"字写不对"，这次把长文本渲染做到印刷级，<b>海报、课件配图、带字的表情包都能直接出</b>。普通用户去万相官网就能试，不用装任何东西。</div>
+      <a class="src" href="https://www.163.com/dy/article/LCVPIVR7051480KF.html">🔗 来源：前瞻全球产业早报（阿里 Wan2.7-Image）· 11月30日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">📜 数据新规</span>
-      <h3>国家数据局就 AI 数据规则公开征求意见：鼓励"为数据付费"，采集生成、衍生数据可合规用于 AI 训练推理</h3>
-      <p>国家数据局综合司 11 月 26 日前就《关于完善数据规则 赋能人工智能创新发展的若干意见》公开征求意见：支持<b>采集生成数据、衍生数据、协议取得数据</b>依法合规用于 AI 训练和推理，明确"鼓励为数据付费"的定价导向——这是给"AI 到底能不能用网络数据训练"之争的官方回应框架。</p>
-      <div class="ai"><b>💡 为什么值得看：</b>版权纠纷是 AI 行业最大的悬而未决项之一。征求意见稿把"合规使用"与"付费机制"绑在一起，<b>内容创作者未来可能多一条"数据授权收入"的路</b>；意见征集期内，普通人和创作者都能提意见。</div>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzAxMzkxNTU5OQ==&mid=2247488533&idx=1&sn=ba02312b72c206131ecc4f5cdeeae760&chksm=9aa61f42925521bdcd2d961b52730825bcd1644121335571f6bb2364e629b8fbaf56cb5c0e8e#rd">🔗 来源：A股盘前纪要（数据规则征求意见要点）· 11月27日</a>
+      <span class="tag hot">🧊 3D 生成</span>
+      <h3>腾讯混元发布 Hy3D 3.6：最高 200 万面水密网格 + 8K 贴图，游戏影视 3D 打印都能用</h3>
+      <p>11 月 29 日腾讯混元推出新一代 3D 生成模型 <b>Hy3D 3.6</b>，围绕高模几何与 PBR 材质贴图升级，最高支持 <b>200 万面水密网格与 8K 高清贴图</b>，适用于游戏、影视数字资产和 3D 打印等场景。已上线腾讯云 Token Hub 开放 API，腾讯 AI 创意智能体 Miora、游戏资产生成平台 LAP、影视 AI 平台 WorkRally 等已接入。</p>
+      <div class="ai"><b>💡 为什么值得看：</b>3D 生成的痛点一直是"能看不能用"——面数低、贴图糊、模型不封闭没法打印。3.6 把这几项补齐，<b>意味着 AI 出的模型开始能进真实生产流程</b>，而不只是展示。</div>
+      <a class="src" href="https://www.163.com/dy/article/LCVPIVR7051480KF.html">🔗 来源：前瞻全球产业早报（腾讯混元 Hy3D 3.6）· 11月30日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">🧬 脑机接口</span>
-      <h3>Neuralink 获 FDA 渐冻症患者植入式脑机接口关键临床试验许可：美国首个 BCI 关键性临床审批</h3>
-      <p>马斯克旗下 Neuralink 获美国 FDA 批准，针对渐冻症（ALS）患者的植入式脑机接口进入关键临床试验——这是美国<b>首个植入式 BCI 关键性临床审批</b>，技术从"演示"阶段进入"可商业化验证"阶段。</p>
-      <div class="ai"><b>💡 为什么值得看：</b>渐冻症患者最急需的是"用意念打字、说话"的替代通道，关键临床获批意味着<b>距离拿证上市的路径已经打开</b>。国内脑机接口（NEO 等）也在加速，这个赛道明年会反复出现在新闻里。</div>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=Mzk3NTQwOTE5NQ==&mid=2247485534&idx=1&sn=7b248c867a86d24d2684ba0d2284c4c5ec647703db678c0e809b624d0fc0891#rd">🔗 来源：2026年11月27日A股盘前分析（Neuralink FDA 许可）· 11月27日</a>
+      <span class="tag hot">🗣️ 语音助手</span>
+      <h3>腾讯今日 10 点发布 AI 原生语音助手 Chatterfly：主打"动口不动手"写邮件、AI 编程</h3>
+      <p>据腾讯云消息，腾讯于 <b>11 月 30 日上午 10 点</b>发布 AI 原生语音助手 <b>Chatterfly</b>，主打"动口不动手"完成写邮件、AI 编程等任务，是腾讯在 AI 原生语音交互场景的重要布局。</p>
+      <div class="ai"><b>💡 为什么值得看：</b>把大模型塞进"说话就能干活"的入口，是各家都在抢的下一个交互形态。<b>真正的看点不是又多一个助手，而是它能不能把"说一句话 → 事办完"这条链路跑顺</b>——发布当天先看实测反馈，别只看发布会。</div>
+      <a class="src" href="https://www.163.com/dy/article/LCVPIVR7051480KF.html">🔗 来源：前瞻全球产业早报（腾讯 Chatterfly 发布预告）· 11月30日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">⚡ 算力政策</span>
-      <h3>广东算力"十五五"规划：2028 年智算规模突破 1000 EFlops，算力中心优先用国产芯片</h3>
-      <p>广东省政务服务和数据管理局会同省发改委印发《广东省算力发展"十五五"规划》：到 2028 年智算规模突破 <b>1000 EFlops（FP16）</b>、全省数据中心绿电使用占比超 80%；<b>鼓励算力中心优先使用国产算力芯片</b>，推进 CANN 生态与昇腾算子库建设，布局空天地海一体组网与 6G 协同。</p>
-      <div class="ai"><b>💡 为什么值得看：</b>三个部委的《新一代通信网方案》定了国家时间表，广东这个经济大省直接把"优先国产芯片"写进省规划——<b>国产算力从"能用"走向"排产优先"</b>，这是产业订单层面的确定性变化。</div>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzAwMDgyNDk3OA==&mid=2247484643&idx=1&sn=d7e421d59f42b53c4e46bb586f4f67e6&chksm=9b271bdc954a810277e954e47e1da543a9092385bcd5e084d144dad4b0b34df9e2e532a4d3d2#rd">🔗 来源：11月27日盘前纪要（广东算力十五五规划）· 11月27日</a>
+      <span class="tag hot">🤖 具身智能</span>
+      <h3>优必选发布 Walker S3：端侧算力提升 5-6 倍，关键零部件国产化率超 93%</h3>
+      <p>11 月 29 日优必选发布新一代工业人形机器人 <b>Walker S3</b>：身高 1.74 米、重 59.3 公斤、全身 51 个自由度，端侧芯片算力达 <b>2070 TOPS</b>（较上一代提升 5-6 倍），搭载全球首个工业人形机器人纯视觉空间智能方案。融合 VLA 大模型与群脑网络 3.0，支持零代码部署，单次作业最长 8 小时、支持不断电换电；关键零部件国产化率超 93%。</p>
+      <div class="ai"><b>💡 为什么值得看：</b>人形机器人正从"表演后空翻"转向"进厂干活"——<b>零代码部署 + 8 小时续航 + 换电，全是工厂在意的指标</b>。同日三星也宣布 2028 年起在半导体产线投入机器人，这条赛道的商业化拐点正在靠近。</div>
+      <a class="src" href="https://www.163.com/dy/article/LCVPIVR7051480KF.html">🔗 来源：前瞻全球产业早报（优必选 Walker S3）· 11月30日</a>
     </div>
 
     <div class="section-title">🌍 海外一手源 · Hacker News 等英文源编译</div>
 
     <div class="card">
-      <span class="tag hot">🔐 安全事件</span>
-      <h3>1Password 披露 11 月安全事件：员工设备被入侵后试图访问客户保险库（HN 1631 分）</h3>
-      <ul><li><b>事件经过</b>：一名开发人员的设备被入侵，攻击者利用该设备尝试访问内部客户支持系统与客户保险库（vaults），1Password 确认了这次未遂访问并已控制事态</li><li><b>官方定调</b>：声明称核心密码学设计与零知识架构未被绕过，保险库数据本身受到加密保护；公司已联系可能受影响的客户并同步执法部门</li><li><b>公开动机</b>：1Password 强调"主动公开"是这次披露的原则——在细节调查清楚前先告知用户，而不是等结论</li></ul>
-      <div class="ai"><b>💡 为什么值得看：</b>HN 上 1631 分说明社区高度关注。关键结论是<b>"设备被入侵 ≠ 保险库被破解"</b>：零知识加密挡住了最坏结果。用密码管理器的人真正该做的是开好双重验证、管好工作设备——攻击者已经开始从"破解算法"转向"偷人的终端"。</div>
-      <a class="src" href="https://1password.com/blog/update-on-nov-2026-security-incident">🔗 来源：1Password 官方博客 / Hacker News · 11月27日</a>
+      <span class="tag hot">🔑 数据泄露</span>
+      <h3>近 20 亿组凭据暴露在公开数据库：VPN 研究机构警告（HN 196 分）</h3>
+      <ul><li><b>发现</b>：ExpressVPN 研究团队披露一个可公开访问的数据库，内含接近 <b>20 亿组（2 billion）登录凭据</b>，规模在近年泄露事件中属顶级</li><li><b>提醒</b>：这类"凭据填充"数据库把历次泄露的账号密码汇总，攻击者拿它去撞库——一个网站泄露，可能连累你在其他网站用同一密码的账号</li></ul>
+      <div class="ai"><b>💡 为什么值得看：</b>这条对普通人的动作很具体：<b>不同网站别用同一个密码，重要账号（邮箱、支付）务必开双重验证</b>。密码管理器 + 双重验证，是抵御这类撞库最省心的两件事。</div>
+      <a class="src" href="https://www.expressvpn.com/research/2billion-credentials-exposed">🔗 来源：ExpressVPN Research / Hacker News · 11月30日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">💰 成本转向</span>
-      <h3>OpenAI 进入"成本管控模式"：Sora 免费额度收紧、推理预算全面设限（HN 261 分）</h3>
-      <ul><li><b>现象</b>：多名用户发现 Sora 视频生成的免费额度明显收紧，部分 API 功能的速率限制同步变严；OpenAI 内部将当前阶段称为"cost control mode"</li><li><b>背景</b>：推理算力成本持续高企，OpenAI 正在从"不惜代价抢用户"转向"每条请求都要算账"的阶段，免费产品与付费订阅的边界重新划线</li><li><b>行业信号</b>：前沿实验室的竞争焦点从"能力演示"转向"单位 token 成本"，中小模型 + 蒸馏 + 端侧的性价比路线获得更多空间</li></ul>
-      <div class="ai"><b>💡 为什么值得看：</b>当行业老大开始抠成本，说明<b>烧钱换增长的窗口在收窄</b>。对普通用户的影响很直接：免费 AI 产品的额度会越来越"金贵"；对从业者的信号是：会做成本优化的工程师，比会堆参数的更值钱。</div>
-      <a class="src" href="https://micjm.com/blog/openai-is-in-cost-control-mode/">🔗 来源：micjm.com / Hacker News · 11月27日</a>
+      <span class="tag hot">💻 Agent 成本</span>
+      <h3>Google Antigravity 的 "custom-agent" 模式：每个 token 消耗 4 倍配额（HN 606 分）</h3>
+      <ul><li><b>问题</b>：开发者在 GitHub 提 issue 反映，Antigravity CLI 使用 "custom-agent" 模式时，<b>同样的 token 被计入 4 倍配额</b>，引发社区对计费透明度的质疑</li><li><b>讨论</b>：HN 上 606 分、近 300 条评论，焦点集中在"AI 编码工具的隐藏成本"——企业用 Agent 干活，账单结构远比看到的复杂</li></ul>
+      <div class="ai"><b>💡 为什么值得看：</b>用 AI 编码助手的人越来越多，<b>"看起来免费/便宜"和"实际消耗多少配额"是两回事</b>。这条提醒所有人：用这类工具前看清计费口径，团队采购时更要算真实成本。</div>
+      <a class="src" href="https://github.com/google-antigravity/antigravity-cli/issues/1890">🔗 来源：GitHub issue / Hacker News · 11月30日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">🤖 Agent 治理</span>
-      <h3>DeepMind 让 AI Agent 参与分配自家 Gemini 实验算力：实验室把调度权交给模型（HN 11 分）</h3>
-      <ul><li><b>做法</b>：DeepMind 的内部 Agent 系统现在可以<b>控制一部分用于 Gemini 实验的算力资源</b>，包括决定实验队列、调度与资源回收</li><li><b>理由</b>：实验规模大到人工排期成为瓶颈，让 Agent 依据实验价值动态分配 GPU，可提高利用率并加快迭代</li><li><b>边界</b>：仅限实验性算力，训练核心大模型的资源仍由人工优先级控制</li></ul>
-      <div class="ai"><b>💡 为什么值得看：</b>"AI 管理 AI 的资源"从演示走向了生产环境。这是 Agent 从"替人干活"到<b>"替人做调度决策"</b>的标志性一步——下一个人力被 Agent 重塑的岗位，可能不是打字员，而是资源规划师。</div>
-      <a class="src" href="https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments/">🔗 来源：The Decoder / Hacker News · 11月27日</a>
+      <span class="tag hot">🔬 数学突破</span>
+      <h3>Anthropic 据报在理论密码分析取得重大突破（HN 218 分）</h3>
+      <ul><li><b>消息</b>：研究者 Andrew Curran 在社交平台披露 Anthropic 在<b>理论密码分析</b>方向取得重大突破，HN 讨论 218 分、150 余条评论</li><li><b>边界</b>：目前为研究者转述、尚无完整论文与同行评审，讨论区也在等待官方细节；按"未证实"处理，关注后续一手发布</li></ul>
+      <div class="ai"><b>💡 为什么值得看：</b>继矩阵乘法指数、黎曼猜想之后，AI 在"纯数学/理论计算机"领域的动作越来越密集。<b>判断这类消息认准一条：有没有正式论文与可验证细节</b>——在论文出来前，把它当"值得跟踪的线索"而非"已成立的结论"。</div>
+      <a class="src" href="https://news.ycombinator.com/item?id=50691466">🔗 来源：Hacker News 讨论帖 · 11月30日</a>
     </div>
   </div>
 
 
 <!-- 行情 -->
   <div class="page" id="p-mkt">
-<div class="section-title">11月27日 · A股缩量震荡指数护盘 · 美股深V后感恩节休市、明日半日市</div>
+<div class="section-title">11月30日 · 周五国常会引爆大反攻 · 今日两融降杠杆落地、早盘科技续强</div>
 
     <div class="card">
-      <span class="tag hot">📊 11月26日收盘</span>
-      <h3>缩量十字星：沪指 +0.01% 守住 3476，成交 1.32 万亿缩量 657 亿，银行股集体创历史新高</h3>
+      <span class="tag hot">📊 11月27日收盘</span>
+      <h3>国常会点燃"924 级"大反攻：沪指 +3.73% 重回 3600，创业板 +11.61%，成交重返 2 万亿</h3>
       <div class="quote">
         <div class="name">上证指数<small>000001.SH</small></div>
-        <div class="px"><b class="up">3476.88</b><span class="up">+0.01%</span></div>
+        <div class="px"><b class="up">3606.49</b><span class="up">+3.73%</span></div>
       </div>
       <div class="quote">
         <div class="name">深证成指<small>399001.SZ</small></div>
-        <div class="px"><b class="down">10084.04</b><span class="down">-0.02%</span></div>
+        <div class="px"><b class="up">10814.02</b><span class="up">+7.24%</span></div>
       </div>
       <div class="quote">
         <div class="name">创业板指<small>399006.SZ</small></div>
-        <div class="px"><b class="up">2189.82</b><span class="up">+0.29%</span></div>
+        <div class="px"><b class="up">2443.96</b><span class="up">+11.61%</span></div>
       </div>
-      <ul><li><b>量能</b>：两市成交 <b>1.32 万亿元</b>，较前日缩量 657 亿；<b>1766 只涨、3640 只跌</b>——指数翻红靠尾盘资金承接，多数个股仍绿，典型"指数护盘、个股杀跌"</li><li><b>涨的方向</b>：银行股集体创历史新高（南京、成都、交通、中信、江苏银行）；PCB 与先进封装接棒算力链反弹，金百泽、金禄电子涨超 15%、盛合晶微涨超 18%；石油、黄金股走强</li><li><b>跌的方向</b>：猪肉、医药继续挨打（华兰疫苗、金迪克跌）；机器人执行器、创新药走弱，高位题材筹码继续松动</li><li><b>资金</b>：融资余额 21142.85 亿元、单日净偿还 207 亿——杠杆资金继续撤离高位赛道，但算力硬件融资出现结构性回流；通信行业主力净流入超 41 亿居首</li></ul>
-      <div class="ai"><b>🎯 一句话解读：</b>缩量十字星说明<b>抛压来自买盘缺席、不是恐慌出尽</b>，市场在等两个确定性事件：11月30日融资保证金降至80%正式落地、周末OPEC+会议。<b>涨跌家数没回暖之前，反弹只能当磨底看</b>，放量到1.4万亿以上再谈加仓。</div>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzI1NjQ1MDMxNg==&mid=2247494761&idx=1&sn=0fa177e20f2edb7d4bb8a2b15a2902cc&chksm=eb8009945eaf3bb642a72be11386967e0d842fb1ff26a23dff7791d8e63932856f09a97e3269#rd">🔗 来源：德焱投资·每日资讯（A股缩量震荡分化）· 11月27日</a><br>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzY4NjUyNTc5NA==&mid=2247483693&idx=1&sn=696d92b9cd723cf9202662157f1e433f&chksm=f258efab83083342094dbc9acd23edfae384cc28acf8d21b3987eff365dec48499db11839be2#rd">🔗 来源：科技财经晚报（A股缩量翻红守住3476点）· 11月26日</a>
+      <ul><li><b>量能</b>：沪深京三市成交 <b>2.02 万亿元</b>，较前日放量 6824 亿、时隔近三周重返 2 万亿；超 5300 只个股上涨、逾 400 股涨停</li><li><b>涨的方向</b>：科创 50 涨 15.07%、北证 50 涨 13.20%；半导体设备批量 20cm、CPO 与先进封装领涨，硬科技获得资金力捧</li><li><b>跌的方向</b>：银行、煤炭、电信等高股息红利板块逆势下挫——资金明显从"防守"切向"进攻"</li><li><b>催化</b>：11 月 27 日国常会首次明确"资本市场事关经济发展大局"，提出优化中央汇金类"平准基金"功能、提供充足流动性保障</li></ul>
+      <div class="ai"><b>🎯 一句话解读：</b>这是政策直接点火的行情，力度堪比 2024 年"9·24"启动之初。<b>但一天暴涨 3.73% 后，接下来看的是"能不能接住"——今日两融降杠杆落地 + 早盘科技续强是第一个验证</b>，量能守住 2 万亿才算接力成功。</div>
+      <a class="src" href="https://news.qq.com/rain/a/20261128A04NEF00">🔗 来源：陆家嘴财经早餐（11月27日 A股大反攻全景）· 11月28日</a><br>
+      <a class="src" href="https://hznews.hangzhou.com.cn/jingji/content/2026-11/28/content_9377808.htm">🔗 来源：杭州网（A股三大指数井喷、国常会利好）· 11月28日</a>
     </div>
 
     <div class="card">
       <span class="tag hot">🇺🇸 隔夜美股</span>
-      <h3>万亿美元深 V：纳指盘中跌 4.6% 收盘只跌 0.62%，英伟达一夜蒸发近 9800 亿元市值</h3>
-      <ul><li><b>收盘</b>：道指 <b>50182.95（+0.33%）</b>（盘中一度跌超 1100 点）；标普 <b>7182.78（-0.25%）</b>（盘中 -3.2%）；纳指 <b>23585.80（-0.62%）</b>（盘中 -4.6%）——纳指100一度触及技术性熊市后收复四分之三失地</li><li><b>焦点股</b>：英伟达 <b>-3.91% 报 149.30 美元</b>，市值一夜蒸发约 1468 亿美元（近 9800 亿元人民币）；标普将英伟达列入"信用观察负面"，AI 链 CDS 创纪录新高</li><li><b>分化</b>：Meta +3.40%、苹果 +0.43%，谷歌 -2.13%、亚马逊 -3.12%；中概金龙逆势 +1.87%——理想 +11%、蔚来 +4%、BOSS直聘 +12.6%</li><li><b>休市安排</b>：11月26日感恩节美股全天休市；<b>周五黑五仅交易半天，美东 13:00 收盘（北京时间周六凌晨 2:00）</b>，流动性下降容易异动</li></ul>
-      <div class="ai"><b>🎯 一句话解读：</b>盘中崩 4.6%、收盘只跌 0.6%，这个"深 V"说明<b>恐慌盘被接走了，但 AI 估值的重估没结束</b>——信用端（CDS、负面观察）先于盈利端报警。半日市波动会被放大，周一亚太开盘前先把仓位控制好。</div>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzI1NjQ1MDMxNg==&mid=2247494761&idx=1&sn=0fa177e20f2edb7d4bb8a2b15a2902cc&chksm=eb8009945eaf3bb642a72be11386967e0d842fb1ff26a23dff7791d8e63932856f09a97e3269#rd">🔗 来源：德焱投资·每日资讯（美股感恩节休市安排）· 11月27日</a><br>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzcxMDQzNTAyMg==&mid=2247484091&idx=1&sn=3c694d9fa5589887ec9d180978149e9a&chksm=f41e19d91e6769b62b43fec75206763e62bbe619f384534ff1bea17fadf53d721400a6d94e58#rd">🔗 来源：每日消息早报（美股万亿级深V全记录）· 11月26日</a>
+      <h3>AI 交易反弹周线收官：纳指 +2.31%、费半 +4.69%，存储股闪迪暴涨近 16%</h3>
+      <ul><li><b>收盘</b>：道指 <b>50774.94（+1.18%）</b>；标普 <b>7297.49（+1.60%）</b>；纳指 <b>24129.50（+2.31%）</b>——感恩节后仅半日交易，尾盘快速拉升</li><li><b>全周</b>：道指累涨 5.46%（2022 年 10 月来最大单周）、标普 +5.60%、纳指 +6.68%（7 个月来最大单周）</li><li><b>结构变了</b>：存储与光通信领涨——闪迪 +15.96%、美光 +8.7%、SK 海力士 +7.5%、Coherent +14%；而英伟达仅 +0.80%，Anthropic +近 11%（上市来最大单日）</li><li><b>焦点</b>：黄仁勋 12 月 1 日、3 日分别接受众议院闭门质询与参议院公开听证；CME 定价 12 月加息概率超 99%</li></ul>
+      <div class="ai"><b>🎯 一句话解读：</b>钱正从"算力芯片单点"流向<b>"存储 + 光通信 + 应用"</b>——A 股今日涨的存储、光模块、先进封装正好对得上这条链，是产业共振不是情绪跟风。但英伟达只涨 0.8% 说明治理与出口管制的阴影仍在。</div>
+      <a class="src" href="https://news.qq.com/rain/a/20261128A04C9000">🔗 来源：中新经纬（美股收盘三大指数齐涨）· 11月28日</a><br>
+      <a class="src" href="https://www.stcn.com/article/detail/4358134.html">🔗 来源：证券时报（VIX 跳水、存储光通信领涨）· 11月28日</a>
     </div>
 
     <div class="card">
       <span class="tag hot">🔭 今日看点</span>
-      <h3>核心 PCE 3.3% 创三年新高、12 月加息 97% 定价：黑五半日市 + 氢氧化锂期权挂牌</h3>
-      <ul><li><b>海外</b>：黑五半日市（美东 13:00 收盘）；10月核心 PCE <b>3.3%</b> 高于预期、创 2023年11月以来最高，CME 定价 12月8-9日加息 25bp 概率约 97%；韩国央行已加息 25bp 至 3.25%</li><li><b>商品</b>：WTI 84.92、布伦特 91.69 美元三连涨（三日累涨 8.1%）；广期所氢氧化锂期权今日挂牌；OPEC+ 周日开会、或维持产量目标至 2027 年一季度</li><li><b>下周日历</b>：11/30 融资保证金比例降至 80% 正式实施 + 11月PMI；12/3 黄仁勋出席参议院出口管制听证；12/8-9 FOMC 议息（带点阵图）；12/15 Anthropic 上市满月、首批限售解禁</li><li><b>机构观点</b>：高盛将 2027 年底金价目标下调至 4650 美元、摩根大通 4600——加息周期重启下黄金从"避险资产"变回"利率敏感资产"</li></ul>
-      <div class="ai"><b>🎯 一句话解读：</b>12月加息本身已被定价，<b>真正没定价的是 12月8日声明里对 2027 年利率路径的表述</b>——如果暗示明年还要加两三次，纳指那次 5% 的深跌就会重演。半日市 + 解禁周，波动窗口就在下周。</div>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzkzNDI1NTcyNQ==&mid=2247488996&idx=1&sn=b87f4aa055e34f06767e5b472460a27e&chksm=c3429e47d673ff78a7b24e1502d2672e6ec94a8e38ad24bee4758d7934737820604e73eed2e4#rd">🔗 来源：盘前纪要（核心PCE 3.3%与12月加息定价）· 11月26日</a><br>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzI1NjQ1MDMxNg==&mid=2247494761&idx=1&sn=0fa177e20f2edb7d4bb8a2b15a2902cc&chksm=eb8009945eaf3bb642a72be11386967e0d842fb1ff26a23dff7791d8e63932856f09a97e3269#rd">🔗 来源：德焱投资·每日资讯（OPEC+ 与商品动态）· 11月27日</a>
+      <h3>两融保证金 80% 落地、11 月 PMI 49.4%：早盘科技续强，但"额度≠资金立刻进场"</h3>
+      <ul><li><b>政策落地</b>：融资保证金比例下限 100%→80% 今日正式施行，新老合约同步适用；按全市场约 2.2 万亿存量融资余额测算，<b>理论上释放近 4000 亿可融资额度</b></li><li><b>宏观</b>：11 月制造业 PMI <b>49.4%</b>（环比 +0.1），生产指数 50.5% 重回扩张区间、高技术制造业连续 22 个月扩张；但新订单 49.4% 仍在收缩区</li><li><b>早盘</b>：沪指低开 0.16% 后翻红，10:21 两市成交破 1 万亿、较昨日同时点放量超 4700 亿；半导体、CPO、PCB 续强，银行油气调整</li><li><b>本周</b>：12/1 黄仁勋国会质询 → 12/2 ADP 小非农 → 12/3 服务业 PMI → 12/4 美国 11 月非农（预估新增 9 万）</li></ul>
+      <div class="ai"><b>🎯 一句话解读：</b>4000 亿是"能借的上限"，不是"已经进场的钱"——融资盘要看赚钱效应。<b>今天的观察点很明确：早盘一度杀跌后能否放量站稳、创业板等权是否强于加权</b>；新订单还在收缩区，说明基本面只给了半张牌。</div>
+      <a class="src" href="https://news.qq.com/rain/a/20261130A04KAS00">🔗 来源：国际金融要情（本周关键点与本周日程）· 11月30日</a><br>
+      <a class="src" href="https://news.qq.com/rain/a/20261130A06LMD00">🔗 来源：腾讯新闻（A股开盘速递、两融降杠杆落地）· 11月30日</a>
     </div>
   </div>
 
 
 <!-- GitHub 榜单 -->
   <div class="page" id="p-git">
-<div class="section-title">2026-11-27 · 热门开源项目（star 为今日实测快照，GitHub Trending）</div>
+<div class="section-title">2026-11-30 · 热门开源项目（star 为今日实测快照，GitHub Trending）</div>
 
     <div class="card">
       <div class="rank"><div class="no top">1</div><div class="info">
         <h3>elementalsouls/Claude-BugHunter</h3>
-        <p>给 Claude Code 用的<b>漏洞挖掘与红队技能包</b>：85 个技能、16 个斜杠命令、681 个已披露漏洞报告模式，覆盖 24 类核心漏洞与攻击矩阵。连续多日霸榜、今天 <b>+1,597 星</b>——安全测试是 Agent 技能化最深的赛道。</p>
-        <span class="stars">★ 24.6k · Python · 今日 +1,597</span>
+        <p>给 Claude Code 用的<b>漏洞挖掘与红队技能包</b>：85 个技能、16 个斜杠命令、681 个已披露漏洞报告模式，覆盖 24 类核心漏洞。连续多日霸榜，今天 <b>+1,221 星</b>——安全测试是 Agent 技能化最深的赛道。</p>
+        <span class="stars">★ 28.7k · Python · 今日 +1,221</span>
         <a class="src" href="https://github.com/elementalsouls/Claude-BugHunter">🔗 github.com/elementalsouls/Claude-BugHunter</a>
       </div></div>
       <div class="rank"><div class="no">2</div><div class="info">
-        <h3>firecrawl/firecrawl</h3>
-        <p>让 Agent 更聪明的<b>知识基础设施</b>：一个 API 完成搜索、抓取与结构化，聚合 <b>550+ 数据源</b>。要做"会自己查资料的智能体"，这是绕不开的地基，今天 <b>+1,046 星</b>。</p>
-        <span class="stars">★ 210.9k · TypeScript · 今日 +1,046</span>
-        <a class="src" href="https://github.com/firecrawl/firecrawl">🔗 github.com/firecrawl/firecrawl</a>
-      </div></div>
-      <div class="rank"><div class="no">3</div><div class="info">
-        <h3>cathrynlavery/diagram-design</h3>
-        <p>给 Claude Code、Codex、Cursor 等 Agent 用的<b>编辑级图表设计技能</b>：52 种图型、自包含 HTML + SVG 输出，明确"不要阴影、不要 Mermaid 味"。做汇报、做课件的人装一次长期受益，今天 <b>+955 星</b>。</p>
-        <span class="stars">★ 73.8k · HTML · 今日 +955</span>
-        <a class="src" href="https://github.com/cathrynlavery/diagram-design">🔗 github.com/cathrynlavery/diagram-design</a>
-      </div></div>
-      <div class="rank"><div class="no">4</div><div class="info">
-        <h3>XiaoYouChR/Ghost-Downloader-3</h3>
-        <p><b>下载器的集大成者</b>：多线程、分块、断点续传一站式，界面干净无广告。榜上少见的"不服务开发者、只服务普通人"的项目，今天 <b>+889 星</b>。</p>
-        <span class="stars">★ 19.1k · Python · 今日 +889</span>
-        <a class="src" href="https://github.com/XiaoYouChR/Ghost-Downloader-3">🔗 github.com/XiaoYouChR/Ghost-Downloader-3</a>
-      </div></div>
-      <div class="rank"><div class="no">5</div><div class="info">
         <h3>obra/superpowers</h3>
-        <p>"真正好用的 agentic 技能框架与软件开发方法论"——把"怎么用 AI 干活"拆成可安装、可复用的技能与流程。<b>32.7 万星</b>体量仍是技能生态的事实标准，今天 <b>+854 星</b>。</p>
-        <span class="stars">★ 327.5k · Shell · 今日 +854</span>
+        <p>"真正好用的 agentic 技能框架与软件开发方法论"——把"怎么用 AI 干活"拆成可安装、可复用的技能与流程。<b>33 万星</b>体量仍是技能生态的事实标准，今天 <b>+826 星</b>。</p>
+        <span class="stars">★ 330.0k · Shell · 今日 +826</span>
         <a class="src" href="https://github.com/obra/superpowers">🔗 github.com/obra/superpowers</a>
       </div></div>
+      <div class="rank"><div class="no">3</div><div class="info">
+        <h3>mjmirza/app-store-compliance</h3>
+        <p><b>避免 App Store / Google Play 审核被拒的开放手册</b>：128 种被拒模式与修复方案、隐私清单与数据安全自查、117 个 tracked deadlines（欧盟 AI 法案、DSA、COPPA 等），今天 <b>+715 星</b>。做 App 上架的人省心得。</p>
+        <span class="stars">★ 9.2k · Shell · 今日 +715</span>
+        <a class="src" href="https://github.com/mjmirza/app-store-compliance">🔗 github.com/mjmirza/app-store-compliance</a>
+      </div></div>
+      <div class="rank"><div class="no">4</div><div class="info">
+        <h3>firecrawl/firecrawl</h3>
+        <p>让 Agent 更聪明的<b>知识基础设施</b>：一个 API 完成搜索、抓取与结构化，聚合 <b>550+ 数据源</b>。要做"会自己查资料的智能体"，这是绕不开的地基，今天 <b>+655 星</b>。</p>
+        <span class="stars">★ 213.1k · TypeScript · 今日 +655</span>
+        <a class="src" href="https://github.com/firecrawl/firecrawl">🔗 github.com/firecrawl/firecrawl</a>
+      </div></div>
+      <div class="rank"><div class="no">5</div><div class="info">
+        <h3>HKUDS/CLI-Anything</h3>
+        <p>口号是"让所有软件变成 Agent 原生"——把命令行工具包装成 AI 能直接调用的接口。<b>港大团队出品</b>，今天 <b>+622 星</b>。想让 AI 替你操作现有软件，这是底层思路。</p>
+        <span class="stars">★ 68.3k · Python · 今日 +622</span>
+        <a class="src" href="https://github.com/HKUDS/CLI-Anything">🔗 github.com/HKUDS/CLI-Anything</a>
+      </div></div>
       <div class="rank"><div class="no">6</div><div class="info">
-        <h3>zhouxiaoka/autoclip</h3>
-        <p><b>开源 AI 视频剪辑桌面工具</b>：一键把长视频切成适配抖音、TikTok、Shorts 的竖屏短视频，自动生成字幕、封面和文案，今天 <b>+774 星</b>。做自媒体的刚需被开源接手了。</p>
-        <span class="stars">★ 16.9k · Python · 今日 +774</span>
-        <a class="src" href="https://github.com/zhouxiaoka/autoclip">🔗 github.com/zhouxiaoka/autoclip</a>
+        <h3>XiaoYouChR/Ghost-Downloader-3</h3>
+        <p><b>下载器的集大成者</b>：多线程、分块、断点续传一站式，界面干净无广告。榜上少见的"不服务开发者、只服务普通人"的项目，今天 <b>+614 星</b>。</p>
+        <span class="stars">★ 21.2k · Python · 今日 +614</span>
+        <a class="src" href="https://github.com/XiaoYouChR/Ghost-Downloader-3">🔗 github.com/XiaoYouChR/Ghost-Downloader-3</a>
       </div></div>
       <div class="rank"><div class="no">7</div><div class="info">
         <h3>mvanhorn/last30days-skill</h3>
-        <p><b>给 Agent 装"近 30 天记忆"</b>：跨 Reddit、X、YouTube、HN、Polymarket 与全网检索某话题的最近动态，再综合成一份有出处的摘要。回答"最近大家怎么聊这件事"的刚需技能，今天 <b>+759 星</b>。</p>
-        <span class="stars">★ 75.7k · Python · 今日 +759</span>
+        <p><b>给 Agent 装"近 30 天记忆"</b>：跨 Reddit、X、YouTube、HN、Polymarket 与全网检索某话题的最近动态，再综合成有出处的摘要。回答"最近大家怎么聊这件事"的刚需技能，今天 <b>+552 星</b>。</p>
+        <span class="stars">★ 77.6k · Python · 今日 +552</span>
         <a class="src" href="https://github.com/mvanhorn/last30days-skill">🔗 github.com/mvanhorn/last30days-skill</a>
       </div></div>
       <div class="rank"><div class="no">8</div><div class="info">
-        <h3>jingyaogong/minimind</h3>
-        <p><b>两小时从 0 训出你的 64M 大模型</b>：从数据处理到训练、推理全流程开源，中文文档友好，是理解"大模型到底是什么"的最佳入门项目。黎曼猜想刷屏的今天，回榜的它今天 <b>+702 星</b>——想知道 AI 怎么干活的人，从训一个小模型开始最实在。</p>
-        <span class="stars">★ 71.6k · Python · 今日 +702</span>
-        <a class="src" href="https://github.com/jingyaogong/minimind">🔗 github.com/jingyaogong/minimind</a>
+        <h3>zhouxiaoka/autoclip</h3>
+        <p><b>开源 AI 视频剪辑桌面工具</b>：一键把长视频切成适配抖音、TikTok、Shorts 的竖屏短视频，自动生成字幕、封面和文案，本地优先、零订阅，今天 <b>+557 星</b>。</p>
+        <span class="stars">★ 18.8k · Python · 今日 +557</span>
+        <a class="src" href="https://github.com/zhouxiaoka/autoclip">🔗 github.com/zhouxiaoka/autoclip</a>
       </div></div>
-      <div class="ai"><b>📈 趋势观察：</b>榜单连续第四天由"技能包"主导：安全（BugHunter）、图表（diagram-design）、剪辑（autoclip）、检索（last30days）——<b>Agent 生态正从通用框架进入"按职业分工"阶段</b>；同时 minimind 回榜提醒另一件事：理解 AI 本身的最好方式，还是亲手训一个小的。</div>
+      <div class="ai"><b>📈 趋势观察：</b>榜单连续第五天由"技能包"与 Agent 工具主导，且开始<b>从"会写代码"外溢到"会过审核、会下载、会剪辑"</b>这类具体职业动作——今天新上榜的 app-store-compliance 就是信号：Agent 生态正按职业分工细分。对普通人的启示是，你熟悉的那门具体业务，可能正是下一个技能包的缺口。</div>
     </div>
   </div>
 
 
 <!-- 财经日历 -->
   <div class="page" id="p-cal">
-<div class="section-title">核心 PCE 3.3% 落地、12 月加息几成定局 · 下周进入"政策密集验证周"</div>
+<div class="section-title">两融降杠杆落地 + 11月PMI 微升 · 本周进入"非农 + 黄仁勋听证"验证周</div>
 
     <div class="card">
       <span class="tag hot">🧾 已落地对账</span>
-      <h3>核心 PCE 3.3% 创三年新高、三季度 GDP 上修至 4.3%：12 月加息 25bp 概率约 97%</h3>
-      <ul><li><b>通胀</b>：10 月核心 PCE 同比 <b>3.3%</b>（预期 3.2%、前值 3.1%），为 2023 年 11 月以来最高；整体 PCE 同比 3.8% 创 5 月以来高位；核心环比 0.3% 与前值持平——同比抬头、环比未再加速</li><li><b>增长</b>：三季度实际 GDP 年化修正值由 3.4% 大幅上修至 <b>4.3%</b>，为三年最快；实际最终销售 +5.8%——"通胀往上走、增长没掉下来"，是美联储最不利的组合</li><li><b>定价</b>：CME 显示 12 月 8—9 日议息加息 25bp 概率约 <b>97%</b>、明年 1 月累计加息 50bp 概率约 62%；Waller 主张必要时一次加 50bp，穆萨莱姆称 2027 年春或累计 100bp</li><li><b>资产</b>：现货黄金 25 日盘中跌破 3500 美元创 14 个月新低后收复；10 年期美债约 4.84%——黄金从"避险资产"变回"利率敏感资产"</li></ul>
-      <div class="ai"><b>🎯 一句话解读：</b>12 月加息本身已被定价、没有赔率，<b>真正没定价的是 12 月 8 日声明里对 2027 年利率路径的表述</b>——若暗示明年再加两三次，纳指盘中 -4.6% 那一幕会重演。会前把仓位留出"表述超预期鹰派"的余地。</div>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzkzNDI1NTcyNQ==&mid=2247488996&idx=1&sn=b87f4aa055e34f06767e5b472460a27e&chksm=c3429e47d673ff78a7b24e1502d2672e6ec94a8e38ad24bee4758d7934737820604e73eed2e4#rd">🔗 来源：盘前纪要（核心PCE与GDP双超预期解读）· 11月26日</a>
+      <h3>11月制造业 PMI 49.4%（环比 +0.1）：生产重回扩张，新订单仍在收缩区</h3>
+      <ul><li><b>实际</b>：11 月制造业采购经理指数 <b>49.4%</b>，较 10 月的 49.3% 微升 0.1 个百分点，仍在荣枯线下</li><li><b>结构</b>：生产指数 <b>50.5%</b>（升 0.7）重回扩张区间；新订单 49.4% 与上月持平、仍在收缩区；高技术制造业 50.9%、连续 22 个月扩张</li><li><b>解读口径</b>：景气度"边际修复但未转扩张"——需求端（新订单）没跟上生产端，是这份数据最需要盯的地方</li></ul>
+      <div class="ai"><b>🎯 一句话解读：</b>PMI 给了"半张牌"：生产回暖说明企业敢排产，但新订单不动说明终端需求还没起来。<b>这解释了为什么昨日大反攻后今天早盘会震荡——政策底已现，基本面底还在等确认。</b></div>
+      <a class="src" href="https://caifuhao.eastmoney.com/news/20261130095524856673660">🔗 来源：东方财富财富号（11月PMI与两融落地解读）· 11月30日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">🔭 今日看点</span>
-      <h3>黑五半日市 + 氢氧化锂期权挂牌 + 工业企业利润 + 贺岁档开启：周五四件事</h3>
-      <ul><li><b>海外</b>：美股复市但提前至美东 13:00 收盘（北京时间周六凌晨 2:00）——半日市流动性薄、波动易放大，重点看英伟达与费半能否借欧亚反弹止跌</li><li><b>国内 9:30</b>：国家统计局发布 1—10 月规模以上工业企业利润（1—9 月累计 +15.5%，电子行业利润翻倍的势头能否延续）</li><li><b>商品</b>：广期所氢氧化锂期权首批 6 个合约今日挂牌，碳酸锂跌破 9 万/吨后，锂盐企业有了完整套保工具</li><li><b>文娱</b>：为期 35 天的贺岁档今日开启，超 50 部影片定档，《复仇者联盟5》《沙丘3》与国产动画同档竞争</li></ul>
-      <div class="ai"><b>🎯 一句话解读：</b>今天的信息量集中在<b>"周六凌晨 2 点"那半小时美股收盘</b>：欧股已大涨 2%（DAX +2.08%、软银 +7%），若美股半日市也能收复，下周 A 股科技股的修复就有外盘背书；若继续杀，磨底期延长。</div>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzY4OTMzNzM0OA==&mid=2247485487&idx=1&sn=7c0101fe063f223e2b912e0c57b1afa1&chksm=f24fdd11310d19d805a4402c849421bd674a9d61d9df7f74b38bddd847814adc43b78138dea7#rd">🔗 来源：财经日报（贺岁档开启与今日提示）· 11月27日</a><br>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzA3MzEzOTM5NA==&mid=2660828362&idx=1&sn=a41bbe236e3f1f3687d2536bf4a744e0&chksm=85b92a5c2703c86aca1d5957cc02c7e849987e81710db6b918ab9e2984c63d37469a4e2bdb08#rd">🔗 来源：盘前纪要（美股休市欧亚反攻全景）· 11月27日</a>
+      <span class="tag hot">🔭 本周日历</span>
+      <h3>12/1 黄仁勋国会质询 → 12/2 小非农 → 12/3 服务业PMI → 12/4 非农：四连击定调加息</h3>
+      <ul><li><b>周一 11/30</b>：两融保证金降至 80% 正式施行；MSCI 11 月指数调整收盘后生效（新纳入华电新能、云南锗业、中际旭创 H 股）</li><li><b>周二 12/1</b>：黄仁勋接受美国众议院三个委员会<b>闭门质询</b>（芯片出口管制与供应链合规）；新版《对外投资管理办法》施行</li><li><b>周三 12/2</b>：美国 11 月 ADP"小非农"；李强与世行、IMF、世贸等负责人举行"1+10"对话会</li><li><b>周四—周五</b>：美欧服务业 PMI、初请失业金；<b>12/4 美国 11 月非农</b>（预估新增 9 万、失业率 4.1%）——美联储 12 月议息前最关键的裁决依据</li></ul>
+      <div class="ai"><b>🎯 一句话解读：</b>市场已把 12 月加息 25bp 定价到 99%，<b>真正能掀起波动的是两个"措辞"：非农数据的强弱、黄仁勋在国会怎么说出口管制</b>。持币者不必猜方向，等这两只靴子落地更稳。</div>
+      <a class="src" href="https://news.qq.com/rain/a/20261130A04KAS00">🔗 来源：国际金融要情（11/30–12/5 本周关键点）· 11月30日</a><br>
+      <a class="src" href="https://m.thepaper.cn/newsDetail_forward_34576881">🔗 来源：澎湃新闻（下周看点：两融、PMI、MSCI调整）· 11月28日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">🗓️ 下周日历</span>
-      <h3>11/29 OPEC+ → 11/30 融资新规落地 → 12/3 黄仁勋听证 → 12/8-9 FOMC：四连击</h3>
-      <ul><li><b>周日 11/29</b>：OPEC+ 部长级会议——阿联酋已退出、伊哈要求上调产能估算，知情人士称至少一季度维持现有配额不变；中东袭击升级后产量政策更受关注</li><li><b>周一 11/30</b>：<b>融资保证金比例下限 100%→80% 正式实施</b>（稳市场政策的靴子落地日）+ 11 月 PMI</li><li><b>周四 12/3</b>：黄仁勋出席参议院出口管制听证——英伟达暂停东南亚四国发货后，管制与销售的平衡如何表态</li><li><b>12/8-9</b>：FOMC 议息（带经济预测与点阵图）——本轮周期最重要的 48 小时</li></ul>
-      <div class="ai"><b>🎯 一句话解读：</b>下周是全球"验证周"：<b>国内看政策落地后资金敢不敢进（融资新规+PMI），海外看美联储敢不敢把 2027 年的紧缩路径写明白（点阵图）</b>。两个答案都没出来之前，缩量磨底是常态。</div>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzcxMDUyNDgzNQ==&mid=2247483683&idx=1&sn=97a3b6a68fdbd88263425094e5fa6f28&chksm=f4a708d390ce4f1e2b1dbf9cf13d90714fdd1fd42527031965de9d3229fc437b5ceb2b6eb5ec#rd">🔗 来源：远观时局（OPEC+会议与油价定价）· 11月27日</a><br>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzA3MzEzOTM5NA==&mid=2660828362&idx=1&sn=a41bbe236e3f1f3687d2536bf4a744e0&chksm=85b92a5c2703c86aca1d5957cc02c7e849987e81710db6b918ab9e2984c63d37469a4e2bdb08#rd">🔗 来源：盘前纪要（融资保证金新规与下周看点）· 11月27日</a>
-    </div>
-
-    <div class="card">
-      <span class="tag hot">🏦 机构观点</span>
-      <h3>高盛上调中国股票预期：2027 年 MSCI 中国 +23%、沪深 300 +10%；金价目标齐下调</h3>
-      <ul><li><b>看多中国</b>：高盛刘劲津将港股从中性上调至高配，预计 2027 年 MSCI 中国、沪深 300 分别上涨 <b>23% 和 10%</b>；公募自购权益基金、私募加码，机构观点与资金行为共振</li><li><b>看淡黄金</b>：高盛将 2027 年底金价目标下调至 <b>4650 美元</b>、摩根大通 <b>4600 美元</b>；BCA Research 四年来首次清仓黄金多头</li><li><b>资金面</b>：股票回购增持再贷款转为长期制度并降息，工农中建四大行已签约超 <b>6000 亿元</b>；股票型 ETF 规模升至 2.9 万亿</li><li><b>AI 端</b>：SemiAnalysis 将 2028 年全球 AI 加速器资本支出预期由 1.04 万亿下调至 <b>7580 亿美元</b>（-28%）；英国央行警示大型云厂商 AI 相关敞口超 4 万亿美元</li></ul>
-      <div class="ai"><b>🎯 一句话解读：</b>机构的分歧很清晰：<b>对中国资产从"中性"转向"高配"，对 AI 硬件与黄金集体下修</b>——这是一张"钱从哪里撤、往哪里去"的路线图，普通人调仓前值得对照。</div>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=Mzg2MjExNzg1MA==&mid=2247484838&idx=2&sn=0282bfec83631a8a6dc49c61f4eb3bc7&chksm=cfa8c08a633545b66ffa3b885aa34ed194a47924394e982ee0bd0fddaff9cc0a56f0310ad9f2#rd">🔗 来源：每日财经资讯（高盛上调中国股票预期）· 11月27日</a><br>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzkzNDI1NTcyNQ==&mid=2247488996&idx=1&sn=b87f4aa055e34f06767e5b472460a27e&chksm=c3429e47d673ff78a7b24e1502d2672e6ec94a8e38ad24bee4758d7934737820604e73eed2e4#rd">🔗 来源：盘前纪要（投行金价目标下调节录）· 11月26日</a>
+      <span class="tag hot">🛢️ 商品与政策</span>
+      <h3>OPEC+ 维持产量至 2027 年一季度；央行新规 2027 年 3 月起罚息由双方协商</h3>
+      <ul><li><b>原油</b>：OPEC+ 周末声明维持产量不变、产能审查期限延长至 <b>2027 年 3 月底</b>，下次部长级会议 6 月 6 日；WTI 一度跌至 79.25 美元（8 月来新低）后回升至 83 美元附近</li><li><b>贵金属</b>：COMEX 黄金约 3681 美元、较 8 月峰值跌约 22%；白银跌幅约为黄金两倍——美元强势仍是主因</li><li><b>央行新规</b>：《人民币存贷款利率管理规定》《大额存单管理办法》自 <b>2027 年 3 月 21 日</b>施行：取消贷款罚息利率上下限、由双方协商；大额存单个人起点降至 10 万元</li></ul>
+      <div class="ai"><b>🎯 一句话解读：</b>油价下行降低了美联储激进紧缩的必要性，但"供应过剩"担忧压着价格；国内这边，<b>大额存单门槛从 20 万降到 10 万，是普通人能直接用到的变化</b>——以后 10 万起就能存大额存单。</div>
+      <a class="src" href="https://news.qq.com/rain/a/20261130A04JUP00">🔗 来源：央广财经早报（央行两部规章与商品行情）· 11月30日</a>
     </div>
   </div>
 
 
   <!-- 值得试：每天 1-3 个能直接上手的工具/项目，附三步试用法（每日自动化更新本页） -->
   <div class="page" id="p-try">
-<div class="section-title">数据截至 11月27日 · 能直接上手的工具与项目</div>
+<div class="section-title">数据截至 11月30日 · 能直接上手的工具与项目</div>
 
     <div class="card">
-      <span class="tag hot">📊 图表设计</span>
-      <h3>diagram-design：给 AI 编码助手装的"编辑级图表"技能，52 种图型输出自包含 HTML + SVG（GitHub 7.4 万星，今日 +955）</h3>
-      <p>让 Claude Code、Codex、Cursor 这类 Agent 画图不再"默认 Mermaid 风"：安装后 Agent 会按编辑设计规范输出 <b>52 种图型</b>（时间线、架构图、流程图、对比图等），自包含 HTML + SVG、无外部依赖，明确拒绝阴影堆砌的"AI 味"默认样式。</p>
+      <span class="tag hot">📦 全 Agent 化</span>
+      <h3>CLI-Anything：让所有命令行软件变成"Agent 原生"，港大团队开源（GitHub 6.8 万星，今日 +622）</h3>
+      <p>口号是"Making ALL Software Agent-Native"——把现有的命令行工具包装成 AI 能直接理解、调用的接口，让 Agent 真正会用你电脑上已有的软件。港大 HKUDS 团队出品。</p>
       <div class="subhd">三步试用法</div>
-      <ul><li><b>第一步</b>：进仓库 README，按说明把技能安装到 Claude Code / Cursor（一条命令）</li><li><b>第二步</b>：对 Agent 说"用时间线图型画一下 2026 年 AI 大事件"，它按规范输出 HTML 文件</li><li><b>第三步</b>：浏览器打开，改配色与文案后直接截图或嵌入文档——SVG 可无限放大不糊</li></ul>
-      <div class="ai"><b>💡 为什么值得试：</b>汇报、课件、公众号配图都绕不开"画个图"。<b>Agent 画图的质量瓶颈从来不是模型，而是没有设计规范</b>——这个技能补的就是那一层。做内容、做汇报的人装一次，以后所有图都受益。</div>
-      <a class="src" href="https://github.com/cathrynlavery/diagram-design">🔗 github.com/cathrynlavery/diagram-design · 今日 +955 星</a>
+      <ul><li><b>第一步</b>：进仓库 README 看 CLI-Hub 列表，挑一个你常用的命令行工具</li><li><b>第二步</b>：按文档把它转成 Agent 可调用的形式（一条命令）</li><li><b>第三步</b>：对你的 AI 助手说"用它完成某任务"，观察 AI 是<b>怎么把参数拼对</b>的——这比结果本身更有学习价值</li></ul>
+      <div class="ai"><b>💡 为什么值得试：</b>"AI 帮我操作电脑"的卡点从来不是模型不够聪明，而是软件没有给 AI 留接口。<b>理解这个思路，你就明白为什么有些 AI 工具能办事、有些只会聊天</b>——差别在"能不能调用真工具"。</div>
+      <a class="src" href="https://github.com/HKUDS/CLI-Anything">🔗 github.com/HKUDS/CLI-Anything · 今日 +622 星</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">🔍 热点追踪</span>
-      <h3>last30days-skill：让 Agent 跨 Reddit、X、YouTube、HN 检索"最近 30 天"再汇总，答案带出处（GitHub 7.6 万星，今日 +759）</h3>
-      <p>通用大模型的训练数据有截止日期，问"最近大家怎么聊 X"容易得到过时回答。这个技能让 Agent <b>跨六个平台检索某话题的最近动态</b>（Reddit、X、YouTube、HN、Polymarket 与全网），再综合成一份<b>带出处的摘要</b>——查热点、做调研、写周报都适用。</p>
+      <span class="tag hot">📱 上架避坑</span>
+      <h3>app-store-compliance：128 种 App 审核被拒模式 + 修复方案，117 个合规截止日期（今日 +715 星）</h3>
+      <p>开源手册覆盖 App Store 与 Google Play 常见被拒原因，逐条给修复办法，还附带隐私清单、数据安全自查，以及欧盟 AI 法案、DSA、COPPA、各国年龄法等的 <b>117 个合规时间节点</b>。</p>
       <div class="subhd">三步试用法</div>
-      <ul><li><b>第一步</b>：把技能装进 Claude Code 或你常用的 Agent（README 一条命令）</li><li><b>第二步</b>：问一个"时效性"问题，例如"过去 30 天大家如何评价 Claude 证明黎曼猜想"</li><li><b>第三步</b>：拿到带来源链接的汇总后，点开两三条原文交叉验证，再决定引用</li></ul>
-      <div class="ai"><b>💡 为什么值得试：</b>"AI 说的话过时了"是普通人用 AI 最大的隐性坑。<b>这个技能把'检索新鲜信息'做成了 Agent 的标准动作</b>——理解了它的思路，你用任何 AI 都会更主动地要求"带出处、限时间范围"。</div>
-      <a class="src" href="https://github.com/mvanhorn/last30days-skill">🔗 github.com/mvanhorn/last30days-skill · 今日 +759 星</a>
+      <ul><li><b>第一步</b>：打开仓库 README，按"被拒模式"目录检索你要上架的地区与类别</li><li><b>第二步</b>：提交前对照 Data safety 与隐私清单逐项自查，把高危项先改掉</li><li><b>第三步</b>：把 117 个截止日期里与你相关的那几条存进日历——合规是有时间表的</li></ul>
+      <div class="ai"><b>💡 为什么值得试：</b>即便你不是开发者，这份清单也是理解"App 为什么要你这些权限"的窗口。<b>它把'审核'这件黑箱事变成了可查的清单</b>——下次看到某 App 因"隐私不合规"下架，你能看懂具体卡在哪。</div>
+      <a class="src" href="https://github.com/mjmirza/app-store-compliance">🔗 github.com/mjmirza/app-store-compliance · 今日 +715 星</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">✂️ 视频剪辑</span>
-      <h3>autoclip：开源 AI 视频剪辑，长视频一键切成抖音/TikTok/Shorts 竖屏短视频（GitHub 1.7 万星，今日 +774）</h3>
-      <p><b>开源 AI 视频剪辑桌面工具</b>：一键把长视频切成适配抖音、TikTok、Shorts 的竖屏短视频，自动生成字幕、封面和文案。做自媒体的刚需环节，被开源接手了——不用订阅任何付费剪辑服务。</p>
+      <span class="tag hot">🔧 运维可靠</span>
+      <h3>opensre：开源 CI/CD 可靠性 Agent，让部署出问题时自动排查（今日 +309 星）</h3>
+      <p>Tracer-Cloud 开源的 <b>CI/CD 可靠性 Agent</b>：把"发布挂了、流水线红了"这类运维排障工作交给 AI，自动定位问题并给出修复建议。</p>
       <div class="subhd">三步试用法</div>
-      <ul><li><b>第一步</b>：GitHub Release 下载安装包，本地运行（素材不出本机）</li><li><b>第二步</b>：导入一段 10 分钟以上的长视频，选择目标平台与竖屏比例</li><li><b>第三步</b>：等它输出切好的片段 + 字幕 + 封面，人工挑 1-2 条微调后发布</li></ul>
-      <div class="ai"><b>💡 为什么值得试：</b>老师、普通人也能用：<b>把 40 分钟的讲座切成 3 条 60 秒竖屏片段，就是家长群里传播效率最高的形式</b>。本地运行不上传素材，隐私顾虑小；字幕准确性建议发布前人工过一遍。</div>
-      <a class="src" href="https://github.com/zhouxiaoka/autoclip">🔗 github.com/zhouxiaoka/autoclip · 今日 +774 星</a>
+      <ul><li><b>第一步</b>：看仓库 README 确认它支持的 CI 平台（GitHub Actions 等）</li><li><b>第二步</b>：在一个测试仓库接入，故意制造一次失败构建</li><li><b>第三步</b>：看它给出的归因与建议，比对自己排查的路径——差距就是它的价值</li></ul>
+      <div class="ai"><b>💡 为什么值得试：</b>"Agent 替人干活"最容易被验证的场景就是运维——结果对不对一眼能看出来。<b>拿一次失败构建当测试用例，是理解 AI Agent 能力边界最快的办法</b>。</div>
+      <a class="src" href="https://github.com/Tracer-Cloud/opensre">🔗 github.com/Tracer-Cloud/opensre · 今日 +309 星</a>
     </div>
   </div>
 
@@ -660,31 +650,30 @@
 
 <!-- 今日新玩意 -->
   <div class="page" id="p-new">
-<div class="section-title">数据截至 11月27日 · 普通人今天就能上手</div>
+<div class="section-title">数据截至 11月30日 · 普通人今天就能上手</div>
 
     <div class="card">
-      <span class="tag hot">🏥 医保新功能</span>
-      <h3>全国医保信息平台上线"连续用药管理"：你的用药记录、购药历史，一部手机查清楚</h3>
-      <p>国家医保局依托全国统一医保信息平台，上线<b>"连续用药管理"功能</b>：帮助参保人便捷查询个人用药情况与购药记录，范围覆盖<b>全国所有定点医疗机构和定点零售药店</b>。给老人代办买药、自己长期服药，都不用再翻纸质单据、回忆在哪家药店买过。</p>
-      <div class="ai"><b>🧭 怎么用：</b>打开国家医保服务平台 App（或支付宝/微信里的医保码服务）→ 登录后找"连续用药管理"/用药记录入口 → 可查本人及绑定亲情账户的用药、购药历史。家里有长期服药的老人，第一次查完顺手核对一遍在服药品清单，重复用药一眼就能看出来。</div>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MTI0MDU3NDYwMQ==&mid=2657993299&idx=1&sn=5081beeee3904feaf85056edf7dac879&chksm=7b2426bead0454ff72c7b3308df886170e4f9f7fc6d51f4ebc3f7c670307af26622fbc7aeaf4#rd">🔗 来源：央视新闻·新闻来了（医保局上线连续用药管理）· 11月27日</a>
+      <span class="tag hot">🖼️ AI 生图</span>
+      <h3>万相官网开放体验 Wan2.7-Image：一句话改五官、复刻配色，还能出带字海报</h3>
+      <p>阿里 11 月 29 日上线 <b>Wan2.7-Image</b>，万相官网同步开放体验（不必装软件、不必懂代码）。新模型能精准控制五官细节做虚拟角色定制、提取参考图配色，还支持 12 种语言的长文本渲染——海报、课件配图这类"带字的图"终于不用再单独 P 字。</p>
+      <div class="ai"><b>🧭 怎么用：</b>打开万相官网 → 进图像生成入口 → 上传参考图或输入描述，如"把这张图的配色改成莫兰迪色系，加一行标题'周末市集'" → 生成后可直接编辑。做班级活动海报、朋友圈配图，先拿它省一轮排版时间。</div>
+      <a class="src" href="https://www.163.com/dy/article/LCVPIVR7051480KF.html">🔗 来源：前瞻全球产业早报（阿里 Wan2.7-Image 开放体验）· 11月30日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">🚗 智驾普及</span>
-      <h3>华为发布"星驰辅助驾驶"：2027 年超 10 款车型搭载量产，小红书、支付宝也加入乾崑生态</h3>
-      <p>华为推出<b>"星驰辅助驾驶"</b>，官方口径 2027 年将有超过 10 款车型搭载量产上市；同日小红书、支付宝宣布加入华为乾崑应用生态。高阶智驾从 30 万级车型下探到更大众的价格带，"智驾"正在从卖点变成标配。</p>
-      <div class="ai"><b>🧭 怎么用：</b>不用急着换车——看 2027 年搭载星驰的车型名单里有没有你计划购买的品牌。<b>当下能用的是"卫星地图 + 智驾评测"这两步</b>：试驾时别只听销售讲，实际开一段有匝道的快速路，比参数表诚实。</div>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=Mzg2MjExNzg1MA==&mid=2247484838&idx=2&sn=0282bfec83631a8a6dc49c61f4eb3bc7&chksm=cfa8c08a633545b66ffa3b885aa34ed194a47924394e982ee0bd0fddaff9cc0a56f0310ad9f2#rd">🔗 来源：每日财经资讯（华为星驰辅助驾驶与乾崑生态）· 11月27日</a>
+      <span class="tag hot">🗣️ 语音办事</span>
+      <h3>腾讯今日发布 Chatterfly：AI 原生语音助手，动口就能写邮件、写代码</h3>
+      <p>腾讯 11 月 30 日上午 10 点发布 AI 原生语音助手 <b>Chatterfly</b>，主打"动口不动手"完成写邮件、AI 编程等任务，是腾讯在语音交互场景的新布局。</p>
+      <div class="ai"><b>🧭 怎么用：</b>发布当天先去官方渠道找入口试用，重点试一件事：<b>连续说一段完整需求，看它能不能一次做对</b>（如"给编辑写封邮件，说明下周稿件延期"）。语音助手的真实水平，要看它能否少让你改第二遍。</div>
+      <a class="src" href="https://www.163.com/dy/article/LCVPIVR7051480KF.html">🔗 来源：前瞻全球产业早报（腾讯 Chatterfly 发布）· 11月30日</a>
     </div>
 
     <div class="card">
       <span class="tag hot">📈 看趋势</span>
-      <h3>一周趋势三连：SpaceX 获准建太空数据中心、中国首次地月激光通信、6G 写进正式文件</h3>
-      <ul><li><b>太空算力</b>：美国 FCC 附条件批准 SpaceX 部署最多 <b>100 万颗卫星</b>建设太空数据中心——算力从地面卷到天上</li><li><b>地月链路</b>：中科院在逾 40 万公里地月距离首次实现双向高速激光通信（上行 1.25Mbps、下行 100Mbps），为载人登月铺通信底座</li><li><b>6G 时间表</b>：三部门《新一代通信网建设实施方案》——2030 年建成、"适时启动 6G 商用"首次写进正式文件；广东配套规划 2028 年智算规模破 1000 EFlops、优先国产算力芯片</li></ul>
-      <div class="ai"><b>🧭 怎么用：</b>这三件事的公约数是<b>"连接方式的升级"</b>。普通人不用做任何动作，但值得记住一个判断标尺：6G 和卫星互联网的商用节奏看 2027—2030 年；现在手机厂商宣传的"卫星通话"已经是这条曲线的前哨站。</div>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzA3MzEzOTM5NA==&mid=2660828362&idx=1&sn=a41bbe236e3f1f3687d2536bf4a744e0&chksm=85b92a5c2703c86aca1d5957cc02c7e849987e81710db6b918ab9e2984c63d37469a4e2bdb08#rd">🔗 来源：盘前纪要（SpaceX 太空数据中心与产业动态）· 11月27日</a><br>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=Mzg2MjExNzg1MA==&mid=2247484838&idx=2&sn=0282bfec83631a8a6dc49c61f4eb3bc7&chksm=cfa8c08a633545b66ffa3b885aa34ed194a47924394e982ee0bd0fddaff9cc0a56f0310ad9f2#rd">🔗 来源：每日财经资讯（地月激光通信与通信网方案）· 11月27日</a>
+      <h3>一周趋势三连：微短剧用户破 8.5 亿、"跟着电影游中国"出海、AI 助手集体转向语音</h3>
+      <ul><li><b>微短剧</b>：全国微短剧累计用户规模突破 <b>8.5 亿</b>、市场迈入千亿量级；广电总局"微短剧+"两批 281 部推荐剧目中，"跟着微短剧去旅行"文旅赛道入选 131 部居首</li><li><b>文旅出海</b>："跟着电影游中国"2026—2027 海外放映 11 月 27 日在斯里兰卡科伦坡启动，贺岁档超 50 部影片定档</li><li><b>交互变化</b>：腾讯 Chatterfly、各类语音 Agent 密集发布——<b>AI 从"打字问"转向"说话办"</b></li></ul>
+      <div class="ai"><b>🧭 怎么用：</b>这几条的公约数是<b>"内容的形态在变"</b>：短到一集的剧、能带火的取景地、动嘴就能用的助手。普通人不必追每个新产品，记住一个判断即可：以后做宣传、找去处、用工具，"短、直观、能开口"的方向最省心。</div>
+      <a class="src" href="https://www.163.com/dy/article/LCVPIVR7051480KF.html">🔗 来源：前瞻全球产业早报（微短剧 8.5 亿与文旅融合）· 11月30日</a>
     </div>
   </div>
 
@@ -692,18 +681,18 @@
 
   <!-- 每日一问·健康辟谣：每天一条流传最广的健康说法，真相判定 + 科学依据 + 附权威出处（每日自动化更新本页） -->
   <div class="page" id="p-myth">
-<div class="section-title">每天一条餐桌话题级辟谣 · 数据截至 11月27日</div>
+<div class="section-title">每天一条餐桌话题级辟谣 · 数据截至 11月30日</div>
 
     <div class="card">
       <span class="tag hot">❓ 今日一问</span>
-      <h3>流感季来了，提前吃板蓝根、喝维 C 泡腾片就能预防流感？</h3>
+      <h3>手机放枕头边睡觉会辐射致癌，所以要放得远远的？</h3>
       <div class="verdict v-no">❌ 假</div>
-      <p>真相：<b>目前没有可靠证据表明板蓝根或维生素 C 能预防流感</b>。流感由流感病毒引起，需要满足传染源、传播途径、易感人群三要素——无论板蓝根还是维 C，都阻断不了其中任何一个环节。维 C 的主要作用是预防坏血病及作为部分疾病的辅助治疗，"防感冒"的名声来自上世纪诺奖得主鲍林的一本书，但后续研究并未证实。</p>
+      <p>真相：<b>手机辐射致癌没有可靠证据，不用特意把手机挪远</b>。手机产生的是<b>非电离辐射</b>，能量极低、只产生微弱体表热效应，破坏不了细胞与基因；世界卫生组织多年跟踪监测，至今没有可靠临床证据证明正常使用手机、睡前放枕边会提高患癌概率。</p>
       <div class="subhd">为什么</div>
-      <ul><li><b>板蓝根</b>：属于清热解毒类中药，针对的更多是服药当时的症状缓解，对"还没发生的感染"没有预防作用；把它当预防药天天喝，反而可能带来胃肠不适</li><li><b>维生素 C</b>：日常均衡饮食（蔬果）已足够，盲目大剂量补充会增加肝肾代谢负担，突然停用还可能出现不适；过量无益</li><li><b>真正有效的预防只有这几条</b>：①接种流感疫苗（每年最新毒株）；②流感季戴口罩、勤洗手，少去人多密闭场所；③规律作息、保证睡眠——免疫底子是攒出来的，不是泡出来的</li></ul>
-      <div class="ai"><b>🍽️ 餐桌怎么说：</b>「板蓝根维 C 防流感这事，医生的说法很一致：没有预防效果，别囤别猛喝。真想躲开这波流感——疫苗打上、口罩戴上、觉睡够，这三条比啥都灵。」</div>
-      <a class="src" href="https://m.youlai.cn/sgdz/jkzx/EB9FADcU.html">🔗 来源：有来医生·三甲医生鉴定（服用维生素C可以预防流感吗）· 11月检索</a><br>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzcxMDQzNTAyMg==&mid=2247484091&idx=1&sn=3c694d9fa5589887ec9d180978149e9a&chksm=f41e19d91e6769b62b43fec75206763e62bbe619f384534ff1bea17fadf53d721400a6d94e58#rd">🔗 背景：每日消息早报（流感阳性率升至22.5%，疾控确认进入流行季）· 11月26日</a>
+      <ul><li><b>把辐射分清楚</b>：手机的"非电离辐射"和医院 X 光、紫外线的"电离辐射"是两回事——后者能量高到能伤 DNA，前者不能，别把两者混为一谈</li><li><b>真正该担心的不是辐射，是这 5 件事</b>：①手机在手边就忍不住刷、拖到熬夜；②夜间弹窗震动打断深睡；③黑暗里强光直射伤眼、诱发干眼；④长期歪头低头压颈椎；⑤整夜枕边充电不利散热、有过热起火隐患</li><li><b>医生给的做法</b>：不用半夜起身挪设备，养成<b>睡前半小时放下手机</b>的习惯即可——把大脑从兴奋状态拉回放松，入睡更快、睡得更沉</li></ul>
+      <div class="ai"><b>🍽️ 餐桌怎么说：</b>「手机放枕边致癌是吓唬人的，那个辐射根本伤不了细胞，世卫组织查了很多年也没查出致癌证据。真要注意的反倒是——别躺在枕边刷到半夜，屏幕伤眼、消息吵醒、充电还发热。睡前半小时把手机放一边，比挪远三米管用多了。」</div>
+      <a class="src" href="https://m.gmw.cn/2026-09/07/content_1304560552.htm">🔗 来源：光明网（手机枕边辐射致癌？医生：5 大隐形危害才该警惕）· 9月检索</a><br>
+      <a class="src" href="https://www.kepuchina.cn/article/articleinfo?ar_id=737892&business_type=100">🔗 来源：科普中国（睡前玩手机的 3 个隐形伤害）· 11月检索</a>
     </div>
 
     <div class="card">
@@ -715,7 +704,7 @@
 
   <!-- 推敲：每天三条思考，一个概念 + 一个处境 + 一次视角切换，只递问题不给答案（每日自动化更新本页） -->
   <div class="page" id="p-phil">
-<div class="section-title">数据截至 11月27日 · 每天三个想法，换副眼镜看件事</div>
+<div class="section-title">数据截至 11月30日 · 每天三个想法，换副眼镜看件事</div>
 
     <div class="card">
       <span class="tag hot">🧠 其一 · 认识论</span>
@@ -754,30 +743,38 @@
 
 <!-- 娱乐新闻 -->
   <div class="page" id="p-ent">
-<div class="section-title">数据截至 11月27日 · 只收正规媒体确定性消息</div>
+<div class="section-title">数据截至 11月30日 · 只收正规媒体确定性消息</div>
 
     <div class="card">
-      <span class="tag hot">🎬 颁奖季</span>
-      <h3>全度妍三封青龙影后追平历史纪录，薛景求成青龙史上首位"四封影帝"——同一部《可能的爱》</h3>
-      <p>11 月 25 日晚第 47 届青龙电影奖揭晓：53 岁的全度妍凭李沧东执导的《可能的爱》拿下个人<b>第三座青龙影后</b>（继 1997、1999 年后时隔 19 年再度捧杯），追平尹静姬、金惠秀并列历史第一；同片的薛景求则成为<b>青龙奖史上首位四封影帝</b>。颁奖礼现场她登台时全场起立致敬。</p>
-      <div class="ai"><b>💡 看点：</b>两座奖杯出自同一部电影，主演是一对"被生活磨到只剩温度的中年人"。<b>颁奖嘉宾孙艺珍与丁海寅用《经常请吃饭的漂亮姐姐》梗开场</b>——情怀牌打得漂亮，但当晚真正站得住的是 53 岁和 58 岁的两个人的演技。这部片值得加入片单。</div>
-      <a class="src" href="https://yule.sohu.com/a/1106642562_121183154">🔗 来源：搜狐娱乐（全度妍三封青龙影后现场全记录）· 11月26日</a>
+      <span class="tag hot">🎬 开播</span>
+      <h3>《古乐风华录》11 月 29 日三平台开播：预约破 300 万，国内首部"乐器拟人"神话剧</h3>
+      <p>11 月 29 日晚，古装奇幻爱情剧《古乐风华录》在腾讯视频、芒果 TV 与湖南卫视同步开播，开播前<b>三平台预约量突破 300 万</b>。该剧把古琴、琵琶等二十余种传统乐器化为有形貌性格的"乐灵"，李一桐分饰越央央与希音、陈鑫海饰古琴乐灵少熠；主题曲《无尽冬》由周深演唱、概念曲《第一颂》由龚琳娜献唱，中央民族乐团担任音乐指导。</p>
+      <div class="ai"><b>💡 看点：</b>国风音乐 + 乐器化灵是新鲜设定，配乐用实录古曲而非电子合成，这点在仙侠剧里少见。<b>判断它能不能跑出口碑，看两点：乐器设定有没有用进主线、男女主的宿命拉扯是不是靠剧情而非甜宠片段</b>。以官宣与正片为准。</div>
+      <a class="src" href="https://yule.sohu.com/a/1107806253_122541903">🔗 来源：搜狐娱乐（古乐风华录开播与权威信源）· 11月29日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">🎞️ 档期</span>
-      <h3>贺岁档今日开启：为期 35 天、超 50 部影片定档，《复仇者联盟5》《沙丘3》与国产动画同档竞争</h3>
-      <p>11 月 27 日起，为期 35 天的电影贺岁档正式开启：<b>已有超 50 部影片定档</b>，《复仇者联盟5》《沙丘3》等进口大片与国产动画电影同档竞争，院线供给明显回暖——此前经历了数月的内容淡季。</p>
-      <div class="ai"><b>💡 看点：</b>今年贺岁档是"进口大片回归 + 国产动画扎堆"的双线供给。<b>选片可盯两条线：首周口碑（猫眼/淘票票开分）和排片占比走势</b>——排片撑不过第一周的片子，大概率等流媒体更划算。带娃家庭重点关注国产动画档期表。</div>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzY4OTMzNzM0OA==&mid=2247485487&idx=1&sn=7c0101fe063f223e2b912e0c57b1afa1&chksm=f24fdd11310d19d805a4402c849421bd674a9d61d9df7f74b38bddd847814adc43b78138dea7#rd">🔗 来源：财经日报（贺岁档 50 部影片定档盘点）· 11月27日</a>
+      <span class="tag hot">📺 定档</span>
+      <h3>当代国安反谍剧《疾风劲草》官宣：郑晓龙任总导演，惠英红出道 49 年首登央视</h3>
+      <p>11 月 29 日，当代国安反谍短剧《疾风劲草》官宣定档 <b>CCTV-8 + 优酷全网独播</b>。该剧由郑晓龙任总导演、金晔执导，郭京飞、宋茜、曹骏领衔主演，惠英红、黄觉特邀主演，讲述隐姓埋名者再度卷入情报交锋的故事；剧本经国安专家指导，以生活化叙事普及反谍常识。</p>
+      <div class="ai"><b>💡 看点：</b>国安题材在国产剧里属稀缺品类，<b>郑晓龙 + 惠英红反派 + 郑国安专家把关</b>的组合是质量信号。惠英红跳出熟悉角色演高智商反派，值得表演爱好者盯；具体播出日期以官宣为准。</div>
+      <a class="src" href="https://www.163.com/dy/article/LCTNS5190537OD71.html">🔗 来源：网易（疾风劲草官宣定档、阵容与班底）· 11月29日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">⚽ 赛场</span>
-      <h3>欧联战报：米兰 4-2 逆转奥林匹亚科斯，普利西奇传射建功——"让二追四"本周最刺激剧本</h3>
-      <p>米兰在欧战赛场先丢两球后连扳四球，<b>4-2 逆转奥林匹亚科斯</b>：哈钦森 1 射 2 传、普利西奇传射建功。同周国际赛场还有"开拓者 116-111 击败马刺"登上抖音热搜首位——体育赛事的热度正在与影视档期分庭抗礼。</p>
-      <div class="ai"><b>💡 看点：</b>0-2 到 4-2，这种比赛值得回看的是<b>教练在两球落后时的第一次换人</b>——逆转从来不是换人那一刻完成的，而是那之后的阵容重构。周末有空看集锦，比看比分过瘾。</div>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzI1OTUzMzQzNw==&mid=2247486426&idx=1&sn=c78b2aa1a72cb36325e867b95d9ead93&chksm=eb0eeff1c5147309b729a2273dc6eb672fe098915c78a9b048cca92f2f3d87c883184bef9b1e#rd">🔗 来源：新浪头条·国际快讯（米兰4-2奥林匹亚科斯）· 11月26日</a>
+      <span class="tag hot">🎞️ 贺岁档</span>
+      <h3>2026 贺岁档开启：超 50 部中外影片定档，动画《西游记之真假美猴王》《马兰花开的声音》在列</h3>
+      <p>2026 年电影贺岁档 11 月 27 日正式开启，包括动画电影《西游记之真假美猴王》《马兰花开的声音》等<b>超 50 部中外影片</b>宣布定档，题材涵盖神话、喜剧、悬疑、科幻等类型。同期"跟着电影游中国"2026—2027 海外文旅机构放映启动仪式在斯里兰卡科伦坡举行。</p>
+      <div class="ai"><b>💡 看点：</b>贺岁档是全年最拥挤的档期之一，<b>带娃家庭可重点盯国产动画的口碑开分</b>——超 50 部扎堆意味着大量片子会在第一周就被排片淘汰。等首周末票房与评分出来再选，比看预告更稳。</div>
+      <a class="src" href="https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=7182394865561130636&channelId=1215">🔗 来源：央视新闻·今日《新闻联播》速览（贺岁档开启）· 11月29日</a>
+    </div>
+
+    <div class="card">
+      <span class="tag hot">🏓 赛场</span>
+      <h3>成都混合团体世界杯中国队两连胜；意甲 AC 米兰 1-0 拉齐奥、国际米兰 2-0 比萨</h3>
+      <p>2026 年国际乒联混合团体世界杯 11 月 29 日在成都打响，<b>中国队以两个 8:1 分别战胜巴西队和印度队</b>，取得两连胜。同周欧洲足坛：意甲 AC 米兰 1-0 拉齐奥、国际米兰 2-0 比萨；法甲摩纳哥 1-0 巴黎圣日耳曼。</p>
+      <div class="ai"><b>💡 看点：</b>混团世界杯是乒乓球的新赛道，赛制短、观赏性强，适合碎片时间看——<b>中国队两场 8:1 的比分说明阵容厚度仍在</b>。周末想找点轻松内容，这类短赛制比赛比看长片更不占时间。</div>
+      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzcwNDMxODY1OA==&mid=2247484466&idx=1&sn=4e4beb1011c4a84635bbf6561a5b65c8&chksm=f5de6d06fd51b7ca087667dcf4bfe9fea77e387347ffc684b0f26dbd6e767b0986a95e9c5198#rd">🔗 来源：2026年11月30日全球要闻汇总（体育赛事动态）· 11月30日</a>
     </div>
   </div>
 
@@ -785,39 +782,30 @@
 
 <!-- 高校新闻 -->
   <div class="page" id="p-coll">
-<div class="section-title">数据截至 11月27日 · 面向考生家长的大众视角</div>
+<div class="section-title">数据截至 11月30日 · 面向考生家长的大众视角</div>
 
     <div class="card">
-      <span class="tag hot">📈 考研大盘</span>
-      <h3>2027 考研报名 347 万：连跌三年后首次回升 +4 万，12 月 19—20 日初试</h3>
-      <ul><li><b>数据</b>：教育部公布 2027 年全国硕士研究生招生考试报名人数 <b>347 万</b>，比 2026 年的 343 万增加 4 万（+1.2%）——2023 年峰值 474 万后三连降（438→388→343），首次止跌</li><li><b>背景</b>：2027 年度国考过审 345 万、较上年少 26.8 万，部分考生从考公通道回流考研；初试定于 12 月 19—20 日</li><li><b>盘子</b>：仍比 2023 年峰值少 127 万——更准确的说法是"止跌"，不是"回暖"</li></ul>
-      <div class="ai"><b>💡 对考生/家长意味着什么：</b>报名人数回升说明<b>学历在就业市场的筛选作用还在变硬</b>。但别把 347 万当成"竞争变难"的直接依据——决定难度的是招生名额结构（推免占比、专硕学费与宿舍政策），下一步盯各校简章里统考名额的变化。</div>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzI3MTQ2MzI4MA==&mid=2247744598&idx=2&sn=b38415b68a54eb74592b2d31a143eda7&chksm=eb5cee1c454ccf1faddfaa2f6ae7df25aaf330ad620422e2f247ff898e6d9c6c8258484794af#rd">🔗 来源：微言教育（教育部公布2027考研报名人数347万）· 11月13日</a><br>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzA4OTE4MjIwMA==&mid=2666276216&idx=6&sn=f5b72f53f5252b52a889d90514d90034&chksm=8a9274e030770da76b7f6a6f486ebf246fad1b153691db73923a240bfad84dccc7bbfd2fcc33#rd">🔗 来源：王道在线（347万背后：考研的人换了一批）· 11月27日</a>
+      <span class="tag hot">📝 考研新规</span>
+      <h3>2027 研考报名大变化：取消单独网上确认、照片用学信网 App 现拍，初试 12 月 19—20 日</h3>
+      <ul><li><b>最大变化</b>：今年<b>取消单独网上确认环节</b>——填志愿时同步上传审核材料、采集照片、完成缴费；报名后报考点集中审核，材料不合格短信通知补交，务必盯紧时限</li><li><b>照片升级</b>：可直接用学信网 App 在线拍白底证件照，系统自动校验，不用提前准备</li><li><b>时间</b>：初试 2026 年 12 月 19—20 日；符合加分、专项计划的考生<b>报名时须主动申报，逾期不受理</b>，加分不叠加</li></ul>
+      <div class="ai"><b>💡 对考生/家长意味着什么：</b>流程一体化看着省事，实则<b>把"补材料"的时间压力前移了</b>——往年报名后还有单独确认期可补救，今年填完就进入审核。家长提醒孩子：报名当天就把材料拍齐传好，别拖到截止前几小时。以教育部和报考点官方发布为准。</div>
+      <a class="src" href="https://www.xit.edu.cn/yjsfk/2026/1126/c1122a97353/page.htm">🔗 来源：厦门工学院研究生院（2027 研考新政策要点）· 11月26日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">🔍 结构变化</span>
-      <h3>347 万里的三个冷知识：考生"换了一批"、408 统考扩至 68 所、人数降的国家线反而涨了</h3>
-      <ul><li><b>考生结构</b>：跟风考研的人已在这三年里离场，留下来目标更明确——往届生占比持续走高，备考更理性；竞争从"人多"变成"人准"</li><li><b>统考扩大</b>：2027 年全国 438 所招生单位、2040 个专业条目初试含 408，计算机超 90% 院校考 408；今年 <b>68 所院校改考或新增 408</b>（双非占 39 所）——"自命题信息差"择校空间消失</li><li><b>反常识</b>：2026 年全国报名人数继续下降，计算机国家线 A 区却从 260 回弹到 <b>264</b>——决定分数线的是"净名额"（推免挤压后的统考名额），不是总报名人数</li></ul>
-      <div class="ai"><b>💡 对考生/家长意味着什么：</b>择校别看"报名降了多少"，要拉出<b>统考净名额和推免比例</b>：一所学校报名降 20% 但统考名额降 30%，它反而变难了。头部院校 AI/大模型方向报录比仍在 15:1 以上，分层在加剧。</div>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzA4OTE4MjIwMA==&mid=2666276216&idx=6&sn=f5b72f53f5252b52a889d90514d90034&chksm=8a9274e030770da76b7f6a6f486ebf246fad1b153691db73923a240bfad84dccc7bbfd2fcc33#rd">🔗 来源：王道在线（计算机考研报录比与国家线分析）· 11月27日</a>
+      <span class="tag hot">⚖️ 复试新规</span>
+      <h3>2026 研考复试七点变化：复试时间全国统一、村官 15 分加分取消、更看本科过程证据</h3>
+      <ul><li><b>时间统一</b>：复试时间由教育部统一确定——一志愿落榜考生将与全国落榜者同步进调剂市场，<b>调剂竞争密度被压缩</b>，要复试、调剂双线准备</li><li><b>加分调整</b>：取消"选聘高校毕业生到村任职"15 分加分，保留西部计划等 10 分加分及退役士兵加分；三等战功退役人员可申请免初试</li><li><b>考察倾斜</b>：更看专业能力素质、科研潜质与一贯学业表现——本科绩点、科研项目、竞赛、毕业论文等"过程性证据"权重上升</li></ul>
+      <div class="ai"><b>💡 对考生/家长意味着什么：</b>复试"看过程"意味着<b>大三、大四的准备比考前突击更值钱</b>。低年级家长尤其注意：孩子的绩点、科研与竞赛经历，正在从"简历好看"变成"实打实的复试分"。以各校复试细则为准。</div>
+      <a class="src" href="https://kaoyan.xdf.cn/202611/15523253.html">🔗 来源：新东方考研网（2026 研考复试新规七点变化）· 11月检索</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">⚖️ 高校通报</span>
-      <h3>武汉大学、安徽大学同日通报：教师违规使用科研经费，两人均被免职</h3>
-      <ul><li><b>武大</b>：针对教师曾某某被举报事件，武汉大学 26 日发布通报，认定其<b>违规使用科研经费</b>，作出免职处理</li><li><b>安徽大学</b>：针对副校长付某被举报事件，安徽省教育厅 26 日发布通报，认定违规使用科研经费，付某被免职</li><li><b>同期</b>：中央纪委连打三"虎"，中宣部原副部长蔡赴朝被开除党籍等——高校与宣传系统反腐同频推进</li></ul>
-      <div class="ai"><b>💡 对考生/家长意味着什么：</b>科研经费规范直接关系<b>研究生培养环境</b>——导师经费被挪用，学生往往是最直接的"劳动力"。择校看导师时，除了论文产出，其课题组的经费合规与学生口碑同样值得打听。</div>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MTI0MDU3NDYwMQ==&mid=2657993299&idx=1&sn=5081beeee3904feaf85056edf7dac879&chksm=7b2426bead0454ff72c7b3308df886170e4f9f7fc6d51f4ebc3f7c670307af26622fbc7aeaf4#rd">🔗 来源：央视新闻·新闻来了（武大、安徽大学通报）· 11月27日</a>
-    </div>
-
-    <div class="card">
-      <span class="tag hot">🏅 科研格局</span>
-      <h3>自然指数科研城市榜单：北京蝉联全球第一，上海、南京分列二三位——中国城市首次包揽前三</h3>
-      <ul><li><b>榜单</b>：英国《自然》杂志增刊《2026 自然指数-科研城市》发布，北京在 2025 年蝉联全球科研城市榜首，上海第二、南京第三——<b>中国城市首次包揽前三</b></li><li><b>另一条</b>：由我国专家牵头制定的 AI 训练数据质量国际标准（ISO/IEC 5259-4）已被欧洲相关机构采纳，成为 30 余个欧洲国家 AI 合规评估的重要技术参考</li></ul>
-      <div class="ai"><b>💡 对考生/家长意味着什么：</b>孩子读研选城市时，<b>科研城市的"集群效应"比单校排名更实在</b>：北京、上海、南京的实验室、实习与产业机会密度是复利型资源——留在科研头部城市读书，见识和机会的边界完全不同。</div>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MTI0MDU3NDYwMQ==&mid=2657993299&idx=1&sn=5081beeee3904feaf85056edf7dac879&chksm=7b2426bead0454ff72c7b3308df886170e4f9f7fc6d51f4ebc3f7c670307af26622fbc7aeaf4#rd">🔗 来源：央视新闻·新闻来了（自然指数科研城市榜单）· 11月27日</a>
+      <span class="tag hot">🎯 志愿趋势</span>
+      <h3>"零调剂 + 大类自由选专业"扩围：北科大满六保一、华南理工 100% 自由分流</h3>
+      <ul><li><b>零调剂</b>：北京科技大学在所有高考改革省份实施"满六保一"；对外经贸大学全国普通批实施专业志愿零调剂；广州大学、中国矿业大学（北京）等也在所在省份跟进</li><li><b>自由分流</b>：东北大学大类内不限接收人数；华南理工 20 个专业类分流不设上下限、按意愿 100% 自由选择；西安交大 7 个"领军班"类内任选</li><li><b>政策背景</b>：2026 年教育部明确要求高校"严控大类招生的数量和规模"、原则上按专业招生</li></ul>
+      <div class="ai"><b>💡 对考生/家长意味着什么：</b>"零调剂"和"自由分流"直接回应了家长最怕的<b>"被调到不喜欢的专业"</b>。填志愿时优先查目标校是否承诺零调剂、大类分流是否自由——这两条比学校名气更影响孩子四年的体验。以各校官方招生章程为准。</div>
+      <a class="src" href="https://www.sczk.com.cn/News/936ffa8d294944538f1158bf9ebc4f9c.html">🔗 来源：四川招考网（院校专业组零调剂与大类自由分流盘点）· 11月检索</a>
     </div>
   </div>
 
@@ -825,40 +813,30 @@
 
 <!-- 职场新闻 -->
   <div class="page" id="p-work">
-<div class="section-title">数据截至 11月27日 · 政策给文件号，数据注明口径</div>
+<div class="section-title">数据截至 11月30日 · 政策给文件号，数据注明口径</div>
 
     <div class="card">
-      <span class="tag hot">🎓 技工教育</span>
-      <h3>人社部等五部门印发技工教育新意见："十五五"建设一批优质技师学院、100 个优质专业</h3>
-      <ul><li><b>文件</b>：人力资源社会保障部等五部门联合印发《关于推进技工教育高质量特色发展的意见》，明确"十五五"期间我国将<b>建设一批优质技师学院、100 个优质专业</b></li><li><b>信号</b>：技能人才的学历通道与质量标准同步抬升——技工教育从"兜底"转向"高质量特色发展"</li><li><b>关联</b>：企业年金转移接续规程、"十五五"人社规划此前已相继出台，人社政策组合拳聚焦"权益随人走 + 技能有出路"</li></ul>
-      <div class="ai"><b>💡 一句话解读：</b>对中考分流有焦虑的家长，值得记住这组数字：<b>100 个优质专业意味着技工赛道开始有"重点班"</b>。选技师学院时优先看新意见落地后的优质专业名单，比看校名靠谱。</div>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MTI0MDU3NDYwMQ==&mid=2657993299&idx=1&sn=5081beeee3904feaf85056edf7dac879&chksm=7b2426bead0454ff72c7b3308df886170e4f9f7fc6d51f4ebc3f7c670307af26622fbc7aeaf4#rd">🔗 来源：央视新闻·新闻来了（五部门技工教育意见）· 11月27日</a>
+      <span class="tag hot">💰 最低工资</span>
+      <h3>四川上调最低工资：一档 2500 元、二档 2360 元，12 月 1 日起执行（川府规〔2026〕2号）</h3>
+      <ul><li><b>文件</b>：四川省政府 11 月 27 日发布通知，月最低工资标准第一档 <b>2500 元/月</b>（114.9 元/日）、第二档 2360 元/月；非全日制小时标准分别为 25 元、24 元</li><li><b>执行</b>：自 2026 年 12 月 1 日起实施、有效期 3 年；最低工资含个人缴纳的社保和公积金，但<b>不含加班费与特殊环境津贴</b></li><li><b>大盘</b>：2026 年是最低工资集中调整窗口，江苏、浙江、广东、山西、陕西等多地上调；截至 9 月中旬，31 省第一档月最低工资全部突破 2000 元，上海 2740 元居首</li></ul>
+      <div class="ai"><b>💡 一句话解读：</b>最低工资上调不只是"低收入者的事"——它还是<b>失业保险金、病假工资、经济补偿金等的一串计算基数</b>。四川的朋友 12 月起可对照新标准核对工资条，低于标准可向人社部门投诉。</div>
+      <a class="src" href="https://scnews.newssc.org/system/20261129/001657819.html">🔗 来源：四川新闻网（四川上调最低工资标准）· 11月29日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">🛰️ 服务贸易</span>
-      <h3>商务部等 8 部门印发《服务贸易发展"十五五"规划》：25 项任务，AI 服务出海首次成为新业态</h3>
-      <ul><li><b>盘子</b>：规划部署 <b>7 个方面 25 项重点任务</b>，首次从生产性服务和生活性服务两个维度挖掘出口新增长点</li><li><b>新业态</b>：稳妥有序推动<b>云计算、大模型等人工智能相关服务出海</b>，鼓励 AI 企业在防范技术外流前提下整合硬件商、算力商形成"技术+产品+服务"一体化方案</li><li><b>进出口双向</b>：扩大研发设计等生产性服务进口，同时鼓励医疗健康、演出赛事等优质生活性服务进口</li></ul>
-      <div class="ai"><b>💡 一句话解读：</b>货物贸易打的是成本，服务贸易打的是<b>标准与品牌</b>。"AI 服务贸易"写进五年规划，意味着大模型出海从企业行为升级为国家产业政策——相关岗位（跨境运营、合规、本地化）会是新增长点。</div>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=Mzg2MjExNzg1MA==&mid=2247484838&idx=2&sn=0282bfec83631a8a6dc49c61f4eb3bc7&chksm=cfa8c08a633545b66ffa3b885aa34ed194a47924394e982ee0bd0fddaff9cc0a56f0310ad9f2#rd">🔗 来源：每日财经资讯（服务贸易十五五规划要点）· 11月27日</a>
+      <span class="tag hot">👵 超龄劳动</span>
+      <h3>最高法明确：超龄劳动者工资不得低于最低工资，恶意欠薪"必须补"</h3>
+      <ul><li><b>案例口径</b>：针对"过了退休年龄当保洁、月薪 1800 元是否合法"，最高法明确<b>低于最低工资标准必须补足</b>，对恶意欠薪保持高压震慑、加强行政执法与刑事司法衔接</li><li><b>制度支撑</b>：2026 年 7 月 1 日起，人社部等五部门《超龄劳动者基本权益保障暂行规定》施行——我国首部明确超龄劳动者权益的专门规章，要求报酬不低于最低工资、至少每月支付一次、不得克扣拖欠</li><li><b>地方配套</b>：重庆推 35 条举措纳入公共就业服务、探索超龄人员参加工伤保险；上海 28 部门支持返聘退休专技人员</li></ul>
+      <div class="ai"><b>💡 一句话解读：</b>家里有"退而不休"打零工的长辈，这条很实用：<b>退休身份不等于工资可以打折</b>，报酬、休息、按月支付都受规章保护。遇到以"补贴""实物抵扣"发工资的，可依法投诉。</div>
+      <a class="src" href="https://news.qq.com/rain/a/20261129A08V5400">🔗 来源：腾讯新闻（最高法：超龄劳动者低于最低工资必须补）· 11月29日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">🏭 AI+制造</span>
-      <h3>"人工智能+制造"专项行动加速推进：AI 已基本贯穿研发设计、生产制造、质检运维全链条</h3>
-      <ul><li><b>进展</b>：央视联播报道，今年以来我国启动实施"人工智能+制造"专项行动，应用层面 AI 已<b>基本贯穿研发设计、生产制造、质检运维等全链条</b></li><li><b>产业信号</b>：广东算力"十五五"规划明确 2028 年智算破 1000 EFlops、<b>优先国产算力芯片</b>；MiniMax 加快采用华为昇腾、阿里含光——制造端的 AI 底座在换国产</li><li><b>人才端</b>：先进封装高端 PCB 排单已延至 2028 年，SK 海力士混合键合设备订单落地——制造业扩产周期里，设备与工艺工程师需求稳定</li></ul>
-      <div class="ai"><b>💡 一句话解读：</b>"AI+制造"不是概念：<b>质检运维这类岗位正在被重新定义</b>——从"看机器"变成"管 AI 看机器"。制造业从业者最实际的动作是学会用自己产线上的 AI 工具，这是 2027 年最便宜的技能溢价。</div>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzI1OTUzMzQzNw==&mid=2247486426&idx=1&sn=c78b2aa1a72cb36325e867b95d9ead93&chksm=eb0eeff1c5147309b729a2273dc6eb672fe098915c78a9b048cca92f2f3d87c883184bef9b1e#rd">🔗 来源：央视《新闻联播》要闻（AI+制造专项行动）· 11月26日</a><br>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzA3MzEzOTM5NA==&mid=2660828362&idx=1&sn=a41bbe236e3f1f3687d2536bf4a744e0&chksm=85b92a5c2703c86aca1d5957cc02c7e849987e81710db6b918ab9e2984c63d37469a4e2bdb08#rd">🔗 来源：盘前纪要（广东算力规划与国产算力）· 11月27日</a>
-    </div>
-
-    <div class="card">
-      <span class="tag hot">⚖️ AI 冲击</span>
-      <h3>AI 对就业的另一面：SAP 拟在 AI 重组中裁员至少 1 万人；英国央行警示 AI 资金敞口超 4 万亿美元</h3>
-      <ul><li><b>裁员</b>：软件巨头 SAP 拟在 AI 重组中裁员<b>至少 1 万个岗位</b>——传统软件岗位向 AI 产品线迁移，是全球企业软件行业的共同剧本</li><li><b>融资端</b>：英国央行《金融稳定报告》警示<b>流向 AI 的资金放大市场风险、大型云厂商相关敞口超 4 万亿美元</b>；有报告称重点 AI 企业表外承诺约 4.49 万亿美元、接近入表长期债务的 6 倍</li><li><b>算力端</b>：SemiAnalysis 将 2028 年全球 AI 加速器资本开支预期下调 28% 至 7580 亿美元；英伟达已暂停向东南亚四国发运 AI 服务器以符合美国出口管制</li></ul>
-      <div class="ai"><b>💡 一句话解读：</b>三条线拼在一起：<b>AI 节省人力 → 企业裁员重组 → 算力需求预期下修</b>，这是一条真实存在的传导链。个人的对策不是恐慌，而是看清自己岗位在链条里的位置：离"省下来的钱"越近（提效岗），越安全；离"被省掉的成本"越近（重复执行岗），越要早动。</div>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzI1NjQ1MDMxNg==&mid=2247494761&idx=1&sn=0fa177e20f2edb7d4bb8a2b15a2902cc&chksm=eb8009945eaf3bb642a72be11386967e0d842fb1ff26a23dff7791d8e63932856f09a97e3269#rd">🔗 来源：德焱投资·每日资讯（SAP裁员与英国央行警示）· 11月27日</a><br>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzA3MzEzOTM5NA==&mid=2660828362&idx=1&sn=a41bbe236e3f1f3687d2536bf4a744e0&chksm=85b92a5c2703c86aca1d5957cc02c7e849987e81710db6b918ab9e2984c63d37469a4e2bdb08#rd">🔗 来源：盘前纪要（AI资本开支下修与出口管制）· 11月27日</a>
+      <span class="tag hot">🧾 利率新规</span>
+      <h3>央行大额存单门槛降至 10 万元：2027 年 3 月 21 日起施行（个人投资人）</h3>
+      <ul><li><b>文件</b>：央行 11 月 27 日发布《大额存单管理办法》，个人投资人认购起点由 20 万元<b>下调至 10 万元</b>、机构投资人 500 万元，自 2027 年 3 月 21 日起施行</li><li><b>配套</b>：同日发布《人民币存贷款利率管理规定》——取消贷款罚息利率上下限、由金融机构与借款人协商，首次在部门规章中界定"高息揽储"</li><li><b>影响</b>：央行表示，降低门槛有利于拓宽居民<b>财产性收入渠道</b>，预计罚息利率总体有所下行</li></ul>
+      <div class="ai"><b>💡 一句话解读：</b>这是普通人能直接受益的变化：<b>以前 20 万起存的大额存单，以后 10 万就能买</b>，理财门槛降了一半。手头有 10 万闲钱、追求稳的人，2027 年 3 月后可多对比一类产品。</div>
+      <a class="src" href="https://news.qq.com/rain/a/20261130A04JUP00">🔗 来源：央广财经早报（央行大额存单与利率新规）· 11月30日</a>
     </div>
   </div>
 
@@ -866,45 +844,45 @@
 
 <!-- 论文速递 -->
   <div class="page" id="p-paper">
-<div class="section-title">arXiv 速递 · 取 11月25日 批次</div>
+<div class="section-title">arXiv 速递 · 取 11月26日 批次</div>
 
     <div class="card">
-      <span class="tag hot">🧑‍💻 编码智能体</span>
-      <h3>编码 Agent 到底多爱"改不该改的代码"？7660 条真实轨迹逐块归因：新方法 DRA 精确定位多余编辑</h3>
-      <p>Agent 生成的补丁普遍比人类大，通常被解读为"过度修改"——但补丁变大不等于编辑多余。论文提出 Delta Residue Attribution（DRA）：重放 Agent 工作轨迹、把最终补丁的每一块追溯到写入它的步骤，逐块回退并重跑测试来判定"这块改动是否必要"。对 18 个前沿模型在 SWE-bench Verified 与 DeepSWE 上共 <b>7660 条已解决轨迹</b>的实测，给出了多余编辑的规模、类型与来源分布。一句话解读：<b>给 Agent 的"多余动作"做了第一次可复现的量化体检。</b></p>
-      <div class="ai"><b>💡 为什么值得看：</b>用 AI 写代码的人都有体感："它总是顺手改太多"。<b>这篇把体感变成了可测量的证据</b>——未来 Agent 评测会把"改动最小必要性"当硬指标，选工具时多问一句"它多余编辑率是多少"。</div>
-      <a class="src" href="https://arxiv.org/abs/2611.34875">🔗 来源：arXiv 2611.34875 · 11月25日</a>
+      <span class="tag hot">🧑‍💻 提示优化</span>
+      <h3>Simplicity is Enough：把"提示词优化"做成 ReAct 智能体循环，轻量框架胜过复杂方案</h3>
+      <p>论文提出 <b>ReAPO</b>（ReAct Agents for Prompt Optimization）：把"怎么写好提示词"建模成一个 Agent 过程——用 ReAct 循环配上评估与反思工具，让模型自己迭代提示。核心结论是<b>"简单就够了"</b>：不需要复杂的搜索结构，一个会评估、会反思的循环就能有效优化提示。一句话解读：<b>提示词工程正在从"人手工调"变成"Agent 自动调"。</b></p>
+      <div class="ai"><b>💡 为什么值得看：</b>很多人还在手动一遍遍改提示词。这篇的方向是<b>让 AI 自己改进给自己的指令</b>——理解了这条思路，你用任何 AI 工具都可以多问一句"你能不能先评估再改进你的回答"。</div>
+      <a class="src" href="https://arxiv.org/abs/2611.36061">🔗 来源：arXiv 2611.36061 · 11月26日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">👁️ 视觉推理</span>
-      <h3>Solve Vision with Code：同样一道视觉任务，写代码的 Agent 比视频生成模型更靠谱</h3>
-      <p>视频生成模型正被当作"视觉推理器"评测：给首帧和一句指令，看它能否生成正确执行任务的画面——理由是推理"原生发生在视觉媒介里"。论文首次把这条原生路线与符号路线放在<b>相同任务、相同输入、相同输出规格</b>下对照：让编码 Agent 把视觉任务写成代码求解。结论：<b>编码 Agent 是比视频模型更强的视觉推理者</b>。一句话解读：<b>"看起来会想"不等于"真的会想"，把推理翻译成代码反而更稳。</b></p>
-      <div class="ai"><b>💡 为什么值得看：</b>这条对"视频生成=世界模型"的流行叙事是一次冷静的对照实验。<b>判断一个 AI 能不能"推理"，别看它输出的媒介像不像在想，要看它在同条件下的成功率</b>——这可以迁移到你评估任何 AI 产品的标准里。</div>
-      <a class="src" href="https://arxiv.org/abs/2611.34813">🔗 来源：arXiv 2611.34813 · 11月25日</a>
+      <span class="tag hot">🌍 世界模型</span>
+      <h3>LongWM-Bench：给"世界模型"造了一把长时序标尺，任务要连续交互 60—180 秒</h3>
+      <p>世界模型（能预测环境变化的 AI）此前多在短片段上评测。论文推出 <b>LongWM-Bench</b>：<b>300 个任务</b>，目标连续交互时长 60—180 秒，专门测模型能否在长时间跨度里保持世界状态的一致性与可导航性。一句话解读：<b>评测从"看一小段"升级到"陪它走一段"，长程一致性成为新考点。</b></p>
+      <div class="ai"><b>💡 为什么值得看：</b>"世界模型"是今年最热的概念之一，但热归热，得有尺子量。<b>这篇把标尺拉长到分钟级</b>——以后看到某产品宣称"理解物理世界"，可以先问它在长时序基准上表现如何。</div>
+      <a class="src" href="https://arxiv.org/abs/2611.36088">🔗 来源：arXiv 2611.36088 · 11月26日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">🖼️ 负结果</span>
-      <h3>让模型"先画一张图再回答"，准确率反而降 3.7 个百分点：13 组配对的大规模实证</h3>
-      <p>一个流行的假设：语言模型"用词思考"，多模态模型也许"用图思考"——先让它生成一张辅助图，再结合原图回答，应该更聪明。论文在 <b>13 组视觉-语言模型与生成器配对</b>上实测：生成辅助图平均让准确率<b>下降 3.7 个百分点</b>，10 个任务中 9 个下滑；部分任务降幅超 10 点。一句话解读：<b>"画出来"不等于"想清楚"，图像生成目前不是视觉推理的加速器。</b></p>
-      <div class="ai"><b>💡 为什么值得看：</b>和上一条正好是一对：<b>两个方向都在证伪"AI 需要像人一样画图思考"的直觉</b>。负结果论文比正结果更值钱——它帮你省掉为"多模态思维链"类功能付出的溢价。</div>
-      <a class="src" href="https://arxiv.org/abs/2611.34935">🔗 来源：arXiv 2611.34935 · 11月25日</a>
+      <span class="tag hot">🛡️ 模型安全</span>
+      <h3>TrojanMaxxing：用"权重空间编程"一次注入搞定视觉语言模型后门（HN 195 分）</h3>
+      <p>论文提出 <b>TrojanMaxxing</b>：直接在模型权重空间做"一次性编程"，就能给视觉语言模型（VLM）植入后门，无需重新训练。HN 首页 195 分引发关注。一句话解读：<b>后门攻击的门槛在降低——从"要训练"变成"改几个权重"。</b></p>
+      <div class="ai"><b>💡 为什么值得看：</b>随着大家开始下载开源模型权重直接用，<b>"这个权重文件被动过手脚吗"会成为真实风险</b>。这篇是给从业者的提醒：从第三方渠道拿模型，要核对来源与哈希，别直接跑来路不明的权重。</div>
+      <a class="src" href="https://arxiv.org/abs/2611.27425">🔗 来源：arXiv 2611.27425 / Hacker News · 11月26日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">🔢 理论突破</span>
-      <h3>Tokenisation is not in APX：除非 P=NP，不存在多项式时间算法找到"接近最优"的分词器</h3>
-      <p>大模型的第一步是把文本切成 token，怎么切最省（压缩目标或 unigram 对数似然）是个组合优化问题。论文证明：<b>除非 P=NP，任何多项式时间算法都无法保证找到与最优解相差常数因子以内的分词方案</b>——即分词优化不在 APX 近似类中；且在单字符字母表上直接分词已是 APX-难，连 PTAS 都不存在。一句话解读：<b>"怎么切词"这个老工程问题，被证明在复杂性理论上根本做不好。</b></p>
-      <div class="ai"><b>💡 为什么值得看：</b>黎曼猜想刷屏的同一周，这篇提醒大家 AI 的"地基"里也藏着真正的数学难题。<b>它解释了为什么各家模型的分词器各不相同、也各有毛病</b>——不是工程师偷懒，是这个问题本身没有可近似的好算法。</div>
-      <a class="src" href="https://arxiv.org/abs/2611.34938">🔗 来源：arXiv 2611.34938 · 11月25日</a>
+      <span class="tag hot">🧮 量化推理</span>
+      <h3>"被遮住的未来不是隐藏的未来"：修复 MXFP8 注意力里的因果性漏洞</h3>
+      <p>低精度格式（MXFP8）能加速大模型推理，但论文发现：<b>已发布模型中的某些实现存在非因果依赖</b>——计算当前 token 时可能"偷看"到未来信息（掩码遮住了但计算路径仍泄漏）。作者给出因果注意力内核修复这一依赖。一句话解读：<b>为了提速用的低精度技巧，可能悄悄破坏了"不能看未来"的底线。</b></p>
+      <div class="ai"><b>💡 为什么值得看：</b>大模型推理"又快又对"很难兼得，这篇抓的是一个隐蔽 bug：<b>精度优化有时牺牲的是正确性而非只是精度</b>。它提醒评测要看"结果对不对"，而不只是"跑得快不快"。</div>
+      <a class="src" href="https://arxiv.org/abs/2611.36044">🔗 来源：arXiv 2611.36044 · 11月26日</a>
     </div>
   </div>
 
 
 <!-- 深度长文精选 -->
   <div class="page" id="p-essay">
-<div class="section-title">每周五更新 · 本期精选 3 篇 · 截至 11月27日</div>
+<div class="section-title">每周五更新 · 本期精选 3 篇 · 截至 11月30日</div>
 
     <div class="card">
       <span class="tag hot">🧮 数学 × AI</span>
@@ -940,24 +918,32 @@
   <!-- 科技史上的今天 -->
   <!-- 科技史上的今天 -->
   <div class="page" id="p-hist">
-<div class="section-title">科技史上的今天 · 11月27日</div>
+<div class="section-title">科技史上的今天 · 11月30日</div>
 
     <div class="card">
-      <span class="tag hot">📜 1895</span>
-      <h3>诺贝尔签署遗嘱：把 94% 的遗产变成永续奖金——人类历史上最成功的"一页纸"</h3>
-      <p>1895 年 11 月 27 日，阿尔弗雷德·诺贝尔在巴黎瑞典-挪威俱乐部签署了他的最后遗嘱：<b>将约 3100 万瑞典克朗（相当于遗产的 94%）作为基金，其每年利息以奖金形式颁给"为人类带来最大益处"的人</b>——物理、化学、生理或医学、文学，以及和平事业五个领域。这份遗嘱在当时掀起轩然大波：亲属反对、瑞典国王起初不以为然，直到 1897 年由挪威议会接手和平奖裁决、1900 年基金会章程落地、<b>1901 年首届诺贝尔奖颁发</b>。</p>
-      <ul><li><b>设计之妙</b>：奖金只发利息、不动本金——这个"永续基金"结构，与今天的大学捐赠基金、慈善信托是同一个金融原理</li><li><b>争议遗产</b>：和平奖由挪威议会颁发，是诺贝尔刻意做的"超国家"设计——当时挪威与瑞典还是共主联邦</li></ul>
-      <div class="ai"><b>💡 为什么值得看：</b>一个人用一页遗嘱设立了一个 130 年仍在运转的激励机制，<b>比大多数公司都活得久</b>。它示范了一件事：好的制度设计（规则清晰、独立评审、永续本金）能让善意自动复利——这也是 1901 年以来 900 多个获奖名字的来处。</div>
-      <a class="src" href="https://en.wikipedia.org/wiki/Alfred_Nobel">🔗 来源：维基百科 · Alfred Nobel（含遗嘱签署与执行始末）· 11月检索</a>
+      <span class="tag hot">💬 2022</span>
+      <h3>ChatGPT 上线：没有发布会，五天后一百万用户——AI 的"iPhone 时刻"</h3>
+      <p>2022 年 11 月 30 日，OpenAI 把一个叫 <b>ChatGPT</b> 的网页悄悄上线：一篇不长的博客、一个输入框、一行"可能生成不准确信息"的小字，没有发布会、没有演示视频。第一天用户写诗改简历、第三天老师闻到作业里的机器味、<b>第五天注册用户破百万</b>——Facebook 达到百万用了十个月，Instagram 两个半月。两个月后月活过亿，成为史上增长最快的消费级应用之一。</p>
+      <ul><li><b>没有发明新技术</b>：Transformer、预训练、人类反馈强化学习都在它之前——它做的是把这些零件装成普通人愿意打开的产品</li><li><b>连锁反应</b>：谷歌拉响"红色警报"仓促推出 Bard、微软把能力接进 Office 与必应、国内大厂相继发布大模型</li></ul>
+      <div class="ai"><b>💡 为什么值得看：</b>今天正好是 ChatGPT 上线四周年。<b>它证明了"把复杂技术做成人人会用的产品"本身就是伟大的创新</b>——这比谁的模型参数多更值得普通从业者记住。</div>
+      <a class="src" href="https://www.sohu.com/a/1108124811_123047417">🔗 来源：搜狐（11月30日历史上的今天：ChatGPT 上线）· 11月检索</a><br>
+      <a class="src" href="https://www.museumofai.org.uk/nodes/chatgpt-launch">🔗 来源：Museum of AI · ChatGPT Launch 词条</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">🚀 1971</span>
-      <h3>苏联"火星 2 号"着陆舱抵达火星表面：人类第一个碰到火星的人造物体，以坠毁的方式</h3>
-      <p>1971 年 11 月 27 日，苏联火星 2 号探测器释放的着陆舱<b>成为第一个抵达火星表面的人造物体</b>——但因为着陆时间错误，它以每秒约 20 米的速度撞向地面坠毁；与此同时，火星 2 号的轨道器成功进入环绕火星的轨道，成为第一颗火星人造卫星。它携带的苏联国徽与列宁浮雕，随残骸留在了火星大地。四天后，孪生的火星 3 号着陆舱实现了人类<b>第一次软着陆</b>——虽然 90 秒后信号中断。</p>
-      <ul><li><b>同一枚火箭的两种结局</b>：轨道器成功 + 着陆舱坠毁——深空探测的常态是"部分成功"</li><li><b>时代背景</b>：1971 年美苏同时在火星投下探测器，NASA 的"水手 9 号"两周前刚入轨——太空竞赛的火星回合</li></ul>
-      <div class="ai"><b>💡 为什么值得看：</b>从 1971 年的坠毁到今天探测器常态化采样返回，<b>火星工程的起点是"先撞上去，再谈软着陆"</b>。看今天各国新一轮火星任务的失败公告时，这份历史能帮你校准预期：第一步撞上去，在 1971 年已经算里程碑。</div>
-      <a class="src" href="https://en.wikipedia.org/wiki/Mars_2">🔗 来源：维基百科 · Mars 2（着陆舱坠毁与轨道器入轨记录）· 11月检索</a>
+      <span class="tag hot">🪟 2006</span>
+      <h3>Windows Vista 正式发布：那个"最被低估"的 Windows，埋下了现代 Windows 的种子</h3>
+      <p>2006 年 11 月 30 日，<b>Windows Vista</b> 正式发布（开发代号 Longhorn）。它带来全新 Aero 玻璃界面、加强的搜索、Windows DVD Maker、重新设计的网络与音频子系统，也是<b>第一版只能在 NTFS 分区上安装</b>的 Windows。Vista 因硬件要求高、兼容性差口碑不佳，但它引入的 UAC 权限控制、地址空间随机化等安全机制，成为后续 Windows 的基石。</p>
+      <div class="ai"><b>💡 为什么值得看：</b>Vista 常被当成"失败作"，但<b>它其实是一次超前的架构升级</b>——很多安全特性当年被骂麻烦，今天成了标配。看技术产品的成败，时间拉长十年往往有不同答案。</div>
+      <a class="src" href="https://blog.csdn.net/Byeweiyang/article/details/128114103">🔗 来源：CSDN 博客（历史上的今天 11月30日：Windows Vista）· 11月检索</a>
+    </div>
+
+    <div class="card">
+      <span class="tag hot">🚗 1979</span>
+      <h3>Stanford Cart 无人穿越障碍房间：自动驾驶先驱用 5 小时走完一间屋</h3>
+      <p>1979 年，<b>Stanford Cart</b> 在无人干预的情况下，耗时 5 小时"驶"过一间布满障碍物的房间。这台小车配备 3D 视觉，每移动一米就停下来、花 10—15 分钟重新评估环境并决定路径。它源自 Hans Moravec 在斯坦福的博士论文设计——最初目的是研究从地球遥控月球车，后来被重新定义为"自动驾驶"。</p>
+      <div class="ai"><b>💡 为什么值得看：</b>从"每走一米停 15 分钟"到今天的城市 NOA，自动驾驶走了四十多年。<b>这条历史提醒我们：慢不是问题，方向对就行</b>——当年那个走走停停的小车，正是所有自动驾驶配送机器人的鼻祖。</div>
+      <a class="src" href="https://blog.csdn.net/Byeweiyang/article/details/128114103">🔗 来源：CSDN 博客（Stanford Cart 与自动驾驶先驱 Moravec）· 11月检索</a>
     </div>
   </div>
 
@@ -965,38 +951,38 @@
 
   <!-- 新闻联播速览 -->
   <div class="page" id="p-tv">
-<div class="section-title">2026年11月26日《新闻联播》 · 按官方口径归纳</div>
+<div class="section-title">2026年11月29日《新闻联播》 · 按官方口径归纳</div>
 
     <div class="card">
       <span class="tag hot">🏛️ 时政头条</span>
-      <h3>李强会见亚洲开发银行行长神田真人；【新思想引领新征程】聚焦航天开放合作，巴基斯坦各界庆祝巴中航天员携手飞天</h3>
-      <ul><li><b>会见</b>：李强 26 日在京会见亚洲开发银行行长，围绕深化投融资合作、助力区域可持续发展、拓展绿色低碳与基础设施等领域合作交换意见</li><li><b>航天主线</b>：【新思想引领新征程】专题报道我国载人航天国际项目落地——神舟二十四号乘组含首位外籍航天员后，<b>巴基斯坦各界庆祝"携手叩问苍穹"，国际人士评价中国航天国际合作前景广阔</b></li><li><b>基层</b>：【学习贯彻五中全会精神在基层】安徽合肥"一小区一网格一支部"、湖南邵阳养老服务精细化</li></ul>
-      <div class="ai"><b>🎯 解读：</b>联播连续两天把航天国际合作放在显要位置——<b>"中国空间站向全球开放"正在从工程事件升级为外交叙事</b>。下一个观察点：东风着陆场迎接神舟二十三号返回（26 日已完成全系统综合演练）。</div>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzA4MDIyNzQxNw==&mid=2649946411&idx=7&sn=08f1dba48b848a5c4645062093b4c97e&chksm=862e814f0e03b20d006dabd5047a3bf9fc5d5cae9dbf4305c7fd0c9fc72e0bf60fb8d8605eec#rd">🔗 来源：央视新闻联播要闻集锦（2026年11月26日晚间）· 11月26日</a>
+      <h3>【新思想引领新征程】厚植全民法治信仰；【贯彻五中全会精神在基层】辽宁本溪、新疆乌鲁木齐办民生实事</h3>
+      <ul><li><b>法治</b>：专题报道全民普法——2025 年 11 月 1 日《法治宣传教育法》正式实施；全国已有 15 万名普法讲师团成员、222 万名普法志愿者、440 余万名"法律明白人"扎根城乡一线</li><li><b>基层</b>：辽宁本溪把 496 个社区（村）的民生诉求逐一梳理、现场议事解决路灯扰民矛盾；新疆乌鲁木齐结合完整社区建设，把餐厅、卫生站、文体设施打包进居家养老服务中心</li></ul>
+      <div class="ai"><b>🎯 解读：</b>两条主线都落在"把治理做到群众身边"——<b>法治从"事后处罚"转向"事前预防"，基层从"替民做主"转向"问需于民"</b>。观察点："法律明白人"与社区食堂模式能否在更多城市复制。</div>
+      <a class="src" href="https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=7182394865561130636&channelId=1215">🔗 来源：央视新闻·今日《新闻联播》速览（2026.11.29）· 11月29日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">📊 政策产业</span>
-      <h3>一天三份产业文件：《新一代通信网建设实施方案》发布、"人工智能+制造"专项行动推进、服务贸易培育新动能</h3>
-      <ul><li><b>通信网</b>：工信部、国家网信办、国家发改委印发《新一代通信网建设实施方案》——<b>2030 年建成、有序推进 5G-A 与万兆光网、布局低轨卫星互联网、适时开展 6G 建设</b></li><li><b>AI+制造</b>：专项行动报道确认 AI 已基本贯穿研发设计、生产制造、质检运维全链条——工业大模型、智能感知深度融入生产环节</li><li><b>服务贸易</b>："十五五"以"培育发展新动能"为主线，培育"中国服务"品牌，发展人工智能服务贸易等新业态</li></ul>
-      <div class="ai"><b>🎯 解读：</b>三条产业新闻在联播同日出现，是政策信号的密度表达：<b>"连接（6G）+ 智能化（AI+制造）+ 出海（服务贸易）"构成一条完整的产业升级叙事</b>。对普通人：6G 时间表首次写进正式文件，这是本轮最值得记的一句话。</div>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzI1OTUzMzQzNw==&mid=2247486426&idx=1&sn=c78b2aa1a72cb36325e867b95d9ead93&chksm=eb0eeff1c5147309b729a2273dc6eb672fe098915c78a9b048cca92f2f3d87c883184bef9b1e#rd">🔗 来源：CCTV新闻联播·新浪头条（2026年11月26日·共12条）· 11月26日</a>
+      <span class="tag hot">📊 经济民生</span>
+      <h3>县域流通短板加速补齐、新能源装备 recycling 体系成型、"十五五"将改造地下管网约 77 万公里</h3>
+      <ul><li><b>县域消费</b>：商务部数据显示，今年以来累计支持升级改造县乡物流配送网点超 3000 个、新增农产品冷链设施 2000 万立方米——县域市场从"有无补缺"转向"扩容提质"</li><li><b>循环利用</b>：首批风电、光伏、动力电池陆续进入服役末期；广东动力电池拆解园镍钴锰回收率达 99.6%、锂回收率超 90%；到 2030 年退役动力电池将达约 100 万吨</li><li><b>地下管网</b>：我国城市地下管网总长约 390 万公里，"十五五"期间将建设改造约 77 万公里、开展城市地下管网体检</li></ul>
+      <div class="ai"><b>🎯 解读：</b>三条都是"看不见但很重要"的基建与流通投入。<b>县域物流直接关系下沉市场消费能否起来，地下管网是城市安全的里子</b>——这类播报不出彩，但正是"十五五"开局年的节奏底色。</div>
+      <a class="src" href="https://big5.cctv.com/gate/big5/tv.cctv.cn/2026/11/29/VIDEtfjEqHPIjhPqSd4ufooP261129.shtml">🔗 来源：央视网《新闻联播》20261129 主要内容 · 11月29日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">🏠 民生快讯</span>
-      <h3>医保平台上线"连续用药管理"、我国首次省间省内绿电联合交易、雄安卫星总装测试中心投运</h3>
-      <ul><li><b>医保</b>：全国统一医保信息平台上线<b>"连续用药管理"</b>功能——参保人可便捷查询个人用药与购药记录，覆盖全国所有定点医疗机构和药店</li><li><b>电力</b>：我国首次开展省间省内绿电联合交易——绿电跨省调配迈出市场化新步</li><li><b>航天配套</b>：雄安卫星总装、集成与测试中心正式投入运行；海太长江隧道首线成功穿越长江；呼和浩特盛乐国际机场通航</li><li><b>反腐</b>：中央宣传部原副部长蔡赴朝严重违纪违法被开除党籍</li></ul>
-      <div class="ai"><b>🎯 解读：</b>民生条里最实用的是<b>医保"连续用药管理"</b>——家里有长期服药老人，第一次能在手机上把用药记录查全。其余三件（绿电、雄安卫星中心、越江隧道）都是"基建日常"，但叠加起来看，是"十五五"开局年基础设施的节奏感。</div>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzA4MDIyNzQxNw==&mid=2649946411&idx=7&sn=08f1dba48b848a5c4645062093b4c97e&chksm=862e814f0e03b20d006dabd5047a3bf9fc5d5cae9dbf4305c7fd0c9fc72e0bf60fb8d8605eec#rd">🔗 来源：央视新闻联播要闻集锦（联播快讯·国内）· 11月26日</a>
+      <span class="tag hot">🏠 联播快讯</span>
+      <h3>雪龙号穿越西风带、贺岁档开启；我国首次明晰划定非常规水用水领域</h3>
+      <ul><li><b>科考</b>：中国第 43 次南极考察队"雪龙"号平稳完成首次西风带穿越，靠精准天气预报与科技助力</li><li><b>文化</b>：2026 电影贺岁档开启，"跟着电影游中国"海外放映在斯里兰卡科伦坡启动</li><li><b>国内快讯</b>：我国首次明晰划定非常规水用水领域；厦门口岸出入境旅客量突破 600 万人次；上合组织（连云港）国际物流园前 10 月物流量同比增长超 14%；西藏那曲梅帕塘水库并网发电</li></ul>
+      <div class="ai"><b>🎯 解读：</b>快讯里最实用的是<b>"非常规水用水领域划定"</b>——再生水、雨水等怎么用有了明确边界，关系缺水城市的水资源调度。整体看，这条是"科考 + 文化 + 基建"三条线的日常推进。</div>
+      <a class="src" href="https://www.toutiao.com/a7713570419655131691">🔗 来源：今日头条·今日《新闻联播》速览（2026.11.29）· 11月29日</a>
     </div>
 
     <div class="card">
       <span class="tag hot">🌍 国际快讯</span>
-      <h3>世贸总干事评价中国入世 25 年；沙特港口及炼油厂遭胡塞袭击；中方敦促日本销毁在华遗弃化学武器</h3>
-      <ul><li><b>世贸</b>：中国常驻世贸组织代表团在日内瓦主办"中国加入世贸组织 25 周年"高级别对话会，总干事高度评价中国的发展成就与对世界的贡献</li><li><b>中东</b>：联播快讯报道<b>沙特港口及炼油厂遭胡塞武装袭击</b>——拉斯塔努拉炼油枢纽遇袭直接推升国际油价三连涨</li><li><b>对日</b>：中方敦促日本尽快销毁在华遗弃化学武器；外交部就日本船只侵闯钓鱼岛领海提出严正交涉</li></ul>
-      <div class="ai"><b>🎯 解读：</b>"沙特炼油厂遭袭"进联播快讯，说明中东能源风险已经到了<b>官方认为有必要告知国内观众的程度</b>——对应到生活端，就是国内油价下调窗口后的下一轮调价预期会重新绷紧。</div>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzA4MDIyNzQxNw==&mid=2649946411&idx=7&sn=08f1dba48b848a5c4645062093b4c97e&chksm=862e814f0e03b20d006dabd5047a3bf9fc5d5cae9dbf4305c7fd0c9fc72e0bf60fb8d8605eec#rd">🔗 来源：央视新闻联播要闻集锦（联播快讯·国际）· 11月26日</a>
+      <h3>日本人士批长崎篡改南京大屠杀展陈；伊朗称取消军事行动地理范围限制；胡塞称多次打击沙特</h3>
+      <ul><li><b>对日</b>：日本长崎市将核爆资料馆"南京大屠杀"展陈解说改为"南京事件"，日本人士指出这是篡改历史的错误行为、"不可接受"；首尔举行日本生化战罪行学术研讨会，敦促日方清除日遗化武毒害</li><li><b>国际快讯</b>：伊朗称将取消军事行动地理范围限制；内塔尼亚胡与埃森科特开始组阁谈判；也门胡塞武装称对沙特发动多次打击；秘鲁北部因超强厄尔尼诺遭强降雨；美国两架客机发生擦碰事故</li></ul>
+      <div class="ai"><b>🎯 解读：</b>历史问题与地区安全同框出现，是近期联播国际部分的常见结构。<b>"伊朗取消军事行动地理范围限制"值得盯</b>——它与霍尔木兹海峡通行、油价直接挂钩，观察者看后续措辞与实际行动是否一致。</div>
+      <a class="src" href="https://big5.cctv.com/gate/big5/tv.cctv.cn/2026/11/29/VIDEtfjEqHPIjhPqSd4ufooP261129.shtml">🔗 来源：央视网《新闻联播》20261129 国际快讯 · 11月29日</a>
     </div>
   </div>
 
@@ -1004,47 +990,49 @@
 
   <!-- 地缘热点 -->
   <div class="page" id="p-geo">
-<div class="section-title">数据截至 11月27日 · 近 24-72 小时国际热点</div>
+<div class="section-title">数据截至 11月30日 · 近 24-72 小时国际热点</div>
 
     <div class="card">
       <span class="tag hot">🛢️ 波斯湾</span>
-      <h3>沙特最大炼油厂遇袭 + 吉赞炼油厂火灾 1 名工人死亡 + 霍尔木兹油轮触雷：能源设施一周内三连击</h3>
-      <ul><li><b>拉斯塔努拉</b>：胡塞武装宣称袭击沙特最大炼油厂（炼油能力约 55 万桶/日、毗邻全球最大原油出口终端之一），NASA 与行星实验室卫星图像显示浓烟覆盖约 600 平方公里；沙特联军称仅拦截 4 架无人机，各方说法不一</li><li><b>吉赞</b>：沙特多国联军 26 日证实西南部吉赞炼油厂遭袭起火，火灾已扑灭、<b>一名工人死亡</b>，部分生产临时中断</li><li><b>海上</b>：伊朗革命卫队称两艘油轮在霍尔木兹海峡北侧触雷爆炸起火，其中一艘载有超 200 万桶原油；科威特境内爆炸伊方否认；UKMTO 已收到船只遇袭报告</li></ul>
-      <div class="ai"><b>🎯 解读：</b>三个袭击都指向同一件事——<b>沙特原油"出门"的第一站和全球五分之一海运石油的咽喉同时被威胁</b>。关键观察变量照旧：海峡油轮通行数据（Vortexa 显示 11 月通行量反而回升）与航运保险费率，比任何声明都诚实。</div>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzcxMDUyNDgzNQ==&mid=2247483683&idx=1&sn=97a3b6a68fdbd88263425094e5fa6f28&chksm=f4a708d390ce4f1e2b1dbf9cf13d90714fdd1fd42527031965de9d3229fc437b5ceb2b6eb5ec#rd">🔗 来源：远观时局（沙特最大炼油厂遇袭、油轮触雷）· 11月27日</a><br>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MjM5NzgxMjEyMg==&mid=2454245916&idx=1&sn=18fc890a01676b9c3156c2d99456566b&chksm=b055206fb7098a75f88686fb77f523ba301d54114daa781b1127f53a9d1d17014afbe8dc396f#rd">🔗 来源：每日油评（胡塞袭拉斯塔努拉与霍尔木兹通行数据）· 11月27日</a>
+      <h3>霍尔木兹单日第三艘油轮触雷、伊朗称海峡"继续关闭"：超 200 万桶原油轮中招</h3>
+      <ul><li><b>海上</b>：伊朗革命卫队称 29 日当天<b>第三艘油轮在霍尔木兹海峡触雷</b>爆炸起火，其中一艘为载有超 200 万桶原油的超级油轮；伊朗海军司令伊拉尼称海峡将<b>继续保持关闭</b>，"直至敌人承认伊朗国家地位"</li><li><b>油价</b>：WTI 周一一度跌至 79.25 美元（8 月来新低）后回升至 83 美元附近——OPEC+ 维持产量至 2027 年一季度，供应过剩预期压制价格</li></ul>
+      <div class="ai"><b>🎯 解读：</b>触雷事件与"海峡关闭"表态密集出现，但油价反而下探——<b>说明市场目前更认"供应过剩"而非"通道中断"</b>。真正的观察指标是航运保险费率与实际通行量，而非声明；一旦通行数据恶化，风险溢价会瞬间回补。</div>
+      <a class="src" href="https://so.html5.qq.com/page/real/search_news?docid=70000021_4156b0cc05c79152">🔗 来源：腾讯搜索（霍尔木兹油轮触雷与伊朗表态）· 11月30日</a><br>
+      <a class="src" href="https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=3133344632481142247&channelId=1215">🔗 来源：央视新闻·国际新闻早知道（海峡关闭）· 11月30日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">📈 油价</span>
-      <h3>油价三连涨：布伦特逼近 92 美元、三日累涨 8.1%；周日 OPEC+ 会议或维持配额至 2027 年一季度</h3>
-      <ul><li><b>价格</b>：WTI 收 84.91 美元（+1.47%）、布伦特 91.67 美元（+1.14%），<b>三日累涨约 8.1%</b>；同期国内成品油自 26 日 24 时下调（92 号汽油重返"7 元时代"）——内外价格走势相反</li><li><b>本质</b>：路透援引分析师测算，10 月全球石油供应仍略有盈余——<b>眼下涨的是"担忧"，还不是真实的供应缺口</b></li><li><b>周日关键会</b>：OPEC+ 部长级会议 11/29 召开——阿联酋已退出、伊哈要求上调产能估算，知情人士称至少 2027 年一季度维持现有配额不变</li></ul>
-      <div class="ai"><b>🎯 解读：</b>风险溢价驱动的涨价<b>随时可能因局势降温而回吐，也可能因一次更大的袭击再度跳涨</b>——它不构成趋势。对普通人唯一确定的锚：国内油价窗口每 10 个工作日调一次，地缘溢价最终会部分传导到油箱。</div>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzcxMDUyNDgzNQ==&mid=2247483683&idx=1&sn=97a3b6a68fdbd88263425094e5fa6f28&chksm=f4a708d390ce4f1e2b1dbf9cf13d90714fdd1fd42527031965de9d3229fc437b5ceb2b6eb5ec#rd">🔗 来源：远观时局（油价定价与OPEC+会议前瞻）· 11月27日</a>
+      <span class="tag hot">🇾🇪 也门</span>
+      <h3>胡塞 48 小时内五次打击沙特、沙特联军拦截 3 枚导弹；巴基斯坦宣布向沙特出兵</h3>
+      <ul><li><b>互袭</b>：胡塞武装称 29 日晚对沙特艾哈萨天然气设施、利雅得国民卫队、吉达港等目标实施<b>五次军事行动</b>；沙特联军称拦截并摧毁 3 枚弹道导弹，并打击也门荷台达港</li><li><b>外援</b>：巴基斯坦三军新闻局 29 日称已为赴沙部队举行欢送仪式，在既有防务框架下履行职责；此前巴、沙、土三国在伊斯兰堡举行防务会议</li><li><b>转机</b>：胡塞称对阿曼斡旋的"全面停火、重开机场港口"倡议作出<b>积极回应</b>，沙特尚未回应</li></ul>
+      <div class="ai"><b>🎯 解读：</b>"打"与"谈"同时进行：军事升级与停火倡议并行，是典型的谈判施压结构。<b>关键变量是沙特是否回应阿曼倡议</b>——若接，能源设施风险溢价可能快速回落；若拒，巴基斯坦出兵会让冲突更区域化。</div>
+      <a class="src" href="https://wap.ycwb.com/ikimvjjthk/content_54360754.htm">🔗 来源：羊城晚报·早安世界（胡塞打击沙特、巴基斯坦出兵）· 11月30日</a><br>
+      <a class="src" href="https://cj.sina.com.cn/articles/view/7857201856/1d45362c001908wd3f">🔗 来源：新浪国际热点（胡塞积极回应停火倡议）· 11月30日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">🇨🇳🇺🇸 贸易</span>
-      <h3>美"301 产能过剩"调查落地：对华拟征 20%、谈判破裂或升至 40%；中方 11/28 起暂停镓锗锑对美管制第二款</h3>
-      <ul><li><b>美方</b>：USTR 公布 301 调查拟议措施，对包括中国在内的 14 个经济体加征关税——对华 20%（部分商品叠加现有关税后总税率更高），若谈判破裂可能升至 40%；程序上仍需听证，最早 2027 年 1 月生效</li><li><b>中方回应</b>：商务部称 301 调查是典型单边主义、严重违反世贸规则，中方坚决反对；外交部反对借"产能过剩"政治操弄</li><li><b>中方"缓"的一手</b>：商务部公告<b>11 月 28 日至 2027 年 1 月 27 日暂停对美出口管制公告第二款</b>（镓、锗、锑、超硬材料、石墨相关）——为对话铺路的姿态性安排</li></ul>
-      <div class="ai"><b>🎯 解读：</b>把两个动作放一起读：<b>美方"加税+听证"在铺下一阶段的杠杆，中方"暂停管制+保留恢复权"在留对话的窗口</b>。真正的压力点在 1 月——中美休战协议到期、新关税生效，两个日期是同一个月。</div>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=Mzg2MjExNzg1MA==&mid=2247484838&idx=2&sn=0282bfec83631a8a6dc49c61f4eb3bc7&chksm=cfa8c08a633545b66ffa3b885aa34ed194a47924394e982ee0bd0fddaff9cc0a56f0310ad9f2#rd">🔗 来源：每日财经资讯（301关税与中方暂停管制对读）· 11月27日</a>
+      <span class="tag hot">🇺🇦 俄乌</span>
+      <h3>泽连斯基"重大让步"：愿沿接触线停火谈判；库什纳盛赞普京引乌欧不满</h3>
+      <ul><li><b>松口</b>：泽连斯基 29 日表示，因俄方拒绝撤军，基辅提议双方在<b>现有阵地停止军事行动</b>、通过外交解决，称这已是"非常大的妥协"</li><li><b>仍在打</b>：俄国防部称一夜摧毁 1017 架乌固定翼无人机、打击乌军工厂与桥梁；乌方称打击布良斯克州俄军后勤设施——"以打促谈"逻辑未变</li><li><b>插曲</b>：特朗普女婿、和平特使库什纳称普京是"政治大师"、冲突已成"代理人战争"，乌克兰国会外交事务委员会主席要求将其踢出谈判团队</li></ul>
+      <div class="ai"><b>🎯 解读：</b>这是俄乌冲突以来基辅在领土立场上最明确的一次松动，<b>但"沿接触线停火"等于默认现实控制线，本身就是艰难让步</b>。观察指标：俄方是否回应、美方特使人事是否生变——谈判桌的构成，往往比表态更能说明走向。</div>
+      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzcwNDMxODY1OA==&mid=2247484466&idx=1&sn=4e4beb1011c4a84635bbf6561a5b65c8&chksm=f5de6d06fd51b7ca087667dcf4bfe9fea77e387347ffc684b0f26dbd6e767b0986a95e9c5198#rd">🔗 来源：11月30日全球要闻汇总（泽连斯基让步与库什纳风波）· 11月30日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">🇯🇵 东海</span>
-      <h3>日本船只侵闯钓鱼岛领海：中方提出严正交涉，海警依法管控；同时敦促日方尽快销毁在华遗弃化学武器</h3>
-      <ul><li><b>钓鱼岛</b>：针对日本船只非法侵闯钓鱼岛领海，外交部发言人 26 日表示中方已向日方提出严正交涉，中国海警船依法采取必要管控措施</li><li><b>化武</b>：中方敦促日本尽快销毁在华遗弃化学武器——这是历史遗留问题的持续性外交议题</li></ul>
-      <div class="ai"><b>🎯 解读：</b>钓鱼岛方向的消息值得留意它出现的<b>时间点</b>——恰在中方宣布对美暂停关键矿产管制、日韩在同周加息与扩稳定基金的背景下。多线外交同时运行时，单个动作别过度解读，看一周的合辑更准。</div>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MTI0MDU3NDYwMQ==&mid=2657993299&idx=1&sn=5081beeee3904feaf85056edf7dac879&chksm=7b2426bead0454ff72c7b3308df886170e4f9f7fc6d51f4ebc3f7c670307af26622fbc7aeaf4#rd">🔗 来源：央视新闻·新闻来了（钓鱼岛交涉与化武议题）· 11月27日</a>
+      <span class="tag hot">🇮🇱 以色列</span>
+      <h3>内塔尼亚胡组阁谈判"谈崩"：与埃森科特因重大分歧结束会谈，轮替总理提议被否认</h3>
+      <ul><li><b>会谈</b>：获总统授权组阁的正直党领导人埃森科特 29 日与内塔尼亚胡会谈约 2 小时，因"重大分歧"结束；两人此前发表"务实会谈"联合声明</li><li><b>轮替风波</b>：有利库德集团消息称内塔尼亚胡提议两人每年轮流任总理、由对方先任；利库德集团当晚发声明<b>否认</b>该提议</li><li><b>席位</b>：以色列议会 120 席中，内塔尼亚胡阵营 53 席、埃森科特阵营 48 席，均未达 61 席门槛</li></ul>
+      <div class="ai"><b>🎯 解读：</b>组阁卡在"谁先当总理"这个核心问题上，<b>53 + 48 都没过半，说明任何一方都还需要拉拢小党</b>。这在巴以、美伊局势敏感的当口，意味着以色列短期内难有稳定决策核心——留意后续组阁期限是否再次延长。</div>
+      <a class="src" href="https://wap.ycwb.com/ikimvjjthk/content_54360754.htm">🔗 来源：羊城晚报·早安世界（以色列组阁谈判与轮替提议）· 11月30日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">⚔️ 俄乌</span>
-      <h3>乌方证实袭击芬兰湾俄方船只；能源设施互袭持续，多国担忧冲突外溢呼吁谈判</h3>
-      <ul><li><b>袭击升级</b>：乌方证实对芬兰湾俄方船只实施袭击——战场已延伸至波罗的海海域；俄乌继续互袭能源设施</li><li><b>联播口径</b>：国际快讯报道"多国担忧冲突外溢、呼吁保持克制、通过谈判化解分歧"，同时全球粮食安全形势依旧严峻</li><li><b>市场联动</b>：俄乌能源互袭是欧洲能源价格上行的主因之一，欧洲电价与通胀承接了战场的每一发导弹</li></ul>
-      <div class="ai"><b>🎯 解读：</b>芬兰湾袭击把战场从黑海方向又开了一条海上线。<b>对国内读者最相关的传导链：欧洲能源价格 → 欧洲购买力 → 国内光伏家电出口订单</b>；谈判窗口每一次被军事行动推迟，这条链就多承压一分。</div>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzU4OTI3Mjk3MA==&mid=2247484221&idx=2&sn=e354c1bebdaf8a7c748b5b03ce8f8eed&chksm=fc746c249d54ecb127ad62a22126950aebe1a96315a283f68cf042a9eef552e07172c3e9ddf9#rd">🔗 来源：2026年11月26日《新闻联播》（国际要闻归纳）· 11月26日</a>
+      <span class="tag hot">🇯🇵 日本</span>
+      <h3>高市内阁支持率 41%、不支持率首超支持率；长崎篡改南京大屠杀展陈引批评</h3>
+      <ul><li><b>民调</b>：《每日新闻》29 日民调显示高市早苗内阁支持率降至 <b>41%</b>（追平该调查最低），不支持率升至 45%、首次超过支持率创下新高</li><li><b>献金丑闻</b>：高市担任代表的自民党支部被曝接受同一建筑企业旗下 4 家公司合计 3000 万日元政治献金，涉嫌分散捐款规避《政治资金规正法》</li><li><b>历史问题</b>：长崎将核爆资料馆"南京大屠杀"解说改为"南京事件"，遭日本人士批评为篡改历史；11 月 28—29 日横滨等地民众集会反对修宪扩军</li></ul>
+      <div class="ai"><b>🎯 解读：</b>不支持率反超 + 政治献金丑闻 + 历史问题争议三件事叠加，<b>高市政权正面临执政以来最集中的压力</b>。对周边国家而言，修宪扩军动向与历史认知问题需要持续、冷静地跟踪。</div>
+      <a class="src" href="https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=7182394865561130636&channelId=1215">🔗 来源：央视新闻（长崎篡改展陈引批评）· 11月29日</a><br>
+      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzcwNDMxODY1OA==&mid=2247484466&idx=1&sn=4e4beb1011c4a84635bbf6561a5b65c8&chksm=f5de6d06fd51b7ca087667dcf4bfe9fea77e387347ffc684b0f26dbd6e767b0986a95e9c5198#rd">🔗 来源：11月30日全球要闻汇总（高市内阁民调）· 11月30日</a>
     </div>
   </div>
 
