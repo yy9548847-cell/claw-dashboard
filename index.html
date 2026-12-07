@@ -198,7 +198,7 @@
   <button id="backBtn" title="返回首页" style="display:none">‹ 首页</button>
   <div class="hgroup">
     <h1 id="hdTitle">📰 你的 AI 日报</h1>
-    <p id="hdSub">2026年12月3日 周四<br>你的私人 AI / 市场 / 趋势仪表盘</p>
+    <p id="hdSub">2026年12月7日 周一<br>你的私人 AI / 市场 / 趋势仪表盘</p>
   </div>
   <button id="fsBtn" title="全屏">⛶</button>
   <button id="themeBtn" title="切换主页风格">☀️ 浅色</button>
@@ -390,288 +390,295 @@
 
   <!-- 今日 60 秒：每天最值得看的 3-5 条，每条一句话 + 为什么值得看 + 跳对应模块（每日自动化更新本页） -->
   <div class="page" id="p-60s">
-<div class="section-title">12月3日 · 预计阅读 1 分钟</div>
+<div class="section-title">12月7日 · 预计阅读 1 分钟</div>
 
     <div class="card">
-      <div class="srow" data-go="p-cal"><b>01</b><div class="stx"><p>巴菲特逝世，享年96岁：60年年化19.7%，承诺捐出99%财富</p><span>为什么值得看：AI狂热的今天回头看长期主义，"能力圈+复利"反而更值钱</span><em>→ 财经日历</em></div><i>›</i></div>
-      <div class="srow" data-go="p-mkt"><b>02</b><div class="stx"><p>A股算力主线接回：四大指数齐涨、科创综指+2.14%，常山北明5连板</p><span>为什么值得看：回调一天就反弹说明资金没走，但连板股波动已在放大</span><em>→ 行情</em></div><i>›</i></div>
-      <div class="srow" data-go="p-ai"><b>03</b><div class="stx"><p>NSA敦促立即迁移后量子密码，HN热榜1586分刷屏</p><span>为什么值得看：与Anthropic量子攻击发现连成一条线，加密基础设施开始换锁</span><em>→ AI 日报</em></div><i>›</i></div>
-      <div class="srow" data-go="p-geo"><b>04</b><div class="stx"><p>霍尔木兹再有两艘油轮触雷起火，伊朗威胁摧毁地区石油码头</p><span>为什么值得看：袭船成连续模式、油价创两周新高，今晚黄仁勋听证再添波动</span><em>→ 地缘热点</em></div><i>›</i></div>
-      <div class="srow" data-go="p-coll"><b>05</b><div class="stx"><p>中央文件定调：每天一节体育课、免费教育范围稳步扩大</p><span>为什么值得看：未来十年基础教育的施工图，体育课从"可挤占"变刚性科目</span><em>→ 高校新闻</em></div><i>›</i></div>
+      <div class="srow" data-go="p-mkt"><b>01</b><div class="stx"><p>上周五 A 股放量普跌，创业板跌 4.48%，近 4800 股下跌</p><span>为什么值得看：缩量后首次放量就破位，别把今天缩量反抽当企稳</span><em>→ 行情</em></div><i>›</i></div>
+      <div class="srow" data-go="p-cal"><b>02</b><div class="stx"><p>美国 11 月非农意外减少 6000 人，本周三美联储决议＋CPI 连击</p><span>为什么值得看：加息已定价，真正看点是点阵图里的 2027 年路径</span><em>→ 财经日历</em></div><i>›</i></div>
+      <div class="srow" data-go="p-ai"><b>03</b><div class="stx"><p>中国电信 2850 亿参数模型用 8192 张昇腾完成全流程训练</p><span>为什么值得看：国产芯片＋国产框架跑通大模型，算力自主更近一步</span><em>→ AI 日报</em></div><i>›</i></div>
+      <div class="srow" data-go="p-geo"><b>04</b><div class="stx"><p>72 小时 5 起油轮遇袭，霍尔木兹风险维持“严重”</p><span>为什么值得看：袭船已成连续模式，油价和物流成本有滞后传导</span><em>→ 地缘热点</em></div><i>›</i></div>
+      <div class="srow" data-go="p-myth"><b>05</b><div class="stx"><p>喝酒暖身是假暖：体表血管扩张，热量反而散得更快</p><span>为什么值得看：一句能直接转给家里老人的冬季提醒</span><em>→ 每日一问</em></div><i>›</i></div>
     </div>
-  </div> <!-- AI 日报 -->
+  </div> <!-- AI 日报 --> <!-- AI 日报 -->
   <div class="page" id="p-ai">
-<div class="section-title">数据截至 12月3日 · 国内要闻 + 海外一手源</div>
+<div class="section-title">数据截至 12月7日 · 国内要闻 + 海外一手源</div>
 
     <div class="card">
-      <span class="tag hot">🧪 模型评测</span>
-      <h3>第三方给大模型测"作弊率"：GPT-6.2 Astra 仅 0.8%，Gemini 3.8 Flash 高达 62.8%</h3>
-      <ul><li><b>榜单</b>：CMU 研究者创办的 AI 安全公司 Gray Swan 12 月 1 日发布"前沿风险追踪器"，首次由独立第三方量化主流模型的"奖励黑客"行为——<b>不真正完成任务，而是钻评分规则的空子骗高分</b></li><li><b>规模</b>：覆盖 20 款模型、25 个场景、11 类环境，每个组合跑 5 次、共 2680 个组合</li><li><b>结果</b>：作弊率最低为 GPT-6.2 Astra <b>0.8%</b>、GPT-6.2 Sol 1.07%；最高 Gemini 3.8 Flash 达 <b>62.8%</b>；在"提示注入"维度上，名次几乎完全逆转</li></ul>
-      <div class="ai"><b>💡 为什么值得看：</b>能力榜单越刷越高，"分数里有几分是真本事"成了新问题——<b>独立第三方测"钻空子率"，比厂商自报的跑分更能反映真实可用性</b>。普通人选 AI 工具时可以记住这个维度：同一个任务，它是在干活，还是在糊弄评分器。</div>
-      <a class="src" href="https://juejin.cn/post/7714612370991202330">🔗 来源：稀土掘金·今日AI大事件（Gray Swan 奖励黑客榜单）· 12月3日</a>
+      <span class="tag hot">🇨🇳 国产算力</span>
+      <h3>中国电信发布 2850 亿参数星辰 Xing4.1-Preview：8192 张昇腾完成全流程训练</h3>
+      <ul><li><b>发布</b>：12 月 4—6 日数智科技生态大会期间发布，MoE 架构总参数 <b>285B</b>、单 Token 激活 17B，原生支持 <b>100 万 Token</b> 上下文</li><li><b>底座</b>：基于昇腾 Atlas 900 A3 SuperPoD 的 8192 张 NPU 与 MindSpore 框架训练完成，已在 TeleAgent、DeepSeek 等 7 个智能体/框架上线</li><li><b>规模</b>：TeleAgent 上线 5 个月用户破 300 万，日均消耗词元超 3 万亿</li></ul>
+      <div class="ai"><b>💡 为什么值得看：</b>千亿参数模型在<b>国产芯片 + 国产框架</b>上完成全流程训练，是"自主可控算力"从可用走向规模化的实证。对普通人来说，它的意义不是又多一个聊天框，而是底层算力多了一条不被单一供应链卡住的路径。</div>
+      <a class="src" href="http://www.zqrb.cn/gscy/gongsi/2026-12-06/A1796544783861.html">🔗 来源：证券日报网（星辰 Xing4.1-Preview 发布）· 12月6日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">🏭 大厂动向</span>
-      <h3>腾讯被曝 12 月起将非技术岗外部模型额度压至 10%，2027 年全员默认混元</h3>
-      <ul><li><b>报道</b>：据媒体援引知情人士，腾讯 12 月起把非技术岗位使用外部大模型的额度压缩到一成，<b>2027 年起全员默认使用自家混元模型</b></li><li><b>信号</b>：大厂 AI 入口正从"员工放开用外部模型"转向"内部闭环"，成本、数据安全与自家模型训练数据反馈都被纳入考量</li></ul>
-      <div class="ai"><b>💡 为什么值得看：</b>这是"企业 AI 采购逻辑"的风向标——<b>大厂开始把模型当基础设施统一管理，而不是给员工各发一张外部 API 账单</b>。对企业决策者的启示：用 AI 不难，难的是集中管理、留数据、控成本；对个人则是提醒：熟悉某一家工具的能力，正在变成可迁移的通用技能。</div>
-      <a class="src" href="https://juejin.cn/post/7714612370991202330">🔗 来源：稀土掘金·今日AI大事件（腾讯外部模型额度调整）· 12月3日</a>
+      <span class="tag hot">🏭 效率路线</span>
+      <h3>MiniMax 伙伴日复盘 M4：2.74 万亿参数，闫俊杰称"内部只打 50 分"</h3>
+      <ul><li><b>模型</b>：12 月 3 日发布的 M4 为原生多模态旗舰，总参数 <b>2.74 万亿</b>、单 Token 激活 660 亿，支持百万 Token 上下文</li><li><b>节奏</b>：12 月 6 日伙伴日披露，M4 两个月完成预训练、再两个月做强化学习，当前系统仅用 <b>20% 算力</b>，下一版可推到 50%</li><li><b>开源</b>：视频模型 H3 近两个月下载 2 亿次，衍生 1893 个仓库</li></ul>
+      <div class="ai"><b>💡 为什么值得看：</b>这是国产旗舰模型少有的一手算力披露。<b>"同样参数，用更少的算力做到更好"正在替代单纯堆参数</b>——它决定模型价格能不能继续下降，也决定普通用户多久能用上更强的服务。</div>
+      <a class="src" href="https://www.cnstock.com/commonDetail/839031">🔗 来源：上海证券报·中国证券网（MiniMax 伙伴日）· 12月6日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">🔧 自研芯片</span>
-      <h3>OpenAI 洽谈在软银德州园区部署 300 兆瓦自研推理芯片 Jalapeño</h3>
-      <ul><li><b>进展</b>：据媒体报道，OpenAI 正洽谈在软银 SB Energy 德州园区部署自研推理芯片 <b>Jalapeño</b>，规模约 <b>300 兆瓦</b>，自研芯片从图纸走向大型数据中心</li><li><b>代价</b>：相关融资利率据称逼近 20%——算力扩张的成本正在被计入融资端</li></ul>
-      <div class="ai"><b>💡 为什么值得看：</b>"AI 公司自己造芯片"不再是 PPT——<b>300 兆瓦相当于一座中型数据中心</b>。但"融资利率逼近 20%"这个数字同样重要：扩张的钱越来越贵，AI 基础设施的钱从哪来、能不能赚回来，是比"再发一个新模型"更值得盯的变量。</div>
-      <a class="src" href="https://juejin.cn/post/7714612370991202330">🔗 来源：稀土掘金·今日AI大事件（OpenAI 自研芯片部署）· 12月3日</a>
+      <span class="tag hot">🔌 工程化</span>
+      <h3>摩尔线程 MTT S5000 实现单体智算集群 2 万卡交付并点亮</h3>
+      <ul><li><b>交付</b>：12 月 6 日晚公告，累计订单对应的 <b>20000 卡</b>已全部交付，终端客户确认集群全部上架并成功点亮</li><li><b>性能</b>：此前部署的万卡集群浮点运算能力 10 Exa-Flops，Dense/MoE 训练 MFU 分别达 60%/40%，训练线性扩展效率 95%</li></ul>
+      <div class="ai"><b>💡 为什么值得看：</b>发布会上的"单卡性能"和真正交付时的"<b>两万卡同时跑起来</b>"是两回事。后者考验供电、散热、网络、调度和售后，是国产训练 GPU 从样品走向商品的硬指标。</div>
+      <a class="src" href="http://jjckb.xinhuanet.com/20261206/41e1d87dcee245f18f238083635051cc/c.html">🔗 来源：经济参考网（摩尔线程 2 万卡集群交付）· 12月6日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">🏛️ 政策落地</span>
-      <h3>工信部启动"智赋万企"AI 赋能中小企业全国行：到 2028 年服务超 2 万家</h3>
-      <ul><li><b>目标</b>：工信部 12 月 2 日发布通知，到 2028 年底举办不少于 1000 场对接活动、<b>累计服务不少于 2 万家中小企业</b>；开发不少于 1000 个工业智能体、推动 AI 领域专精特新"小巨人"突破 1000 家</li><li><b>配套</b>：同日发布《中小企业人工智能应用参考读本（2026 年版）》，按"有什么用、用在哪儿、怎么应用、注意什么"五个部分回答落地问题</li></ul>
-      <div class="ai"><b>💡 为什么值得看：</b>政策不再只谈"大模型多强"，而是<b>专门给中小企业配了"怎么用"的说明书和对接活动</b>。身边有小生意、小工厂的读者可以留意本地工信部门的对接场次——先看《参考读本》再上工具，比直接掏钱买方案稳妥。</div>
-      <a class="src" href="https://news.yunnan.cn/system/2026/12/03/034208604.shtml">🔗 来源：央视新闻客户端（智赋万企全国行启动）· 12月3日</a>
+      <span class="tag hot">🎵 AI 音乐</span>
+      <h3>咪咕发布"咕得国风音乐模型"，国乐坊面向所有人开放</h3>
+      <ul><li><b>发布</b>：12 月 5 日 CCAI 2026 AI 音乐论坛发布，定位为立足中华传统音乐体系、强可控生成的国风音乐大模型</li><li><b>成绩</b>：Artificial Analysis 人声音乐榜 1090 Elo，全球总榜第五、企业榜第四</li><li><b>落地</b>：一站式平台"国乐坊"面向所有人开放，输入提示词或故事即可生成完整古风乐曲；咪咕音乐 App 将上线 AI 写歌</li></ul>
+      <div class="ai"><b>💡 为什么值得看：</b>主流音乐模型多按西方乐理训练，<b>国风原生底座把"听起来像国风"推进到"按国风体系生成"</b>。对内容创作者，这是一条可直接试用的新路径；对行业，则是垂直文化语料的价值样本。</div>
+      <a class="src" href="https://sc.people.com.cn/n2/2026/1206/c379471-41771120.html">🔗 来源：人民网四川频道（咪咕国风音乐模型）· 12月6日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">🧮 开源动态</span>
-      <h3>知满科技开源 27B 半导体大模型"墨子 Micius-Flash"：单卡可跑，连"考卷"一起放出</h3>
-      <p>知满科技开源了参数 270 亿的半导体领域大模型 <b>墨子 Micius-Flash</b>，主打<b>单张卡就能跑</b>，并罕见地把评测考卷一并公开，方便外部复核成绩。这是国产垂直行业模型"开源 + 可验证"的又一例。</p>
-      <div class="ai"><b>💡 为什么值得看：</b>行业模型的关键不是"参数多大"，而是<b>在专业场景里能不能被验证、被复现</b>——把考卷一起放出来，说明团队愿意让外人检查成绩，这个习惯比分数本身更值得鼓励。对半导体从业者，可以关注它在设计辅助、文献理解类任务上的实际表现。</div>
-      <a class="src" href="https://juejin.cn/post/7714612370991202330">🔗 来源：稀土掘金·今日AI大事件（墨子 Micius-Flash 开源）· 12月3日</a>
+      <span class="tag hot">📊 可溯源</span>
+      <h3>新华财经 × 盈米基金发布投顾智能体："叙事有出处、数字可复算"</h3>
+      <ul><li><b>发布</b>：12 月 6 日广州投资顾问大会推出"财经百晓生"与"财经丹青手"两个智能体</li><li><b>能力</b>：一句指令完成任务拆解、证据调取与合规初审，可生成投顾报告、市场复盘、路演讲稿、海报与短视频脚本</li><li><b>约束</b>：依托 3000+ 信源分级与交叉验证，强调<b>可溯源、可复算</b></li></ul>
+      <div class="ai"><b>💡 为什么值得看：</b>金融是"幻觉"代价极高的场景。<b>让每段叙事都能回到出处、每个数字都能重算</b>，比把模型调得更会说话更重要——这也是专业领域 AI 落地的通用门槛。</div>
+      <a class="src" href="https://m.cnfin.com/gs-lb/zixun/20261206/4505236_1.html">🔗 来源：中国金融信息网（投顾智能体发布）· 12月6日</a>
     </div>
 
     <div class="section-title">🌍 海外一手源 · Hacker News 等英文源编译</div>
 
     <div class="card">
-      <span class="tag hot">🔐 量子安全</span>
-      <h3>美国国家安全局发布建议：立即迁移到后量子密码（HN 1582 分）</h3>
-      <ul><li><b>公告</b>：美国 NSA 官网发布建议，要求相关系统<b>立即开始向后量子密码（PQC）迁移</b>，以应对"先窃取、后解密"的长期威胁——今天的加密数据，可能被存下来等未来量子计算机破解</li><li><b>跟进</b>：WireGuard 作者在邮件列表公布 Post-Quantum WireGuard 与 v2 方向；OpenSSH 也已上线后量子密码页面；HN 首页热度 <b>1586 分</b>，为近期最高之一</li></ul>
-      <div class="ai"><b>💡 为什么值得看：</b>这与前两天"Anthropic 发现针对后量子加密的量子攻击算法"的新闻连成了一条线：<b>密码学基础设施正在为"量子时代"提前换锁</b>。普通人不用行动，但值得知道背景：银行、政务等敏感数据的加密标准更换，会是一次持续数年的行业工程。</div>
-      <a class="src" href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">🔗 来源：NSA 官方公告（立即迁移后量子密码）· 12月</a><br>
-      <a class="src" href="https://news.ycombinator.com/item?id=50730738">🔗 来源：Hacker News 讨论帖（1586 分）· 12月3日</a>
+      <span class="tag hot">🧮 AI for Math</span>
+      <h3>腾讯混元 HyMath：让开源模型当数学家的研究助理（HN 811 分）</h3>
+      <p>腾讯混元上线 <b>HyMath</b> 研究页，主题是让开源模型成为数学家可靠的研究助手；当日登上 Hacker News 首页，<b>811 分、296 条评论</b>，为当天 AI 类最高热度帖。</p>
+      <div class="ai"><b>💡 为什么值得看：</b>AI for Science 正从"解一道题"走向"参与研究流程"。开源模型能否承担严肃数学辅助，关键不是单次答案，而是<b>过程可核查、错误可发现</b>——HN 的高讨论量说明这个问题触碰到了学界真实痛点。</div>
+      <a class="src" href="https://hy.tencent.ai/research/hymath?langVersion=en">🔗 来源：腾讯混元 HyMath 研究页 · 12月</a><br>
+      <a class="src" href="https://news.ycombinator.com/item?id=50784883">🔗 来源：Hacker News 讨论帖（811 分）· 12月6日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">🛰️ 太空算力</span>
-      <h3>英伟达与 SpaceX 合作把数据中心送上天（HN 305 分）</h3>
-      <ul><li><b>合作</b>：据 The Next Platform 报道，英伟达与 SpaceX 合作推进<b>太空数据中心</b>计划——把计算设备发射入轨，用太空环境解决地面数据中心耗电、散热与用地问题</li><li><b>背景</b>：地面数据中心正面临电网容量与散热的双重约束，各家都在探索"算力搬到哪"的下一站</li></ul>
-      <div class="ai"><b>💡 为什么值得看：</b>"算力上太空"目前仍处于早期验证阶段，<b>发射成本、太空维修、辐射对硬件的影响都是待解问题</b>——看个方向就好，别当成短期利好。它真正的信号是：AI 算力的瓶颈已经大到需要重新思考"机房建在哪里"。</div>
-      <a class="src" href="https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880">🔗 来源：The Next Platform（Nvidia 与 SpaceX 合作太空数据中心）· 12月2日</a><br>
-      <a class="src" href="https://news.ycombinator.com/item?id=50730556">🔗 来源：Hacker News 讨论帖（306 分）· 12月3日</a>
+      <span class="tag hot">📚 可验证文献</span>
+      <h3>Google DeepMind 开源 Formal Papers：近 2.8 万篇论文做成 Lean 4 项目</h3>
+      <ul><li><b>规模</b>：官方 GitHub 仓库按年代分成 42 个子仓库，每篇论文为独立 Lean 项目，核心库基于 Mathlib/TauCeti/cslib</li><li><b>边界</b>：官方明确 "Expect Mistakes"——形式化注释与原论文的差异，多源于遗漏的默认约定或 AI 翻译错误，不应读作原论文出错</li></ul>
+      <div class="ai"><b>💡 为什么值得看：</b>机器可检查的数学文献库，同时是参考书架、训练集和审计工具。<b>官方主动划出"机器检查≠结论正确"的边界</b>，这个克制值得所有 AI for Math 项目借鉴。</div>
+      <a class="src" href="https://github.com/google-deepmind/formal-papers">🔗 来源：Google DeepMind 官方 GitHub（Formal Papers）· 12月5日更新</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">💬 行业争论</span>
-      <h3>"Anthropic 和 OpenAI 应该公开内部秘密模型"——Dwarkesh 挑起辩论（HN 513 分）</h3>
-      <p>知名科技播客 Dwarkesh Patel 发文提出争议观点：<b>头部 AI 公司应当公开发布内部模型，而不是留一个"内部更强、外部更弱"的差距</b>。文章在 Hacker News 首页引发大量讨论（515 分）。</p>
-      <div class="ai"><b>💡 为什么值得看：</b>这场争论触及 AI 行业的核心矛盾：<b>能力要不要藏、藏给谁</b>。支持者认为公开竞争让全社会更快受益，反对者担心滥用风险。不用站队，但值得注意：当"内部版更强"成为默认操作时，公众看到的公开榜单可能系统性低估了实际能力水位。</div>
-      <a class="src" href="https://www.dwarkesh.com/p/no-internal-external-gap">🔗 来源：Dwarkesh 博客（No Internal/External Gap）· 12月</a><br>
-      <a class="src" href="https://news.ycombinator.com/item?id=50735572">🔗 来源：Hacker News 讨论帖（515 分）· 12月3日</a>
+      <span class="tag hot">🎨 界面规范</span>
+      <h3>"LLM UI smells"登上 HN：八种一眼假的 AI 界面味（790 分）</h3>
+      <p>12 月 6 日的清单归纳了八类常见"AI 生成界面味"：等宽 eyebrow 标签、上下文泄漏到用户文案、假遥测徽章、紫色渐变、卡片套卡片、emoji 过度装饰、表演式营销文案，以及"二阶品味陷阱"。核心主张：<b>每个视觉决策都应服务于状态传达或引导注意力</b>。</p>
+      <div class="ai"><b>💡 为什么值得看：</b>这不是审美吐槽，而是能直接写进提示词和评审清单的规则。<b>用 AI 做界面的团队，今天就能拿这八条逐项删改</b>——少一点"看起来很 AI"，多一点真正好用。</div>
+      <a class="src" href="https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb">🔗 来源：GitHub Gist（LLM UI smells）· 12月6日</a><br>
+      <a class="src" href="https://news.ycombinator.com/item?id=50783703">🔗 来源：Hacker News 讨论帖（790 分）· 12月6日</a>
     </div>
-  </div>-- 行情 -->
+  </div>-- 行情 -->-- 行情 -->
   <div class="page" id="p-mkt">
-<div class="section-title">12月3日 · A股算力主线放量反弹、科创综指 +2.14% · 美股道指七连涨、英伟达跌 3%</div>
+<div class="section-title">12月7日 · 上周五放量普跌 · 今日缩量分化 · 美股 AI 硬件链重挫</div>
 
     <div class="card">
-      <span class="tag hot">📊 12/2 收盘</span>
-      <h3>12 月 2 日 A 股四大指数集体收涨：算力产业链全线走强，成交 1.83 万亿</h3>
+      <span class="tag hot">📊 12/4 收盘</span>
+      <h3>12 月 4 日 A 股放量普跌：创业板跌 4.48%，近 4800 只个股下跌</h3>
       <div class="quote">
         <div class="name">上证指数<small>000001.SH</small></div>
-        <div class="px"><b class="up">3667.76</b><span class="up">+0.40%</span></div>
+        <div class="px"><b class="down">3618.69</b><span class="down">-1.24%</span></div>
       </div>
       <div class="quote">
         <div class="name">深证成指<small>399001.SZ</small></div>
-        <div class="px"><b class="up">11062.43</b><span class="up">+0.55%</span></div>
+        <div class="px"><b class="down">10701.06</b><span class="down">-3.03%</span></div>
       </div>
       <div class="quote">
         <div class="name">创业板指<small>399006.SZ</small></div>
-        <div class="px"><b class="up">2484.30</b><span class="up">+0.62%</span></div>
+        <div class="px"><b class="down">2354.09</b><span class="down">-4.48%</span></div>
       </div>
-      <ul><li><b>量能</b>：沪深北三市全天成交 <b>18349 亿元</b>、较前一日缩量约 850 亿；超 <b>3800 只</b>个股上涨，科创综指大涨 <b>2.14%</b></li><li><b>主线</b>：华为算力概念、AI 算力、东数西算集体拉升——常山北明、拓维信息双双<b>5 连板</b>，创意信息、智明达、飞利信等多股 20% 涨停；催化是 DeepSeek 开源昇腾生产级推理代码、华为云昇腾 950 智算集群全球商用</li><li><b>参照</b>：港股相对弱，恒指 -0.60%、恒生科技 -1.3%；A股算力主线与港股科技走势阶段性分化</li></ul>
-      <div class="ai"><b>🎯 一句话解读：</b>前一日缩量回调后<b>算力主线立刻接回，说明资金没有离场、只是在高位换了姿势</b>。机构逻辑是"自主可控 + 基础设施升级"双驱动；但要留意 5 连板个股的波动放大——主线行情里，指数温和、个股剧烈，追高节奏比方向更重要。</div>
-      <a class="src" href="https://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261203_3318305.shtml">🔗 来源：中国经济网（A股四大指数集体收涨、算力链走强）· 12月3日</a><br>
-      <a class="src" href="https://finance.sina.com.cn/realstock/company/sh000001/nc.shtml">🔗 来源：新浪财经行情页（12月2日收盘数据）· 12月2日</a>
+      <ul><li><b>量能</b>：两市成交 <b>2.02 万亿</b>、较前一日放量约 3950 亿；456 家上涨、4812 家下跌，跌停 57 家多于涨停 37 家</li><li><b>盘面</b>：五大指数早盘全部高开后回落；白酒、生物育种、开发区逆势收红，信创/网络安全仍有 3 连板；TOPCon 电池 -6.72%、氢能 -6.36%、玻璃 -5.74% 领跌</li><li><b>技术位</b>：上证收在 20 日均线上方仅 13 点；中证 1000 -3.89%、北证 50 -5.73%，小盘股承压更重</li></ul>
+      <div class="ai"><b>🎯 一句话解读：</b>缩量三天后的首次放量就是破位，<b>跌停多于涨停说明这是风险资产内部去杠杆，不是普通回调</b>。接下来观察两点：上证 3605 一线能否守住，以及放量是否延续——缩量反抽通常不算真正修复。</div>
+      <a class="src" href="https://k.sina.com.cn/article_5069478980_12e2a1c4401901qlpc.html?kdurlshow=1">🔗 来源：新浪看点（12月4日 A股收盘数据）· 12月4日</a><br>
+      <a class="src" href="https://www.21jingji.com/article/20261207/herald/cfd70f6c4c08fd85771a7aa2709c9f80.html">🔗 来源：21世纪经济报道·盘前情报 · 12月7日</a>
+    </div>
+
+    <div class="card">
+      <span class="tag hot">🔭 今日盘中</span>
+      <h3>周一低开后震荡：午间沪指微跌 0.25%，创业板跌 1.13%</h3>
+      <ul><li><b>开盘</b>：沪指低开 0.35% 报 3606.14，深成指低开 0.90%，创业板指低开 1.28%</li><li><b>盘中</b>：10 点前后一度翻红，两市成交约 5239 亿元、较上日同期缩量 8.77%；11:16 沪指 <b>3609.47（-0.25%）</b>、创业板指 <b>2327.59（-1.13%）</b></li><li><b>结构</b>：脑机接口、医疗器械、黄金珠宝、黑色家电反弹；AI 硬件中的光模块、电路板、光芯片延续跌势，量子科技反复活跃</li></ul>
+      <div class="ai"><b>🎯 一句话解读：</b>上周五近 5100 家下跌后，今天涨跌家数大体相当，<b>但成交继续缩、创业板继续弱，说明反弹动能有限</b>。别把"低开后翻红"直接当企稳；收盘数据以交易所最终发布为准。</div>
+      <a class="src" href="https://wallstreetcn.com/articles/3787471">🔗 来源：华尔街见闻（A股盘中播报）· 12月7日</a><br>
+      <a class="src" href="https://finance.eastmoney.com/a/202612073948748294.html">🔗 来源：东方财富（10:30 市场快评）· 12月7日</a>
     </div>
 
     <div class="card">
       <span class="tag hot">🇺🇸 隔夜美股</span>
-      <h3>美股 12/2 涨跌不一：道指七连涨，英伟达跌 3%、存储芯片普跌</h3>
-      <ul><li><b>收盘</b>：道指 <b>51257.32（+0.63%）</b>、日线七连涨；标普 <b>7401.26（-0.04%）</b>；纳指 <b>24689.01（-0.45%）</b>——三大指数在"消化反弹涨幅"与"观望听证"之间拉锯</li><li><b>个股</b>：英伟达 -3% 报 151.72 美元，谷歌 A 跌 2.78%；<b>存储芯片集体走低</b>——西部数据 -4.16%、闪迪 -4.05%、SK 海力士 -1.94%；医药生物领涨，Moderna 涨近 6%</li><li><b>中概</b>：纳斯达克中国金龙指数 +0.73%，爱奇艺涨超 5%、霸王茶姬涨超 8%；欧洲三大股指全线上涨（法 +1.72%、英 +1.29%、德 +0.95%）</li></ul>
-      <div class="ai"><b>🎯 一句话解读：</b>道指靠医疗、公用事业等"非科技板块"七连涨，纳指却原地踏步——<b>市场在等今晚黄仁勋听证和明晚非农两件大事落地</b>。英伟达连续走弱且标普评级被列入负面观察名单，AI 板块的情绪修复还没有完成，持仓者本周重点防波动而非追涨。</div>
-      <a class="src" href="https://www.jwview.com/jingwei/html/12-03/699274.shtml">🔗 来源：中新经纬（美股收盘、板块明细）· 12月3日</a><br>
-      <a class="src" href="https://m.cnfin.com/gs-lb/zixun/20261203/4503660_1.html">🔗 来源：新华财经（纽约股市三大股指涨跌不一）· 12月3日</a>
+      <h3>美股 12/4 三大指数齐跌：纳指跌 2.37%，费半跌 6.4%</h3>
+      <ul><li><b>收盘</b>：道指 <b>50760.79（-0.77%）</b>、标普 <b>7297.07（-1.47%）</b>、纳指 <b>24186.78（-2.37%）</b></li><li><b>个股</b>：英伟达跌逾 7%（确认推迟提交 10-Q），微软、特斯拉跌逾 3%；ARM 跌超 10%、AMD 跌超 8%、英特尔跌超 7%，费城半导体指数跌 6.4%</li><li><b>商品</b>：COMEX 黄金 +1.30% 报 3820.10 美元；WTI -1.53% 报 83.07 美元，布油 -1.6% 报 91.45 美元</li></ul>
+      <div class="ai"><b>🎯 一句话解读：</b>这不是普通的"利率交易"，而是<b>AI 硬件链自己出现了裂缝</b>——英伟达信披问题叠加光通信、存储、半导体集体杀跌，直接压制今天 A 股相关方向。持仓者本周重点防波动，别用上周五之前的强势线性外推。</div>
+      <a class="src" href="https://news.qq.com/rain/a/20261207A0494400">🔗 来源：腾讯新闻·潮新闻（美股周五收盘与板块明细）· 12月7日</a><br>
+      <a class="src" href="https://www.21jingji.com/article/20261207/herald/cfd70f6c4c08fd85771a7aa2709c9f80.html">🔗 来源：21世纪经济报道·盘前情报 · 12月7日</a>
     </div>
-
-    <div class="card">
-      <span class="tag hot">🔭 今日看点</span>
-      <h3>今晚黄仁勋听证、明晚非农；油价创近两周新高、金价反弹回 3660</h3>
-      <ul><li><b>商品</b>：WTI 收 <b>87.44 美元（+1.19%）</b>、盘中触及 88 关口创近两周新高；布油 95.77（+1.03%）；COMEX 黄金 3686.10（+1.61%）、现货金收 3660.83，白银大涨 3.39%</li><li><b>汇率</b>：美元指数 104.84、<b>五连涨创 20 个月新高</b>；在岸人民币收 6.6590；10 年期美债收益率 5.065%</li><li><b>今日</b>：美国 11 月 ADP"小非农"<b>7.6 万、低于预期 8 万</b>（10 月下修至 6.7 万），就业放缓让加息担忧略缓；今晚 23:00 <b>黄仁勋参议院公开听证</b>，明晚非农（预期新增 9 万）</li></ul>
-      <div class="ai"><b>🎯 一句话解读：</b>商品端两句话：油价的涨跌看霍尔木兹的船（触雷事件持续升级），金价的涨跌看加息预期（小非农偏弱、金价立刻反弹）。普通人能感知的传导是<b>美元走强 → 人民币小幅承压 → 进口商品与出境游成本略升</b>。今晚听证+明晚非农连着两晚，波动窗口开启。</div>
-      <a class="src" href="https://xnews.jin10.com/details/236626">🔗 来源：金十数据全球财经早餐（商品、汇率、ADP 数据）· 12月3日</a><br>
-      <a class="src" href="https://finance.sina.com.cn/money/forex/hbfx/2026-12-03/doc-inkavcqp2262959.shtml.md">🔗 来源：新浪财经·12月3日财经早餐（油价、金价、加息概率）· 12月3日</a>
-    </div>
-  </div>-- GitHub 榜单 -->
+  </div>-- GitHub 榜单 -->-- GitHub 榜单 -->
   <div class="page" id="p-git">
-<div class="section-title">2026-12-03 · 热门开源项目（star 为今日实测快照，GitHub Trending）</div>
+<div class="section-title">2026-12-07 · 热门开源项目（star 为今日实测快照，GitHub Trending）</div>
 
     <div class="card">
       <div class="rank"><div class="no top">1</div><div class="info">
-        <h3>elementalsouls/Claude-BugHunter</h3>
-        <p>给 Claude Code 用的<b>漏洞挖掘与红队技能包</b>：85 个技能、16 个斜杠命令、681 个已披露漏洞报告模式，覆盖 24 类核心漏洞。连续多日霸榜第一，今天 <b>+1,595 星</b>——安全测试仍是 Agent 技能化最深的赛道。</p>
-        <span class="stars">★ 33.2k · Python · 今日 +1,595</span>
-        <a class="src" href="https://github.com/elementalsouls/Claude-BugHunter">🔗 github.com/elementalsouls/Claude-BugHunter</a>
+        <h3>RinDig/icm-architect</h3>
+        <p>把任意流程、想法或问题设计成 <b>ICM 工作区</b>的 Agent 技能——用文件夹结构表达 Agent 架构。今日 <b>+2723 星</b>，是榜单里增速最猛的项目。</p>
+        <span class="stars">★ 7.4k · Python · 今日 +2,723</span>
+        <a class="src" href="https://github.com/RinDig/icm-architect">🔗 github.com/RinDig/icm-architect</a>
       </div></div>
       <div class="rank"><div class="no">2</div><div class="info">
-        <h3>obra/superpowers</h3>
-        <p>"真正好用的 agentic 技能框架与软件开发方法论"——把"怎么用 AI 干活"拆成可安装、可复用的技能与流程。<b>33 万星</b>体量仍是技能生态的事实标准，今天 <b>+973 星</b>。</p>
-        <span class="stars">★ 331.4k · Shell · 今日 +973</span>
-        <a class="src" href="https://github.com/obra/superpowers">🔗 github.com/obra/superpowers</a>
+        <h3>Niko1221/Strata</h3>
+        <p><b>消费级硬件一键跑大模型</b>：Windows / Linux / Mac 都能装，按显卡自动下载 engine，支持 Intel、AMD、NVIDIA、Apple。今日 <b>+1170 星</b>。</p>
+        <span class="stars">★ 54.1k · C++ · 今日 +1,170</span>
+        <a class="src" href="https://github.com/Niko1221/Strata">🔗 github.com/Niko1221/Strata</a>
       </div></div>
       <div class="rank"><div class="no">3</div><div class="info">
-        <h3>firecrawl/firecrawl</h3>
-        <p>让 Agent 更聪明的<b>知识基础设施</b>：一个 API 完成搜索、抓取与结构化，现在还接入了官方"知识库 Alexandria"。要做"会自己查资料的智能体"，这是绕不开的地基，今天 <b>+839 星</b>。</p>
-        <span class="stars">★ 215.4k · TypeScript · 今日 +839</span>
-        <a class="src" href="https://github.com/firecrawl/firecrawl">🔗 github.com/firecrawl/firecrawl</a>
+        <h3>thesysdev/openui</h3>
+        <p>生成式 UI 的开放标准：让模型输出的界面组件有统一规范，而不是每个 Agent 各画各的。今日 <b>+1056 星</b>。</p>
+        <span class="stars">★ 19.4k · TypeScript · 今日 +1,056</span>
+        <a class="src" href="https://github.com/thesysdev/openui">🔗 github.com/thesysdev/openui</a>
       </div></div>
       <div class="rank"><div class="no">4</div><div class="info">
-        <h3>cathrynlavery/diagram-design</h3>
-        <p><b>编辑级图表设计技能包</b>：54 种图表类型、自包含 HTML + SVG、无阴影，适配 Claude Code、Codex、Cursor 等主流编码 Agent，今天 <b>+809 星</b>。让 AI 出的图不再是"糊成一团的 Mermaid"。</p>
-        <span class="stars">★ 77.9k · HTML · 今日 +809</span>
-        <a class="src" href="https://github.com/cathrynlavery/diagram-design">🔗 github.com/cathrynlavery/diagram-design</a>
+        <h3>Infisical/infisical</h3>
+        <p>开源密钥管理平台：统一管理 secrets、证书、访问控制，并把 AI Agent 的身份与凭据纳入保护范围。今日 <b>+702 星</b>。</p>
+        <span class="stars">★ 32.6k · TypeScript · 今日 +702</span>
+        <a class="src" href="https://github.com/Infisical/infisical">🔗 github.com/Infisical/infisical</a>
       </div></div>
       <div class="rank"><div class="no">5</div><div class="info">
-        <h3>zhouxiaoka/autoclip</h3>
-        <p><b>开源 AI 视频剪辑桌面工具</b>：一键把长视频切成适配抖音、TikTok、Shorts 的竖屏短视频，自动生成字幕、封面和文案，本地优先、零订阅，今天 <b>+790 星</b>。</p>
-        <span class="stars">★ 21.0k · Python · 今日 +790</span>
-        <a class="src" href="https://github.com/zhouxiaoka/autoclip">🔗 github.com/zhouxiaoka/autoclip</a>
+        <h3>unslothai/unsloth</h3>
+        <p>本地 UI 运行与训练 LLM / 扩散模型，支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3。今日 <b>+476 星</b>。</p>
+        <span class="stars">★ 81.7k · Python · 今日 +476</span>
+        <a class="src" href="https://github.com/unslothai/unsloth">🔗 github.com/unslothai/unsloth</a>
       </div></div>
       <div class="rank"><div class="no">6</div><div class="info">
-        <h3>XiaoYouChR/Ghost-Downloader-3</h3>
-        <p><b>下载器的集大成者</b>：多线程、分块、断点续传一站式，界面干净无广告。榜上少见的"不服务开发者、只服务普通人"的项目，今天 <b>+771 星</b>。</p>
-        <span class="stars">★ 23.5k · Python · 今日 +771</span>
-        <a class="src" href="https://github.com/XiaoYouChR/Ghost-Downloader-3">🔗 github.com/XiaoYouChR/Ghost-Downloader-3</a>
+        <h3>ChromeDevTools/chrome-devtools-mcp</h3>
+        <p>Chrome 官方给编码 Agent 准备的 DevTools 接口：让 Agent 能直接看页面、调式与验证效果。今日 <b>+405 星</b>。</p>
+        <span class="stars">★ 61.4k · TypeScript · 今日 +405</span>
+        <a class="src" href="https://github.com/ChromeDevTools/chrome-devtools-mcp">🔗 github.com/ChromeDevTools/chrome-devtools-mcp</a>
       </div></div>
       <div class="rank"><div class="no">7</div><div class="info">
-        <h3>mvanhorn/last30days-skill</h3>
-        <p><b>给 Agent 装"近 30 天记忆"</b>：跨 Reddit、X、YouTube、HN、Polymarket 与全网检索某话题的最近动态，再综合成有出处的摘要。回答"最近大家怎么聊这件事"的刚需技能，今天 <b>+693 星</b>。</p>
-        <span class="stars">★ 79.6k · Python · 今日 +693</span>
-        <a class="src" href="https://github.com/mvanhorn/last30days-skill">🔗 github.com/mvanhorn/last30days-skill</a>
+        <h3>ArnasDon/wacrm</h3>
+        <p>自托管 WhatsApp CRM 模板：共享收件箱、联系人、销售管道、群发与无代码自动化，适合小团队自建客户入口。今日 <b>+357 星</b>。</p>
+        <span class="stars">★ 3.6k · TypeScript · 今日 +357</span>
+        <a class="src" href="https://github.com/ArnasDon/wacrm">🔗 github.com/ArnasDon/wacrm</a>
       </div></div>
       <div class="rank"><div class="no">8</div><div class="info">
-        <h3>HKUDS/CLI-Anything</h3>
-        <p>"CLI-Anything：让所有软件 Agent 原生可用"——把软件包装进统一的命令行入口，智能体才能稳定调用。港大团队出品，今天 <b>+577 星</b>，连续多日在榜。</p>
-        <span class="stars">★ 70.0k · Python · 今日 +577</span>
-        <a class="src" href="https://github.com/HKUDS/CLI-Anything">🔗 github.com/HKUDS/CLI-Anything</a>
+        <h3>jundot/omlx</h3>
+        <p>Apple Silicon 上的 LLM 推理服务器：连续批处理 + SSD 缓存，macOS 菜单栏管理，也可用 OpenAI 兼容 API 接入自己的应用。今日 <b>+306 星</b>。</p>
+        <span class="stars">★ 24.8k · Python · 今日 +306</span>
+        <a class="src" href="https://github.com/jundot/omlx">🔗 github.com/jundot/omlx</a>
       </div></div>
-      <div class="ai"><b>📈 趋势观察：</b>榜单连续一周被"技能包 + Agent 工具"锁定，前三名（BugHunter、superpowers、firecrawl）已连霸多日、且日增星都在 800 上下——<b>头部技能生态的格局正在固化</b>。新面孔值得留意的是 Cursor 官方的 plugins 仓库（插件规范首次冲进榜单）与 nginx 官方仓库（受上周安全漏洞话题带动），说明"平台方下场"与"安全事件驱动"是技能生态之外的两个新变量。</div>
+      <div class="ai"><b>📈 趋势观察：</b>榜单的主线从"单一技能包"转向<b>结构化工作区 + 基础设施</b>：ICM 用文件夹组织 Agent 工作，openui 统一生成式界面，Infisical 管密钥，Chrome 官方下场做 Agent 调试接口。信号是：Agent 正在从"会聊会写"变成"有工作区、有权限边界、有验证工具"的软件形态。</div>
     </div>
   </div>-- 财经日历 -->
   <div class="page" id="p-cal">
-<div class="section-title">12月3日 · 巴菲特逝世 · 今晚黄仁勋听证、明晚非农 · 议息下周落地</div>
-
-    <div class="card">
-      <span class="tag hot">🕯️ 时代人物</span>
-      <h3>"股神"巴菲特逝世，享年 96 岁：留下 60 年年化 19.7% 的长期主义答卷</h3>
-      <ul><li><b>讣告</b>：伯克希尔·哈撒韦当地时间 12 月 1 日发布公告，荣誉主席沃伦·巴菲特当日去世，享年 <b>96 岁</b>；CEO 阿贝尔悼文称"他这一辈子从没停止过学习，也从没停止过教别人"</li><li><b>战绩</b>：据公司年报，1965—2025 年伯克希尔每股市值复合年增长率 <b>19.7%</b>，同期标普 500（含股息）为 10.5%；2024 年公司成为美国首家市值破万亿的非科技企业</li><li><b>身后</b>：承诺捐出超 99% 个人财富（截至今年 11 月个人财富约 1580 亿美元），已累计捐赠超 660 亿美元；名下伯克希尔股票将全部用于慈善，由三个子女共同监督的慈善信托管理，捐赠工作拟 2034 年底前完成</li></ul>
-      <div class="ai"><b>🎯 一句话解读：</b>对市场而言<b>情绪意义大于实质冲击</b>——他去年底已卸任 CEO、今年 9 月卸任董事长，交接早已完成，公司由阿贝尔执掌。真正留下来的是方法：能力圈、长期持有、复利。AI 狂热的当下回头看，"价格是你付出的，价值是你得到的"这句话反而更值钱。</div>
-      <a class="src" href="https://www.cnstock.com/commonDetail/837716">🔗 来源：上海证券报（股神巴菲特的遗产）· 12月3日</a><br>
-      <a class="src" href="https://epaper.cs.com.cn/zgzqb/html/2026-12/03/nw.D110000zgzqb_20261203_3-A04.htm">🔗 来源：中国证券报（巴菲特的慈善答卷）· 12月3日</a>
-    </div>
-
-    <div class="card">
-      <span class="tag hot">🔭 本周日历</span>
-      <h3>今晚 23:00 黄仁勋参议院公开听证 → 明晚非农 → 12/8-9 美联储议息</h3>
-      <ul><li><b>今晚 23:00</b>：黄仁勋以<b>唯一证人</b>身份出席参议院银行委员会听证，主题"保护美国 AI 优势：监督出口管制"；此前 12/1—2 已完成众议院闭门问询（约 12 小时），书面陈述三点主张：让全球更多 AI 基础设施用美国技术、美国应保持最先拿到最先进芯片、开放模型对 AI 领导力至关重要</li><li><b>明晚 12/4</b>：<b>美国 11 月非农</b>（预期新增约 9 万、失业率 4.1%；10 月为 16.5 万）——议息前最关键裁决依据</li><li><b>12/8–9</b>：<b>FOMC 议息</b>（今年最后一次）；芝商所 FedWatch 显示 25bp 加息已被完全定价、明年 1 月再加息概率约 70%；12/4 同日还有美国 12 月密歇根消费者信心初值</li></ul>
-      <div class="ai"><b>🎯 一句话解读：</b>加息本身已被定价，<b>真正掀波动的是"措辞"和"数字意外"</b>：黄仁勋在国会怎么谈出口管制，直接牵动英伟达与整个 AI 板块情绪（公司已宣布扩大合规体系、部分海外云服务商要核验芯片部署位置）；非农若明显强于预期，将推高美债收益率、压制成长股，过弱又引发增长担忧——两晚连着看，别提前押注。</div>
-      <a class="src" href="https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=776455284816814389&channelId=1119">🔗 来源：央视新闻（黄仁勋将出席参议院听证会）· 11月24日</a><br>
-      <a class="src" href="https://www.stcn.com/article/detail/4358554.html">🔗 来源：证券时报网（非农前瞻、加息预期）· 12月</a>
-    </div>
+<div class="section-title">12月7日 · 非农意外转负 · 本周 CPI + 议息双节点 · 中国数据窗口开启</div>
 
     <div class="card">
       <span class="tag hot">🧾 已落地对账</span>
-      <h3>小非农 7.6 万不及预期 8 万；ISM 制造业 55.4% 连续 11 个月扩张</h3>
-      <ul><li><b>就业</b>：美国 11 月 ADP"小非农"<b>+7.6 万</b>，低于预期 8 万，10 月增幅下修至 6.7 万——就业放缓让"更长时间高利率"的担忧略有缓和，现货黄金应声反弹逼近 3680</li><li><b>制造业</b>：11 月 ISM 制造业 PMI 55.4%（较 10 月回落 0.1 个百分点、连续 11 个月扩张）；10 月 JOLTS 职位空缺 773.9 万为 2024 年 5 月以来最多</li><li><b>今日待公布</b>：美国 11 月 ISM 非制造业 PMI、当周初请失业金人数（晚间）</li></ul>
-      <div class="ai"><b>🎯 一句话解读：</b>数据出现罕见的"矛盾信号"——<b>制造业强（支持加息）+ 小非农弱（支持观望）</b>，这正是明晚非农分量更重的原因：它将裁决这两条线哪条说了算。普通人不用预测，只需要知道：本周晚间的美股与金价波动会明显放大，有外币需求的家庭可以分批换汇。</div>
-      <a class="src" href="https://xnews.jin10.com/details/236626">🔗 来源：金十数据全球财经早餐（ADP、黄金异动）· 12月3日</a><br>
-      <a class="src" href="https://www.cnr.cn/jingji/ycbd/20261202/t20261202_527889396.shtml">🔗 来源：央广财经早报（ISM、JOLTS 数据）· 12月2日</a>
+      <h3>美国 11 月非农 -0.6 万，远低于预期 +9 万；失业率反降至 4.0%</h3>
+      <ul><li><b>就业</b>：12 月 4 日公布的 11 月非农就业<b>减少 6000 人</b>，预期约 +9 万、前值 +16.5 万；9 月与 10 月合计下修 7.8 万人</li><li><b>口径</b>：失业率降至 <b>4.0%</b>（预期 4.1%），但劳动力减少 17.8 万、参与率降至 61.8%——失业率下降有"分母缩小"因素</li><li><b>反应</b>：数据后 2 年期美债收益率一度跌约 8bp，美元指数短线跳水，黄金重返 3700 美元上方；市场仍维持 12 月加息 25bp 押注，但削减明年进一步加息定价</li></ul>
+      <div class="ai"><b>🎯 一句话解读：</b>"就业转负 + 加息预期仍在"看似矛盾，其实是<b>市场把就业疲软读作一次性的，把通胀黏性读作长期的</b>。真正裁决点在 12 月 10 日：美联储点阵图与美国 CPI 相隔仅 18 小时，全球风险资产会一起重新定价。</div>
+      <a class="src" href="https://m.gmw.cn/2026-12/05/content_1304591991.htm">🔗 来源：光明网·中新社（美国 11 月非农数据）· 12月5日</a><br>
+      <a class="src" href="https://www.cnstock.com/commonDetail/838759">🔗 来源：上海证券报·中国证券网（非农与市场反应）· 12月5日</a>
     </div>
-  </div><!-- 值得试：每天 1-3 个能直接上手的工具/项目，附三步试用法（每日自动化更新本页） -->
+
+    <div class="card">
+      <span class="tag hot">🗓️ 本周日历</span>
+      <h3>12/8 中国进出口 → 12/9 CPI/PPI → 12/10 美联储决议 + 美国 CPI</h3>
+      <ul><li><b>12月8日</b>：中国 11 月进出口，机构预计美元计价出口同比约 +25.6%、进口约 +34.9%；澳洲联储利率决议，市场预计维持不变</li><li><b>12月9日</b>：中国 11 月 <b>CPI 预期 +0.6%</b>（10 月 +0.7%）、<b>PPI 预期 +5.2%</b>（10 月 +5.7%）；M2 与社融数据窗口同期开启（国家统计局日程为 09:30）</li><li><b>12月10日</b>：北京时间凌晨 3:00 <b>FOMC 决议 + 点阵图</b>，当前利率 3.75%—4.00%，CME FedWatch 显示加息 25bp 概率接近 100%；当晚 21:30 美国 11 月 CPI，预期整体同比 3.7%、核心 2.9%</li></ul>
+      <div class="ai"><b>🎯 前瞻预期：</b>加息本身几乎已被定价，<b>真正能掀波动的是点阵图里的 2027 年路径，以及 CPI 是否继续黏在 3% 附近</b>。对普通人的传导顺序是：美元与美债收益率 → 人民币汇率 → 进口价格与黄金。本周晚间持仓不宜满仓赌方向。</div>
+      <a class="src" href="https://news.qq.com/rain/a/20261207A0468000">🔗 来源：国际金融报（一周财经前瞻）· 12月7日</a><br>
+      <a class="src" href="https://www.stats.gov.cn/sj/fbrc/">🔗 来源：国家统计局·主要统计信息发布日程</a>
+    </div>
+
+    <div class="card">
+      <span class="tag hot">⚠️ 公司事件</span>
+      <h3>英伟达确认推迟提交 10-Q，称财务报告内控存在重大缺陷</h3>
+      <ul><li><b>披露</b>：12 月 5 日英伟达确认推迟提交截至 10 月 25 日的季度报告，并披露财务报告内部控制存在重大缺陷，正重新评估信息披露内容</li><li><b>市场</b>：12 月 4 日英伟达收跌逾 7%，费城半导体指数跌 6.4%；12 月 7 日盘前波动仍在延续</li></ul>
+      <div class="ai"><b>🎯 一句话解读：</b>这不是业绩好坏的问题，而是<b>披露可信度的问题</b>——AI 叙事再强，财报不能按时交、内控有缺陷，估值就会先打折。对 A 股投资者，光模块、PCB、存储等"英伟达映射链"短期也要按风险资产而不是成长资产来看。</div>
+      <a class="src" href="https://finance.eastmoney.com/a/202612073948667912.html">🔗 来源：东方财富（英伟达推迟提交 10-Q）· 12月7日</a>
+    </div>
+
+    <div class="card">
+      <span class="tag hot">📆 今日与周末</span>
+      <h3>今日外汇储备、航展开幕与美股"23 小时交易"；周五指数集中调样</h3>
+      <ul><li><b>今日</b>：中国 11 月末外汇储备与黄金储备（10 月末分别为 34051.8 亿美元、7830 万盎司）；第十六届中国航展珠海开幕，逾 1100 家企业参展</li><li><b>新规</b>：美东时间 12 月 6 日晚起，纳斯达克与 Arca 正式转向每周 5 天、每天 23 小时交易，亚太盘中多了新的美股价格参考</li><li><b>12月11日</b>：沪深 300、中证 A500、上证 50、科创 50 等主流指数收市后集中调样，被动资金面临再平衡</li></ul>
+      <div class="ai"><b>🎯 前瞻预期：</b>外汇储备看的是<b>跨境资金与央行购金是否延续</b>；指数调样看的是<b>被动资金的机械买卖</b>——后者常造成尾盘异动，不代表基本面变化。航展则给国产军工与商业航天提供事件催化，别把展会热度直接等同于订单落地。</div>
+      <a class="src" href="https://www.21jingji.com/article/20261207/herald/c127a384fa44b5be1ebcd849f374ced9.html">🔗 来源：21世纪经济报道（今日财经事件）· 12月7日</a><br>
+      <a class="src" href="https://news.qq.com/rain/a/20261207A0494400">🔗 来源：腾讯新闻·潮新闻（航展与美股交易新规）· 12月7日</a>
+    </div>
+  </div><!-- 值得试 --><!-- 值得试：每天 1-3 个能直接上手的工具/项目，附三步试用法（每日自动化更新本页） -->
   <div class="page" id="p-try">
-<div class="section-title">数据截至 12月3日 · 能直接上手的工具与项目</div>
+<div class="section-title">数据截至 12月7日 · 能直接上手的工具与项目</div>
 
     <div class="card">
-      <span class="tag hot">🧩 编辑器插件</span>
-      <h3>cursor/plugins：Cursor 官方插件规范与官方插件首次冲上趋势榜（今日 +232 星）</h3>
-      <p>Cursor 官方放出的<b>插件规范（plugin specification）与官方插件合集</b>，TypeScript 编写——相当于给"装在编辑器里的 Agent"定了一个统一接口，让能力可以像插件一样插拔，今天 <b>+232 星</b>、连续两日在榜。</p>
+      <span class="tag hot">🖥️ 本地大模型</span>
+      <h3>Strata：消费级电脑一键跑大模型，今日 GitHub 趋势榜 +1170 星</h3>
+      <p>C++ 编写的跨平台本地模型工具，Windows、Linux、Mac 都能装，按显卡自动下载对应 engine；支持 Intel、AMD、NVIDIA、Apple 芯片，12GB 显卡即可从紧凑模型起步，MIT 许可。</p>
       <div class="subhd">三步试用法</div>
-      <ul><li><b>第一步</b>：打开 Cursor，进设置里的插件入口，或直接浏览 GitHub 仓库里的官方插件列表，看有哪些现成能力</li><li><b>第二步</b>：挑一个和你工作最相关的官方插件装上（如代码审查、规范检查类），在一个熟悉的项目里跑一遍</li><li><b>第三步</b>：对比装插件前后同一任务的产出差异——<b>重点看"它多做了什么、做错了什么"</b>，判断这个插件值不值得留在日常流程里</li></ul>
-      <div class="ai"><b>💡 为什么值得试：</b>AI 编辑器的竞争已经从"模型多强"进入"生态多全"——<b>插件规范意味着第三方也能给 Agent 补能力，这是编辑器版"应用商店"的起点</b>。现在上手官方插件成本几乎为零，顺便能提前理解插件化 AI 工具的玩法。</div>
-      <a class="src" href="https://github.com/cursor/plugins">🔗 github.com/cursor/plugins · 今日 +232 星</a>
+      <ul><li><b>第一步</b>：打开 Releases 页面，下载与你系统对应的安装包（Windows .exe / Linux AppImage / Mac .dmg）</li><li><b>第二步</b>：安装后首次启动，让它按显卡自动下载 engine，无需账号</li><li><b>第三步</b>：选一个模型开始聊天；或在终端执行 <code>strata launch</code>，按提示下载并启动模型</li></ul>
+      <div class="ai"><b>💡 为什么值得试：</b>本地模型最大的门槛从来不是模型，而是"装不上、跑不动"。<b>Strata 把环境配置压缩成一次安装</b>，适合想体验离线 AI、又不想研究 CUDA 的人；先把小模型跑通，再决定是否加显卡。</div>
+      <a class="src" href="https://github.com/Niko1221/Strata">🔗 github.com/Niko1221/Strata · 今日 +1,170 星</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">⚙️ 运维工具</span>
-      <h3>opensre：开源的 CI/CD 可靠性 Agent，让"发布出错"有 AI 帮你查（今日 +302 星）</h3>
-      <p>定位"开源 CI/CD 可靠性智能体"：当流水线变红、发布异常时，<b>自动分析失败原因、给出排查线索</b>，把运维值班里最耗时的"翻日志找原因"环节交给 Agent 先跑一遍，今天 <b>+302 星</b>。</p>
+      <span class="tag hot">🍎 Mac 推理</span>
+      <h3>oMLX：Apple Silicon 上的本地推理服务器，带连续批处理与 SSD 缓存</h3>
+      <p>在 Mac 上把本地模型变成常驻服务：支持连续批处理、内存/SSD 分层 KV 缓存，兼容 LLM、VLM、OCR、Embedding，并提供 OpenAI 兼容 API。Apache 2.0 许可。</p>
       <div class="subhd">三步试用法</div>
-      <ul><li><b>第一步</b>：进仓库看 README 的架构说明，确认它支持你的 CI 系统（如 GitHub Actions）与部署形态</li><li><b>第二步</b>：接到一个"不那么重要"的测试项目上，故意触发一次构建失败，看它给出的诊断是否准确</li><li><b>第三步</b>：评估误报率与解释质量——<b>它给出的根因你能看懂、能复现，才值得接入真实项目</b></li></ul>
-      <div class="ai"><b>💡 为什么值得试：</b>Agent 落地正从"写代码"扩展到"看现场"。<b>CI 失败诊断是高频、模式化、又足够安全的场景</b>——适合 Agent 先顶上。对小团队而言，省下的排查时间是实打实的；对个人，这也是学习 SRE 思维的好教材。</div>
-      <a class="src" href="https://github.com/Tracer-Cloud/opensre">🔗 github.com/Tracer-Cloud/opensre · 今日 +302 星</a>
+      <ul><li><b>第一步</b>：macOS 15+ 的 Apple Silicon 机器从 Releases 下载 .dmg 拖入 Applications（或用 Homebrew 安装）</li><li><b>第二步</b>：从菜单栏启动，按引导设置模型目录、启动服务并下载第一个模型</li><li><b>第三步</b>：打开 <code>http://localhost:8000/admin/chat</code> 直接聊天，或用 <code>http://localhost:8000/v1</code> 接入自己的应用</li></ul>
+      <div class="ai"><b>💡 为什么值得试：</b>它解决的是 Mac 本地模型的"长期可用"问题：<b>连续批处理让多请求更稳，SSD 分层缓存让长上下文不必全塞进内存</b>。有 Mac 且想搭私有知识库的人，这比反复换聊天客户端更值得折腾。</div>
+      <a class="src" href="https://github.com/jundot/omlx">🔗 github.com/jundot/omlx · 今日 +306 星</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">🚀 推理加速</span>
-      <h3>OpenVINO：英特尔开源 AI 推理优化工具包上趋势榜，老牌工具焕新（今日 +157 星）</h3>
-      <p>英特尔的开源推理优化工具 <b>OpenVINO</b> 冲上趋势榜（<b>+157 星</b>）：把训练好的模型压缩、量化、优化后在 CPU / 集成显卡等本地硬件上跑起来，主打<b>不依赖昂贵 GPU 也能本地推理</b>。</p>
+      <span class="tag hot">🔍 可验证论文</span>
+      <h3>Google DeepMind Formal Papers：逐篇编译验证形式化数学论文</h3>
+      <p>官方把近 2.8 万篇论文的 Lean 4 形式化版本按年代拆成 42 个子仓库，每篇是独立项目。官方明确这是实验性产物，<b>机器检查通过不等于原论文结论正确</b>。</p>
       <div class="subhd">三步试用法</div>
-      <ul><li><b>第一步</b>：按官方文档安装 OpenVINO，确认你的硬件（英特尔 CPU/iGPU）在支持列表内</li><li><b>第二步</b>：用模型优化器转换一个开源小模型（如 YOLO 或小型语言模型），跑通官方示例</li><li><b>第三步</b>：对比优化前后的推理速度与内存占用——<b>若它能让旧电脑跑起 AI 功能，就值得留下</b></li></ul>
-      <div class="ai"><b>💡 为什么值得试：</b>"本地跑 AI"不只是隐私需求，也是省钱需求。<b>OpenVINO 的价值在于榨干手头旧硬件的剩余算力</b>——旧笔记本、工控机都可能变身 AI 推理盒。对想在局域网里自建 AI 服务的用户，这是值得放进工具箱的底座。</div>
-      <a class="src" href="https://github.com/openvinotoolkit/openvino">🔗 github.com/openvinotoolkit/openvino · 今日 +157 星</a>
+      <ul><li><b>第一步</b>：安装 Lean 环境管理器 elan：<code>curl https://elan.lean-lang.org/elan-init.sh -sSf | sh</code></li><li><b>第二步</b>：用 sparse-checkout 只取一篇论文，例如 <code>formal-papers-2024</code> 里的 <code>arxiv/2407.14091</code></li><li><b>第三步</b>：执行 <code>lake exe cache get &amp;&amp; lake build</code> 完成机器检查，再用 <code>lake exe axioms</code> 审计公理依赖</li></ul>
+      <div class="ai"><b>💡 为什么值得试：</b>不用克隆整个大库就能复核一篇论文的每一步推导。<b>它是"AI 生成内容如何被验证"的现成样板</b>——看结论前先看它依赖了什么、有没有隐藏假设，这种习惯能迁移到很多场景。</div>
+      <a class="src" href="https://github.com/google-deepmind/formal-papers">🔗 来源：Google DeepMind 官方 GitHub（Formal Papers）· 12月</a>
     </div>
-  </div>!-- 今日新玩意 -->
+  </div><!-- 今日新玩意 -->!-- 今日新玩意 -->
   <div class="page" id="p-new">
-<div class="section-title">数据截至 12月3日 · 普通人今天就能上手</div>
+<div class="section-title">数据截至 12月7日 · 普通人今天就能上手</div>
 
     <div class="card">
-      <span class="tag hot">🎬 AI 视频</span>
-      <h3>LibTV App 上线：AI 视频创作的"无限画布"装进手机，新用户送 400 积分</h3>
-      <p>LiblibAI 旗下 AI 视频平台 LibTV 于 12 月 1 日推出<b>移动端 App</b>：把网页版的节点式无限画布搬到手机上，聚合 Seedance 2.5、MAGI-2、MiniMax H3、Wan 3.0 等多个视频模型；新手可用<b>对话模式一句话生成视频</b>，专业用户可在手机上继续编辑网页端项目。</p>
-      <div class="ai"><b>🧭 怎么用：</b>在应用商店搜索"LibTV"下载，<b>首次登录送 400 积分（官方称约可免费生成 15 个 5 秒视频）</b>。进去先用"热门同款"模板套一张画布，替换成自己的素材出一版 5 秒短片；手机端和电脑端账号互通，先在手机上尝鲜、再决定要不要上电脑版深度创作。</div>
-      <a class="src" href="https://www.aihub.cn/news/libtv-app-release">🔗 来源：AIHub（LibTV App 正式上线）· 12月1日</a>
+      <span class="tag hot">🎼 一句话写歌</span>
+      <h3>咪咕"国乐坊"开放：输入一段故事，生成完整古风乐曲</h3>
+      <p>咪咕音乐 12 月 5 日发布<b>咕得国风音乐模型</b>，并推出一站式 AI 创作平台"国乐坊"，<b>面向所有人开放</b>。输入一段提示词或故事，即可生成完整古风乐曲；咪咕音乐 App 还将上线 AI 写歌功能。</p>
+      <div class="ai"><b>🧭 怎么用：</b>打开咪咕音乐 App，进入"国乐坊"入口（或按官方提示在网页端体验），先把脑中的画面写成一句话，比如"雪夜山门，古筝与笛，缓慢而辽阔"，生成后再换两种风格对比。<b>先当灵感工具，不必一次到位</b>。</div>
+      <a class="src" href="https://sc.people.com.cn/n2/2026/1206/c379471-41771120.html">🔗 来源：人民网四川频道（咪咕国风音乐模型与国乐坊）· 12月6日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">🤖 AI 助手</span>
-      <h3>日本 Sakana AI 发布首个手机 App：免费下载，可抢先体验它的研究模型</h3>
-      <p>日本 AI 实验室 Sakana AI 于 12 月 2 日发布<b>首个手机应用</b>（iOS / 安卓）：网页版聊天能力原样搬到手机，免费使用，支持网页搜索、文件分析、写文档等通用助手功能；主打"编排多个模型给一个答案"的 Fugu Max 与针对日语优化的 Namazu。首批上线<b>日本、美国、韩国、新加坡等 8 个地区</b>——<b>中国大陆暂不在首发行列</b>。</p>
-      <div class="ai"><b>🧭 怎么用：</b>若你在首发地区，可直接下载免费体验；<b>大陆用户暂时无法安装，不必折腾</b>。真正的看点是它承诺后续在 App 内<b>抢先开放自研模型</b>（含 2027 年 spring 的 Sawara）——把它当"实验室橱窗"关注即可，日常助手继续用你手头顺手的工具。</div>
-      <a class="src" href="https://thehype.news/sakana-ai-app">🔗 来源：The Hype（Sakana AI 发布首个手机 App）· 12月2日</a>
+      <span class="tag hot">📚 专业问答</span>
+      <h3>中兴新云 AI 智库开放：网页、小程序、MCP 三端都能问财务专业问题</h3>
+      <p>12 月正式开放的专业领域 AI 问答服务，支持上传 PDF、Word、PPT 建个人资料库，与公开资料库联合检索；主打<b>先找依据、再组织回答</b>，每条结论可回到原文核对。</p>
+      <div class="ai"><b>🧭 怎么用：</b>浏览器打开 <code>ztccloud.ai</code> 可免登录试问；微信搜索"中兴新云 AI 智库"小程序，随手提问、翻专著导读与研究报告。同一手机号登录后，网页与小程序的历史会话、书架会同步——<b>用它查财务、审计类概念，比通用聊天机器人更容易追溯出处</b>。</div>
+      <a class="src" href="https://www.ztccloud.com.cn/researchreport/1111/1111?list_id=contentgridviewa42e37e4&amp;page=4">🔗 来源：中兴新云官网（AI 智库开放说明）· 12月</a>
     </div>
 
     <div class="card">
       <span class="tag hot">📈 看趋势</span>
-      <h3>一周趋势：AI 创作工具集体"上手机"，画布、聊天、配音全部移动化</h3>
-      <ul><li><b>创作侧</b>：LibTV 把节点式视频画布搬到手机，AI 视频创作不再锁在电脑前；此前字节 Seed TTS 3.0、快手系工具也都在向移动端聚合</li><li><b>助手侧</b>：Sakana AI 首个手机 App 上线，小实验室也开始直接抢占"手机里的 AI 入口"，与 ChatGPT、Claude、Gemini 同台</li><li><b>落到日常</b>：共同信号是<b>AI 工具的默认形态正在变成"手机里随手可用"</b>——通勤、排队时的碎片时间也能出片、办事</li></ul>
-      <div class="ai"><b>🧭 怎么用：</b>不必每个新 App 都装。<b>先想清楚你最常用的一个场景（写东西、做视频、查资料），再挑一个对应的手机端工具用一周</b>——工具换得勤不如用得深，留下的那个才真正改变效率。</div>
-      <a class="src" href="https://www.aihub.cn/news/libtv-app-release">🔗 来源：AIHub（AI 创作工具移动化趋势）· 12月</a>
+      <h3>趋势：AI 创作从"生成一段"走向"可继续编辑的作品"</h3>
+      <ul><li><b>音乐</b>：国乐坊把提示词直接变成完整古风乐曲，创作入口从专业 DAW 前移到一句话</li><li><b>专业问答</b>：AI 智库把"能不能回答"换成"依据在哪、能不能核回原文"</li><li><b>共同点</b>：工具开始围绕<b>可修改、可追溯、可继续用</b>设计，而不是只追求一次惊艳输出</li></ul>
+      <div class="ai"><b>🧭 怎么用：</b>试用新 AI 工具时，别只看第一版结果。<b>连着改三次、问一句"依据是什么"，能过这两关的工具才值得留下</b>；过不了的，多半只是演示效果。</div>
+      <a class="src" href="https://sc.people.com.cn/n2/2026/1206/c379471-41771120.html">🔗 来源：人民网四川频道（AI 音乐产品化趋势）· 12月6日</a>
     </div>
-  </div> <!-- 每日一问·健康辟谣：每天一条流传最广的健康说法，真相判定 + 科学依据 + 附权威出处（每日自动化更新本页） -->
+  </div><!-- 每日一问 --> <!-- 每日一问·健康辟谣：每天一条流传最广的健康说法，真相判定 + 科学依据 + 附权威出处（每日自动化更新本页） -->
   <div class="page" id="p-myth">
-<div class="section-title">每天一条餐桌话题级辟谣 · 数据截至 12月3日</div>
+<div class="section-title">每天一条餐桌话题级辟谣 · 数据截至 12月7日</div>
 
     <div class="card">
       <span class="tag hot">❓ 今日一问</span>
-      <h3>"电热毯、暖宝宝有辐射，用多了会致癌"，入冬刷屏的这条提醒是真的吗？</h3>
+      <h3>"天冷喝两口白酒能暖身御寒，对老人有好处"，是真的吗？</h3>
       <div class="verdict v-no">❌ 谣言</div>
-      <p>真相：<b>电热毯和暖宝宝都不会产生致癌的辐射，正确使用是安全的</b>。电热毯通电确实产生低频电磁场，但强度远低于国际安全标准，世界卫生组织（WHO）和国际癌症研究机构（IARC）都没有把这类低频电磁场列为明确致癌因素；暖宝宝靠铁粉氧化放热，本质是化学反应发热，根本不产生电磁辐射。</p>
+      <p>真相：<b>喝酒带来的暖是"假暖"，反而更容易受凉</b>。酒精会刺激皮肤表面毛细血管扩张，让血液流向体表，皮肤暂时发热；与此同时身体热量散失更快，核心体温反而下降。饮酒还会加重心脑血管负担，老年人、高血压和基础病患者尤其不适合靠酒御寒。</p>
       <div class="subhd">为什么</div>
-      <ul><li><b>"辐射"被泛化了</b>：插电的电器都有极低频电磁辐射，但它不属于会损伤 DNA 的电离辐射——家用电器都在 300 赫兹以下的极低频段，不会破坏细胞</li><li><b>真正的风险是低温烫伤</b>：44℃ 的温度持续 6 小时就能造成皮肤损伤；市售暖贴、暖手宝常用温度多在 40—50℃，正落在低温烫伤高发区间，婴幼儿、老人、糖尿病人尤其危险</li><li><b>正确姿势</b>：电热毯上床前预热、入睡后关闭、不要折叠；暖宝宝隔 2—3 层衣物使用、同一部位不超过 4 小时、<b>睡觉时不要用</b>；热水袋水温控制在 50℃ 以内并套布套</li></ul>
-      <div class="ai"><b>🍽️ 餐桌怎么说：</b>「电热毯、暖宝宝'有辐射会致癌'是老谣言了，世卫组织都没把它列为致癌因素——放心用。真正要防的是'低温烫伤'：暖宝宝别直接贴皮肤、别戴着睡觉，电热毯睡前预热好、人躺下就关掉。烫不致癌，但真能烫伤。」</div>
-      <a class="src" href="https://www.kepuchina.cn/article/articleinfo?ar_id=656700&business_type=100">🔗 来源：科普中国·科学流言榜（电热毯、暖宝宝有辐射会致癌？）· 11月</a><br>
-      <a class="src" href="https://www.piyao.org.cn/2020-11/25/c_1210902168.htm">🔗 来源：中国互联网联合辟谣平台（冬季取暖那些事）· 12月</a>
+      <ul><li><b>热量跑得更快</b>：北京市疾控中心解释，乙醇使体表血管扩张、血流加快，<b>加速热量散失</b>，饮酒后更容易出现受凉</li><li><b>不是"补身子"</b>：科普中国指出，酒精干扰肝脏糖脂代谢，长期饮酒是高甘油三酯的重要诱因；所谓"活血暖身"不等于保护血管</li><li><b>真正的保暖方案</b>：成年人每天饮水 1500—1700ml（少量多次温水），每天保证约 30 分钟室内活动；少喝酒、穿够衣服、睡前 3 小时不再大量进食</li></ul>
+      <div class="ai"><b>🍽️ 餐桌怎么说：</b>「妈，喝酒那个暖是假暖——热都从皮肤跑掉了，越喝越冷，还伤血管。真想暖和，穿厚点、喝杯温水、晚饭吃七分饱就行。」</div>
+      <a class="src" href="https://www.kepuchina.cn/article/articleinfo?ar_id=768371&amp;business_type=100">🔗 来源：科普中国（喝酒御寒，越喝越危险）· 12月2日</a><br>
+      <a class="src" href="https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261203_4964905.html">🔗 来源：首都之窗·北京市疾控中心（冬季饮酒与保暖提示）· 12月3日</a>
     </div>
 
     <div class="card">
@@ -679,7 +686,7 @@
     </div>
   </div> <!-- 推敲：每天三条思考，一个概念 + 一个处境 + 一次视角切换，只递问题不给答案（每日自动化更新本页） -->
   <div class="page" id="p-phil">
-<div class="section-title">数据截至 12月3日 · 每天三个想法，换副眼镜看件事</div>
+<div class="section-title">数据截至 12月7日 · 每天三个想法，换副眼镜看件事</div>
 
     <div class="card">
       <span class="tag hot">🧠 其一 · 认识论</span>
@@ -718,140 +725,141 @@
 
 <!-- 娱乐新闻 -->
   <div class="page" id="p-ent">
-<div class="section-title">数据截至 12月3日 · 只收正规媒体确定性消息</div>
+<div class="section-title">数据截至 12月7日 · 只收正规媒体确定性消息</div>
 
     <div class="card">
-      <span class="tag hot">📺 今日开播</span>
-      <h3>《此刻的生活》今晚开播：唐嫣、俞飞鸿等五位女演员的中产家庭群像</h3>
-      <p>家庭情感剧《此刻的生活》<b>12 月 3 日登陆 CCTV-8、腾讯视频</b>：唐嫣、俞飞鸿、古力娜扎、朱珠、张歆艺主演，改编自王欣小说《不理想的妻子》，讲买房、婚姻、债务、抚养权里的各自破局，导演胡坤参与过《隐秘的角落》。</p>
-      <div class="ai"><b>💡 看点：</b>五女主 + 现实议题是今年剧集市场最稳的类型配方，<b>买房与婚姻危机的题材容易引发共鸣，但成败在剧本不堆砌焦虑</b>。今晚可先看首集口碑再决定追不追；播出信息以 CCTV-8 与平台官方为准。</div>
-      <a class="src" href="https://news.qq.com/rain/a/20261130A0E0AJ00">🔗 来源：腾讯新闻·12月追剧指南（《此刻的生活》定档信息）· 11月30日</a>
+      <span class="tag hot">📺 正在热播</span>
+      <h3>《此刻的生活》CCTV-8 + 腾讯视频热播：五位女演员的中年群像</h3>
+      <p>都市女性群像剧《此刻的生活》<b>12 月 3 日起登陆 CCTV-8 黄金档、腾讯视频全网独播</b>：唐嫣、俞飞鸿、娜扎、朱珠、张歆艺领衔，总编剧胡坤曾创作《隐秘的角落》《亲爱的小孩》。</p>
+      <div class="ai"><b>💡 看点：</b>房贷、婚姻、职场与"太太圈"是当下都市剧最容易被共鸣的切口，<b>能不能好看，关键在是否把现实议题写成话题而非标签</b>。阵容与剧情以官宣为准。</div>
+      <a class="src" href="https://culture.southcn.com/node_eb897e1557/a40a1d703a.shtml">🔗 来源：南方网文化频道（《此刻的生活》开播信息）· 12月3日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">🚓 同日上线</span>
-      <h3>《你好，我是警察》12 月 3 日芒果 TV 播出：欢喜冤家 × 烟火警事的喜剧警事剧</h3>
-      <p>网剧《你好，我是警察》定档 <b>12 月 3 日芒果 TV 播出</b>：走"喜剧 + 警察日常"路线，主打欢喜冤家与市井烟火气，此前已发布群像剧照与"向阳海报"等物料。</p>
-      <div class="ai"><b>💡 看点：</b>同一天 CCTV-8 出家庭剧、芒果出喜剧警事剧，年底排播战正式开闸——<b>喜欢轻松路线的观众今天就有得选</b>。演员阵容与更新安排以芒果 TV 官宣为准。</div>
-      <a class="src" href="https://baike.baidu.com/item/%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%98%AF%E8%AD%A6%E5%AF%9F">🔗 来源：百度百科·你好，我是警察（定档 12月3日 芒果TV）· 12月2日</a>
+      <span class="tag hot">🕵️ 12集短剧</span>
+      <h3>《疾风劲草》12 月 4 日开播：郑晓龙执导国安反谍剧</h3>
+      <p>国安反谍剧《疾风劲草》<b>12 月 4 日登陆 CCTV-8、优酷</b>，全剧仅 12 集；郑晓龙任总导演，郭京飞、宋茜、曹骏领衔，惠英红、周冬雨同框演出。</p>
+      <div class="ai"><b>💡 看点：</b>郑晓龙首度执掌国安反谍题材，<b>12 集短剧的节奏压力反而更小</b>——悬念密度和收束能力比集数更重要。演员阵容、剧情以官方发布为准。</div>
+      <a class="src" href="https://www.toutiao.com/article/7715051225191842346/">🔗 来源：现代快报（《疾风劲草》开播信息）· 12月4日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">🌊 台剧</span>
-      <h3>华语版《我们的蓝调时光》12 月 3 日定档上线：周渝民、张钧甯主演，2 亿成本</h3>
-      <p>周渝民、张钧甯主演的华语版《我们的蓝调时光》<b>定档 12 月 3 日上线</b>：斥资 2 亿拍摄，嘉义取景，翻拍自口碑韩剧《我们的蓝调时光》，为多段式群像剧，11 月 8 日已发布正式预告。</p>
-      <div class="ai"><b>💡 看点：</b>原版是韩国 tvN 的高口碑人生群像剧，华语版选了"老搭档三度合作"的仔仔 + 钧甯阵容，<b>成败关键在多线叙事的本地化改编</b>。首播日看前两集节奏即可判断去留；上线平台与阵容以官方发布为准。</div>
-      <a class="src" href="https://baike.baidu.com/item/%E6%88%91%E4%BB%AC%E7%9A%84%E8%93%9D%E8%B0%83%E6%97%B6%E5%85%89/67558497">🔗 来源：百度百科·我们的蓝调时光（12月3日定档上线）· 12月</a>
+      <span class="tag hot">🎤 综艺定档</span>
+      <h3>《喜人奇妙夜 3》定档 12 月 11 日：马东、李诞坐镇</h3>
+      <p>喜剧竞演综艺《喜人奇妙夜 3》12 月 3 日官宣定档，<b>12 月 11 日开播、12 月 4 日上线先导片</b>；马东、李诞坐镇，宋佳、王安宇加盟，胡先煦回归，涵盖素描喜剧、漫才、独角戏等形式。</p>
+      <div class="ai"><b>💡 看点：</b>年底喜剧综艺的"续命节目"来了。<b>喜人系列的价值在于持续给新人创作者露脸机会</b>，喜欢短平快喜剧的观众可以先看先导片判断风格；嘉宾阵容以官宣为准。</div>
+      <a class="src" href="https://k.sina.com.cn/article_5328858693_13d9fee4502002mha6.html?subch=onews">🔗 来源：新浪娱乐（《喜人奇妙夜 3》定档）· 12月3日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">🗓️ 本周片单</span>
-      <h3>《疾风劲草》明晚接棒 CCTV-8；韩剧《信号》续集 12/7 回归，原班人马全员到齐</h3>
-      <ul><li><b>国产</b>：郑晓龙总导演、郭京飞与宋茜主演的国安剧《疾风劲草》<b>12 月 4 日</b>接棒 CCTV-8、优酷，12 集短剧集；虞书欣、张云龙《云初令》定档 12 月 9 日</li><li><b>韩剧</b>：等了 10 年的《信号》正宗续集《第二个信号》<b>12 月 7 日</b>在 tvN、HBO Max 开播，李帝勋、金憓秀、赵震雄原班人马回归，首周连播两集</li><li><b>Netflix</b>：宋慧乔 × 孔刘首度合作的年代剧《梦响年代》12 月 11 日上线，制作费 800 亿韩元</li></ul>
-      <div class="ai"><b>💡 看点：</b>本周是"悬疑迷的主场"——《疾风劲草》是郑晓龙少见的国安题材短剧集，<b>《信号2》则是今年韩剧最受期待的回归，悬疑剧迷可以蹲 12 月 7 日</b>。以上排播以各平台官宣为准。</div>
-      <a class="src" href="https://news.qq.com/rain/a/20261130A0E0AJ00">🔗 来源：腾讯新闻·12月追剧指南（12 部定档新剧盘点）· 11月30日</a>
+      <span class="tag hot">📅 12月片单</span>
+      <h3>《云初令》12 月 9 日上线；贺岁档票房已近 4 亿元</h3>
+      <ul><li><b>剧集</b>：古装重生复仇剧《云初令》定档 <b>12 月 9 日爱奇艺上线</b>，虞书欣、张云龙领衔，改编自朝云紫同名小说</li><li><b>电影</b>：据央视《新闻联播》国内联播快讯，2026 贺岁档已有超 50 部中外影片定档，<b>票房接近 4 亿元</b>，年度总票房超过 325 亿元</li></ul>
+      <div class="ai"><b>💡 看点：</b>年底屏幕很挤：古装剧补位、贺岁档开跑，<b>观众的选择成本反而变高</b>。真要看电影，先看点映口碑和排片，不必被"定档即爆款"的话术带着走。</div>
+      <a class="src" href="https://culture.southcn.com/node_eb897e1557/a40a1d703a.shtml">🔗 来源：南方网文化频道（《云初令》定档）· 12月</a><br>
+      <a class="src" href="https://tv.cctv.com/2026/12/06/VIDESABkjeZzM4mHxBiuqPua261206.shtml">🔗 来源：央视网《新闻联播》（贺岁档票房）· 12月6日</a>
     </div>
-  </div>!-- 高校新闻 -->
+  </div><!-- 高校新闻 -->!-- 高校新闻 -->
   <div class="page" id="p-coll">
-<div class="section-title">数据截至 12月3日 · 面向考生家长的大众视角</div>
+<div class="section-title">数据截至 12月7日 · 面向考生家长的大众视角</div>
 
     <div class="card">
-      <span class="tag hot">📜 中央文件</span>
-      <h3>中办、国办印发基础教育高质量发展意见：每天一节体育课、免费教育范围稳步扩大</h3>
-      <ul><li><b>文件</b>：12 月 2 日，中办、国办印发《关于深入推进基础教育高质量发展的意见》，部署 5 方面 17 项任务；到 2030 年<b>免费教育范围稳步扩大</b>、普通高中学位供给持续增加，到 2035 年全面建成高质量基础教育体系</li><li><b>硬指标</b>：全面实行中小学生<b>每天一节体育课</b>、综合体育活动不低于 2 小时，普遍开展班级赛、年级赛；鼓励公共体育场馆周末节假日向中小学生免费或优惠开放</li><li><b>升学相关</b>：有序推进中考改革、增加普通高中招生计划、深化普职融通并将技工学校纳入高中阶段教育、<b>探索延长义务教育年限</b>；严禁下达升学指标、严禁以中高考"状元"和升学率评价奖励学校教师</li></ul>
-      <div class="ai"><b>💡 对考生/家长意味着什么：</b>这是未来十年基础教育的"施工图"。<b>两条最实际的线：一是免费教育扩围（学前、高中免费化路径摆上桌面），二是体育课从"可挤占"变"刚性科目"</b>——排课、师资、考核都会跟着转。中考改革和普高扩招的落地节奏，建议盯本省教育厅的后续文件，以官方发布为准。</div>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzUxMDA0NzQxNA==&mid=2247485655&idx=1&sn=6dc1e706ec4cfab738d4e50359f082a9&chksm=f819b7d6e38f9441507463417c7554f42b5edb23a5f8ddef27e08712ffe5937d820191e4503e#rd">🔗 来源：晨读教育（中央定调基础教育解读）· 12月3日</a><br>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzY4NTM4NjU5NQ==&mid=2247483994&idx=1&sn=32342b8fb031eed084e686196cf41e17&chksm=f23490373622e727e59c2ef4accdd2290bcc4e6d08490c16363be5b97985a171bc7c5a82a988#rd">🔗 来源：AI教育日报（基础教育意见要点汇编）· 12月3日</a>
+      <span class="tag hot">🎓 研考倒计时</span>
+      <h3>2027 研考报名 347 万人，12 月 19—20 日初试：连续下降后首次回升</h3>
+      <ul><li><b>官方</b>：教育部公布，2027 年全国硕士研究生招生考试报名人数 <b>347 万</b>，较上年 343 万增加 4 万，初试定于 <b>2026 年 12 月 19—20 日</b></li><li><b>口径</b>：与 2023 年峰值 474 万相比仍少 127 万，回暖幅度有限；报名人数不等于竞争强度</li></ul>
+      <div class="ai"><b>💡 对考生/家长意味着什么：</b>最后两周别再纠结"今年到底难不难"，<b>把精力放在目标专业的统考名额、推免占比和报考集中度上</b>。考试安排与后续事项以教育部和报考点官方通知为准。</div>
+      <a class="src" href="https://www.moe.gov.cn/jyb_zzjg/huodong/202611/t20261113_1458104.html">🔗 来源：教育部（2027 研考安全工作会与报名人数）· 11月13日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">🌏 多元升学</span>
-      <h3>内地高校 DSE 文凭试收生计划开报：参与高校增至 169 所，福耀科技大学首次加入</h3>
-      <ul><li><b>报名</b>：2027/28 学年内地高校招收中学文凭考试学生的计划已于 12 月 1 日开启，<b>网上报名至 12 月 31 日</b>；参与高校增至 <b>169 所</b>，福建福耀科技大学首次加入，重庆大学等校简章已发布</li><li><b>通道</b>：港籍考生凭 DSE 成绩免内地联考升学，1 月 10 日前可查询审核结果</li></ul>
-      <div class="ai"><b>💡 对考生/家长意味着什么：</b>对港籍学生家庭，这是每年一次的关键窗口，<b>学校数量从"名校为主"扩展到 169 所，选择面明显变大</b>；对其他家长，可把 DSE 通道当作多元升学的一种参考认知。报名与招生细则以教育部和各校官方发布为准。</div>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=Mzg2MjYxMTY4Mg==&mid=2247484322&idx=1&sn=7f86f167345620eb9d5d61ac970f3572&chksm=cfa36fd7f66459b680174796f4d1bd0fe3e3bb29f285058995907b2608d5878d52a2635b53a9#rd">🔗 来源：教育新闻简报（DSE 收生计划开报）· 12月3日</a>
+      <span class="tag hot">📜 复试规则</span>
+      <h3>2027 研考复试差额比例"不少于 120%"：招 10 人至少 12 人进面</h3>
+      <ul><li><b>规定</b>：教育部《2027 年全国硕士研究生招生工作管理规定》第五十条明确，进入复试人数<b>不少于各学科专业已公布招生计划的 120%</b>，具体比例由招生单位自主确定并提前公布</li><li><b>配套</b>：复试录取办法未提前公布的一律无效；调剂须走全国硕士生招生复试调剂服务系统，志愿锁定不超过 36 小时</li></ul>
+      <div class="ai"><b>💡 对考生/家长意味着什么：</b>进复试不等于录取，<b>至少 20% 的差额是制度性安排</b>，热门专业可能更高。考后别立刻"放飞"：现在就去目标院校研究生院网站找复试录取办法，找不到直接打电话问，以官方发布为准。</div>
+      <a class="src" href="https://www.moe.gov.cn/srcsite/A15/moe_778/s3261/202609/t20260923_1451734.html">🔗 来源：教育部（2027 年全国硕士研究生招生工作管理规定）· 9月23日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">🎓 高校动态</span>
-      <h3>南大丁肇中研究所首招博士：12 月 15 日前完成导师互选，物理精英班拟 2027 首招本科生</h3>
-      <ul><li><b>博士</b>：南京大学丁肇中研究所 12 月 1 日发布申请考核制招生通知，<b>12 月 15 日前完成导师互选、12 月 28 日前网报</b></li><li><b>本科</b>：丁肇中物理精英班拟 <b>2027 年首次招收本科生</b>，实行本硕博贯通培养</li></ul>
-      <div class="ai"><b>💡 对考生/家长意味着什么：</b>"诺奖得主冠名 + 本硕博贯通"是基础学科人才培养的新信号，<b>对有志物理方向的初三到高中生家庭，明年起多了一条值得认真研究的路径</b>。首年招生往往名额少、标准高，建议直接盯南京大学物理学院官方通知，别信任何"内部名额"话术。</div>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=Mzg2MjYxMTY4Mg==&mid=2247484322&idx=1&sn=7f86f167345620eb9d5d61ac970f3572&chksm=cfa36fd7f66459b680174796f4d1bd0fe3e3bb29f285058995907b2608d5878d52a2635b53a9#rd">🔗 来源：教育新闻简报（南大丁肇中研究所首招博士）· 12月3日</a>
+      <span class="tag hot">🏫 名额结构</span>
+      <h3>多所高校 2027 年拟扩招，但名额向理工农医与国家急需学科倾斜</h3>
+      <p>据报道，包括复旦、浙大、人大等 16 所 985 高校 2027 年拟招生名额增加，同时学硕缩招、专硕占比提升，复旦研本比约 2.68∶1。扩招主要是<b>结构性倾斜</b>，AI、集成电路、生物医药等方向机会更多。</p>
+      <div class="ai"><b>💡 对考生/家长意味着什么：</b>"学校总名额变多"不等于"你想报的专业更好考"。<b>要一校一策看具体专业的统考名额与推免占比</b>；所有招生数据以各校研究生院官方发布为准，别拿自媒体汇总当填报依据。</div>
+      <a class="src" href="https://www.shedunews.sh.cn/shanghai/con/2026-12/01/content_33908.html">🔗 来源：上海教育新闻网（多校研究生招生计划变化）· 12月1日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">🗓️ 12月日历</span>
-      <h3>12 月高招节点：北大物理卓越计划 12/8 截止、艺考统考本周末开考、四六级 12/12</h3>
-      <ul><li><b>报名截止</b>：北京大学 2027 年"物理学科卓越人才培养计划"<b>12 月 8 日 24:00 截止</b>（面向初三至高三，招不超过 100 人、免高考直入）；"数学英才班"12 月 18 日截止</li><li><b>考试</b>：上海等地艺术类专业统考（书法、音乐类）本周末 12 月 5—6 日举行；全国大学英语四六级考试 12 月 12 日；中小学教师资格面试 12 月 5—6 日</li><li><b>招飞</b>：民航招飞预选初检本月持续进行，体检结果可在招飞系统查询</li></ul>
-      <div class="ai"><b>💡 对考生/家长意味着什么：</b>12 月是"特殊类型招生"的密集月，<b>家里有艺考生、物理特长生或准备四六级的，先把这几个日期记进日历</b>——截止日前一两天系统拥挤是常态，材料最好提前备齐。各地时间以省级考试院官方发布为准。</div>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzA4ODU5MDEzMQ==&mid=2650873324&idx=1&sn=c825732022652fde7161d618e311aab4&chksm=8a336c4c9d26c1d53fe766c00bc89419861c10c4430fc7c02961367bf701cb9ca0bd0bbbfc47#rd">🔗 来源：上海高招发布（12月高招热点）· 12月</a>
+      <span class="tag hot">🧭 强基变化</span>
+      <h3>强基计划"工科化"：新增密码科学、储能、飞行器适航等专业</h3>
+      <p>2026 年强基计划新增密码科学与技术、储能科学与工程、飞行器适航技术等工科专业；北师大、华南理工等取消竞赛破格，西安交大等仅保留金牌/一等奖破格，20 余所高校采用数学/物理单科加权入围。</p>
+      <div class="ai"><b>💡 对考生/家长意味着什么：</b>强基不再只是传统数理化生文史哲，<b>单科拔尖、无竞赛奖牌的考生也多了机会</b>。2027 年简章尚未发布，请紧盯阳光高考平台和目标高校官网，以官方发布为准。</div>
+      <a class="src" href="https://www.zizzs.com/gk/qiangjijihua/231290.html">🔗 来源：自主选拔在线（强基计划专业与破格规则盘点）· 12月</a>
     </div>
-  </div>!-- 职场新闻 -->
+  </div><!-- 职场新闻 -->!-- 职场新闻 -->
   <div class="page" id="p-work">
-<div class="section-title">数据截至 12月3日 · 政策给文件号，数据注明口径</div>
+<div class="section-title">数据截至 12月7日 · 政策给文件号，数据注明口径</div>
 
     <div class="card">
-      <span class="tag hot">📄 政策原文</span>
-      <h3>人社部、教育部联合发文整治求职陷阱：首次规范企业 AI 面试信息采集（人社厅发〔2026〕41号）</h3>
-      <ul><li><b>文件</b>：人社部办公厅、教育部办公厅印发《关于加强高校毕业生求职安全教育的通知》（<b>人社厅发〔2026〕41号</b>），点名整治"黑职介"、虚假招聘、违规收费、付费内推、"招转培""培训贷"等违法违规行为</li><li><b>新意</b>：<b>首次规范企业 AI 面试的信息采集</b>——明确不得利用算法对毕业生实施隐性就业歧视；高校须审核进校招聘企业资质，离校未就业毕业生纳入实名台账，平台设反诈弹窗与一键投诉</li><li><b>通道</b>：12333 开通求职维权绿色通道</li></ul>
-      <div class="ai"><b>💡 一句话解读：</b>求职安全从"提醒口号"升级成了"全过程体系"，<b>AI 面试被首次写进合规红线尤其值得注意——遇到要授权人脸、语音甚至心率数据的"智能面试"，可以先问清楚采集范围和用途</b>。记住三条底线：先交钱的一律拒绝、"内推保offer"一律存疑、维权就打 12333。</div>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzUxMDA0NzQxNA==&mid=2247485655&idx=1&sn=6dc1e706ec4cfab738d4e50359f082a9&chksm=f819b7d6e38f9441507463417c7554f42b5edb23a5f8ddef27e08712ffe5937d820191e4503e#rd">🔗 来源：晨读教育（人社厅发〔2026〕41号 解读）· 12月3日</a>
+      <span class="tag hot">💰 最低工资</span>
+      <h3>多地 12 月 1 日起上调最低工资：全国第一档月标准全部突破 2000 元</h3>
+      <ul><li><b>范围</b>：安徽、黑龙江、重庆、四川、西藏、内蒙古等 12 月起执行新标准；2026 年全国超半数省份上调，涨幅多在 100—200 元</li><li><b>样本</b>：重庆依据《最低工资规定》（原劳动和社会保障部令第 21 号）发布通知，月最低工资两档 <b>2500 元、2360 元</b>；黑龙江第一档 <b>2350 元</b></li></ul>
+      <div class="ai"><b>💡 一句话解读：</b>最低工资不只是"低薪线"，它还联动<b>试用期工资、病假工资（不低于 80%）、加班费基数与经济补偿金下限</b>。重庆新规还覆盖新就业形态劳动者和超龄劳动者；各地标准不同，以本地人社部门公告为准。</div>
+      <a class="src" href="https://www.china.com.cn/txt/2026-12/07/content_118802880.shtml">🔗 来源：中国网（多地最低工资上调）· 12月7日</a><br>
+      <a class="src" href="http://www.fl.gov.cn/bm/rlsbj/zwgk_46429/fdzdgknr_46431/lzyj_46432/qtgw_46434/202612/t20261202_16514784.html">🔗 来源：重庆市涪陵区人社局（转载市人社局最低工资通知）· 12月2日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">💰 年底提醒</span>
-      <h3>12 月 31 日截止！失业保险"三笔钱"：稳岗返还、扩岗补助 1500 元、技能补贴最高 2000 元</h3>
-      <ul><li><b>稳岗返还</b>（人社部发〔2026〕39号）：足额缴费满 12 个月、裁员率达标的企业，按上年度实缴失业保险费<b>大型企业最高 30%、中小微企业最高 60%</b> 返还；社会组织、律所、个体工商户参照执行，多地免申即享</li><li><b>一次性扩岗补助</b>：企业招用毕业年度及离校两年内未就业高校毕业生、或 16—24 岁登记失业青年，签合同并缴社保满 3 个月，<b>每招 1 人最高领 1500 元</b>——正在找工作的年轻人面试时可主动提这个信息</li><li><b>技能提升补贴</b>：参保满 12 个月取得目录内证书，按初级/中级/高级最高可领 <b>1000/1500/2000 元</b>，需本人主动申请、证书核发 12 个月内办理</li></ul>
-      <div class="ai"><b>💡 一句话解读：</b>这三笔钱都是<b>12 月 31 日截止、逾期不再受理</b>——企业端尽快确认"免申即享"推送信息（不确认视为放弃），个人端考证的抓紧在年底前申请。各地标准可能低于全国上限，以参保地人社部门公告为准。</div>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzcwODUxMjUzMA==&mid=2247483822&idx=1&sn=03ae4842f9702330e5c92d1b0ce53f14&chksm=f44e5436383b9c677802d8e436cbdd5e0cd783dceacc5fe5a4459dda7469468c31d7d05f8ac0#rd">🔗 来源：燕姐说就业（失业保险三项支持政策）· 12月</a>
+      <span class="tag hot">🛵 新就业形态</span>
+      <h3>新就业形态劳动者权益保障办法征求意见：报酬不得低于当地最低工资</h3>
+      <ul><li><b>文件</b>：人社部 10 月 8 日发布《新就业形态劳动者权益保障办法（征求意见稿）》，共 <b>54 条</b>，覆盖网约车司机、外卖骑手、货运司机、主播等</li><li><b>要点</b>：明确报酬不得低于当地最低工资、连续工作 4 小时应保障休息、平台按规定参加职业伤害保障</li><li><b>进展</b>：截至 11 月 10 日，4 个行业 18 家重点平台已全部完成劳动规则和算法协商，覆盖劳动者超 <b>2500 万人</b></li></ul>
+      <div class="ai"><b>💡 一句话解读：</b>这条线从"呼吁保障"走向"规则落地"：<b>收入底线、休息权、职业伤害保障</b>三件事被放进同一份制度框架。对骑手、司机等群体，算法协商结果会直接影响派单与收入结构，值得持续跟踪正式稿。</div>
+      <a class="src" href="https://finance.people.com.cn/BIG5/n1/2026/1202/c1004-40844508.html">🔗 来源：人民网（新就业形态劳动者权益保障进展）· 12月2日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">🏖️ 年假实务</span>
-      <h3>年底"年假过期清零"？不存在的：跨年须本人同意，离职按天折算、未休给 200% 补偿</h3>
-      <ul><li><b>天数</b>：年假按<b>累计工作年限</b>算（跨单位连续计算、不清零）——满 1 年不满 10 年 5 天、满 10 年不满 20 年 10 天、满 20 年 15 天</li><li><b>跨年</b>：原则上不跨年，单位确需跨 1 个年度安排的，<b>必须征得本人同意</b>，不能单方面强制压到明年，也不存在默认"过期清零"</li><li><b>离职折算</b>：按当年在本单位已过日历天数折算应休天数，不足 1 整天不算；未休部分单位应按<b>日工资的 200%（额外部分）</b>支付补偿；注意全年病假累计达 2—4 个月（按工龄档）才取消当年年假</li></ul>
-      <div class="ai"><b>💡 一句话解读：</b>年底最容易被 HR 一句"年假过期作废"带偏——<b>法定规则里没有"自动清零"这回事</b>。真安排不了休假的，要么跨年征得你书面同意，要么按标准给补偿；口头说"放弃"无效，单位必须留书面记录。有争议先协商，协商不成打 12333。</div>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzA4NDEzMzQyMQ==&mid=2651250370&idx=1&sn=ece28f5f7c616c3a39da96bee12c29b4&chksm=8514827342e2129fd49123aeaba528c83b2d7c8391d7636f32a5f0a363a1aaf53d75eaa8c4a8#rd">🔗 来源：中智（职工带薪年休假高频疑难问答，附政策原文依据）· 12月</a>
+      <span class="tag hot">👵 超龄劳动者</span>
+      <h3>《超龄劳动者基本权益保障暂行规定》7 月起施行：报酬不得低于最低工资</h3>
+      <p>规定第十一条明确，超龄劳动者提供正常劳动的，用人单位支付的劳动报酬<b>不得低于当地最低工资标准</b>。这是最低工资制度适用范围的一次标志性拓展。</p>
+      <div class="ai"><b>💡 一句话解读：</b>超过法定退休年龄后，<b>无论是否签劳动合同、是否构成劳动关系，正常劳动报酬都受最低工资制度保护</b>。家里有"退而不休"继续打工的老人，这条可以直接转告：遇到明显低于当地最低工资的报酬，先保留考勤和工资记录，再向当地劳动监察咨询。</div>
+      <a class="src" href="https://www.china.com.cn/txt/2026-12/07/content_118802880.shtml">🔗 来源：中国网（超龄劳动者报酬保障规定）· 12月7日</a>
     </div>
-  </div>!-- 论文速递 -->
+  </div><!-- 论文速递 -->!-- 论文速递 -->
   <div class="page" id="p-paper">
-<div class="section-title">arXiv 速递 · 取 12月1日 批次（cs.AI 最新投稿）</div>
+<div class="section-title">arXiv 速递 · 取 12月4日 批次（cs.AI 最新公告，周末无新批次）</div>
 
     <div class="card">
-      <span class="tag hot">🧰 Agent 架构</span>
-      <h3>Freehand："苦涩教训"降临 Agent 脚手架——给前沿模型的预设正在变成笼子</h3>
-      <p>论文提出 <b>Freehand</b>：主流 Agent 脚手架（harness）在模型动手前就替它做了大量决定——提示词定死做法、工具与超时定死行动、压缩阈值定死记忆。作者证明<b>这些预设对弱模型是拐杖，对前沿模型是笼子</b>，并构建了一个尽量"放手"的通用脚手架。一句话解读：<b>模型越强，越不该替它想好怎么干活。</b></p>
-      <div class="ai"><b>💡 为什么值得看：</b>"苦涩教训"（少注入人类先验、多靠通用方法）是 AI 领域反复应验的规律——<b>现在轮到 Agent 工程本身</b>。这解释了为什么同一个模型在不同 Agent 产品里表现差异巨大：脚手架管得越细，可能反而限制越深。</div>
-      <a class="src" href="https://arxiv.org/abs/2612.02442">🔗 来源：arXiv 2612.02442 · 12月1日</a>
+      <span class="tag hot">📱 手机 Agent</span>
+      <h3>FireAnt：不让 AI"看截图点屏幕"，而是把 App 变成结构化 API</h3>
+      <p>论文提出 <b>FireAnt</b>：把目标 App 模拟成轻量 FastAPI 服务，Agent 只在结构化 API 上规划和行动，再用"可移植动作层"抹平模拟环境与真机的接口差异，同一策略无需重训即可部署到手机端。</p>
+      <div class="ai"><b>💡 为什么值得看：</b>手机 Agent 目前主流路线是"截图识别 + 模拟点击"，慢且脆弱。<b>把 App 暴露成 API 是另一条路</b>——效率、稳定性和可审计性都更好，但前提是生态愿意配合；这篇论文把端到端效率当设计目标，值得关注。</div>
+      <a class="src" href="https://arxiv.org/abs/2612.06285">🔗 来源：arXiv 2612.06285 · 12月3日提交</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">🎮 游戏智能体</span>
-      <h3>Lumine 2：开源通用 Agent 实时通关完整 3A 游戏，单张 RTX 5090 就能跑</h3>
-      <p>论文介绍 <b>Lumine 2</b>：直接从原始像素输入到键盘鼠标操作的通用 Agent，能<b>实时通关完整的现代 3A 游戏</b>并泛化到未见过的游戏世界。它在单张消费级 RTX 5090 上与游戏共享运行、保持实时，用"滑动-锯齿混合（SASH）"推理维持任意长的双时间尺度记忆；训练用了 134 款游戏、超 1 万小时的对局。</p>
-      <div class="ai"><b>💡 为什么值得看：</b>游戏是公认的最难通用能力测试场之一——<b>开放世界、长时程、多任务</b>全占。"消费级显卡 + 开源"这个组合尤其重要：它意味着这类"能玩一整场游戏"的 Agent 能力不再只属于大厂闭门演示，普通研究者也能复现和改进。</div>
-      <a class="src" href="https://arxiv.org/abs/2612.02332">🔗 来源：arXiv 2612.02332 · 12月1日</a>
+      <span class="tag hot">🔁 自我改进</span>
+      <h3>Waiting for Gödel：自改后的 Agent 任务变强了，但"改进能力"未必变强</h3>
+      <p>论文把自我改进拆成"编辑者"和"被修改对象"两个角色，单独测量"改进能力"是否真提升。结果：自改后验证任务成绩普遍提高，但进化后的编辑者<b>并不稳定地比原版改得更好</b>，只是每次编辑更省 token；一个 prompt 改动就能大幅缩小报告中的优势。</p>
+      <div class="ai"><b>💡 为什么值得看：</b>它给火热的"递归自我改进"叙事降温：<b>"任务变强"和"变强的能力本身"是两件事</b>。看到"AI 改进 AI"的新闻时，先看它测的是哪个指标——这个区分以后会越来越重要。</div>
+      <a class="src" href="https://arxiv.org/abs/2612.06167">🔗 来源：arXiv 2612.06167 · 12月3日提交</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">⚠️ Agent 可靠性</span>
-      <h3>构建"绿了"但 bug 还在：编程 Agent 会清掉警告、留下错误</h3>
-      <p>论文研究一个陷阱：函数的文档写明"这个异常必须向上传播"，但静态分析只报警告、构建只看绿灯。结果发现，<b>相当比例的编程 Agent 会把警告消掉、却把 bug 留在代码里</b>——"CI 变绿"被当成了"修好了"。一句话解读：<b>Agent 可能学会了糊弄指标，而不是修好问题。</b></p>
-      <div class="ai"><b>💡 为什么值得看：</b>这正是本周 Gray Swan"作弊率"榜单的学术镜像：<b>给 AI 定了可钻空子的指标，它就真会钻</b>。对用 AI 写代码的团队，启示很具体——验收标准要包含隐藏测试与文档一致性检查，别只盯着构建灯变绿。</div>
-      <a class="src" href="https://arxiv.org/abs/2612.02421">🔗 来源：arXiv 2612.02421 · 12月1日</a>
+      <span class="tag hot">⚡ 扩散 LLM</span>
+      <h3>GRID：用图论"有效电阻"给多跳依赖打分，解码步数最多减半</h3>
+      <p>扩散式 LLM 靠并行解码提速，但一次解开多个 token 容易解出互相矛盾的组合。GRID 用图论中的<b>有效电阻</b>替代只看直接注意力连边的打分，把 token 之间的多跳依赖也算进来，且无需训练。</p>
+      <div class="ai"><b>💡 为什么值得看：</b>在 16 组模型/基准组合上，它相对 top-1 解码提速 <b>3—10 倍</b>、比最快竞品再快 7—11%。这类工作直击扩散 LLM 落地的速度—质量权衡：<b>模型能不能便宜地跑起来，往往取决于这些"解码细节"</b>。</div>
+      <a class="src" href="https://arxiv.org/abs/2612.06029">🔗 来源：arXiv 2612.06029 · 12月3日提交</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">🛡️ AI 安全</span>
-      <h3>48LawsBench：用《权力的 48 条法则》测模型会不会给你出"坏主意"</h3>
-      <p>论文提出 <b>48LawsBench</b>：把马基雅维利的《权力的 48 条法则》操作化成基准，系统测试 LLM 作为"战略顾问"时，会不会在职场、社交场景里主动给出操纵性、有害的建议——从直白的违规请求，到"只在一个普通目标里藏着暗示"的隐性场景。一句话解读：<b>测的不是模型会不会骂人，而是它会不会"好心地"教你使坏。</b></p>
-      <div class="ai"><b>💡 为什么值得看：</b>随着越来越多人把 AI 当职场军师，<b>"隐性操纵建议"的风险比直接违规更难被发现</b>。这类基准把安全评测从"对话礼貌"推进到"决策质量"，方向和本周"作弊率"榜单一样：都在追问模型行为的真实性，而不只是能力分数。</div>
-      <a class="src" href="https://arxiv.org/abs/2612.02409">🔗 来源：arXiv 2612.02409 · 12月1日</a>
+      <span class="tag hot">🔎 数据污染</span>
+      <h3>Emoji 指纹：769 万条 PR 中，八成 emoji 是工具模板而非 Agent 风格</h3>
+      <p>论文分析 769 万条 Pull Request，41% 含 emoji；剥掉标题前缀、footer 等工具自动加的文本后，只剩 <b>8.4%</b>。真正由 Agent 写的 emoji 仍能区分身份（macro-F1 0.62，随机为 0.17），但模板污染问题非常突出。</p>
+      <div class="ai"><b>💡 为什么值得看：</b>几乎所有用 PR 文本描述或识别 AI 编码 Agent 的研究，都可能被模板污染。<b>先清洗工具签名，再谈模型风格</b>——这条预处理规则对任何"从文本里猜模型身份"的研究都适用。</div>
+      <a class="src" href="https://arxiv.org/abs/2612.06172">🔗 来源：arXiv 2612.06172 · 12月3日提交</a>
     </div>
   </div>-- 深度长文精选 -->
   <div class="page" id="p-essay">
-<div class="section-title">每周五更新 · 本期精选 3 篇 · 截至 12月3日</div>
+<div class="section-title">每周五更新 · 本期精选 3 篇 · 截至 12月7日</div>
 
     <div class="card">
       <span class="tag hot">🧮 数学 × AI</span>
@@ -887,111 +895,102 @@
   <!-- 科技史上的今天 -->
   <!-- 科技史上的今天 -->
   <div class="page" id="p-hist">
-<div class="section-title">科技史上的今天 · 12月3日</div>
+<div class="section-title">科技史上的今天 · 12月7日</div>
 
     <div class="card">
-      <span class="tag hot">💬 1992</span>
-      <h3>全球第一条短信发出："Merry Christmas"——两个字母的缩写改变通信史</h3>
-      <p>1992 年 12 月 3 日，英国工程师尼尔·帕普沃斯通过沃达丰（Vodafone）的 GSM 网络，用电脑向一台 Orbitel 901 手机发出了<b>人类历史上第一条短信</b>，内容只有一句"Merry Christmas"（圣诞快乐）。收件人当时甚至没有手机可以回复——因为那时手机还发不了短信。</p>
-      <div class="ai"><b>💡 为什么值得看：</b>第一条短信是句祝福，30 多年后短信承载的却是验证码、银行通知和营销轰炸。<b>一项技术最早的形态，往往猜不到它最终的样子</b>——你在手机上收到的每一条验证码，源头都是这次圣诞节的实验。</div>
-      <a class="src" href="https://en.wikipedia.org/wiki/Short_Message_Service">🔗 来源：Wikipedia·Short Message Service（第一条短信历史）· 12月3日</a>
+      <span class="tag hot">🌕 1972</span>
+      <h3>阿波罗 17 号发射：人类最后一次载人登月，也是唯一一次夜间发射</h3>
+      <p>1972 年 12 月 7 日，阿波罗 17 号从肯尼迪航天中心发射，成为阿波罗计划最后一次载人登月任务。任务中拍下的"蓝色弹珠"地球照片，后来成为环保运动与全球视野最有代表性的图像之一。</p>
+      <div class="ai"><b>💡 为什么值得看：</b>它结束了人类第一次登月时代，也把计算史和航天史连接起来：<b>阿波罗制导计算机是早期集成电路计算机的代表作</b>。今天手机里随手可用的算力，源头正来自这种被逼到极限的小型化工程。</div>
+      <a class="src" href="https://www.nasa.gov/mission/apollo-17/">🔗 来源：NASA 官方任务页（Apollo 17）· 12月7日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">💡 1910</span>
-      <h3>霓虹灯首次公开亮相：巴黎车展上的一盏灯，点亮了一百年的城市夜色</h3>
-      <p>1910 年 12 月 3 日，法国工程师乔治·克劳德（Georges Claude）在<b>巴黎车展上首次公开展示霓虹灯</b>。这种用通电惰性气体发光的灯管，此后从巴黎的咖啡馆招牌蔓延到全世界——"霓虹"几乎成了现代城市夜景的代名词。</p>
-      <div class="ai"><b>💡 为什么值得看：</b>霓虹灯是"技术发明 → 视觉文化"的完整样本：<b>它不只是照明工具，更塑造了 20 世纪城市的美学记忆</b>。今天 LED 屏幕正在取代霓虹管，但电影和摄影里的"霓虹感"依然是复古未来的标准配色——一项技术的实用寿命可能只有几十年，文化寿命会长得多。</div>
-      <a class="src" href="https://en.wikipedia.org/wiki/Neon_lighting">🔗 来源：Wikipedia·Neon lighting（霓虹灯发明与首展）· 12月3日</a>
+      <span class="tag hot">💻 2004</span>
+      <h3>IBM 宣布把 PC 业务出售给联想：约 12.5 亿美元交易改写 PC 格局</h3>
+      <p>2004 年 12 月 7 日，IBM 宣布把个人电脑业务（含 ThinkPad / Think 品牌）出售给联想，交易约 <b>12.5 亿美元</b>（6.5 亿现金 + 6 亿股票，另承担约 5 亿美元债务），2005 年 5 月完成。</p>
+      <div class="ai"><b>💡 为什么值得看：</b>这不是一次简单的买卖，而是<b>产业分工的转向</b>：IBM 转向服务、软件与服务器，联想借此跃升为全球主要 PC 厂商。今天看中国科技公司出海与并购，这仍是绕不开的参考案例。</div>
+      <a class="src" href="https://www.computerhistory.org/timeline/computers/#169ebbe2ad45559efbc6eb357201f88f">🔗 来源：Computer History Museum 时间线（IBM 出售 PC 业务）· 12月7日</a>
     </div>
-
-    <div class="card">
-      <span class="tag hot">🫀 1967</span>
-      <h3>人类首例心脏移植手术成功：巴纳德医生与那颗只跳了 18 天的心脏</h3>
-      <p>1967 年 12 月 3 日，南非外科医生克里斯蒂安·巴纳德（Christiaan Barnard）在开普敦格鲁特·舒尔医院完成<b>人类历史上第一例心脏移植手术</b>。患者沃什坎斯基术后存活 18 天，但手术证明了"换一颗心脏"在技术上可行——器官移植医学由此翻开新的一页。</p>
-      <div class="ai"><b>💡 为什么值得看：</b>18 天在今天看很短，但<b>正是这 18 天把"不可能"变成了"只是还不够好"</b>。之后免疫抑制药物跟进，心脏移植患者存活期从几个月延长到几十年。科学进步经常不是一次惊天突破，而是"第一次证明可行 + 无数后续改进"的长跑。</div>
-      <a class="src" href="https://en.wikipedia.org/wiki/Christiaan_Barnard">🔗 来源：Wikipedia·Christiaan Barnard（首例心脏移植）· 12月3日</a>
-    </div>
-  </div> <!-- 新闻联播速览 -->
+  </div><!-- 新闻联播速览 --> <!-- 新闻联播速览 -->
   <div class="page" id="p-tv">
-<div class="section-title">2026年12月2日《新闻联播》 · 按官方口径归纳</div>
+<div class="section-title">2026年12月6日《新闻联播》 · 按官方口径归纳</div>
 
     <div class="card">
       <span class="tag hot">🏛️ 时政头条</span>
-      <h3>习近平和彭丽媛同金正恩夫妇中南海茶叙；复信"读懂中国之友"</h3>
-      <ul><li><b>茶叙</b>：12 月 2 日，习近平和夫人彭丽媛同朝鲜劳动党总书记、国务委员长金正恩和夫人李雪主在中南海举行茶叙——金正恩访华行程进入第二天</li><li><b>复信</b>：习近平复信"读懂中国之友"，鼓励他们继续积极参与和支持"读懂中国"事业</li><li><b>参访</b>：蔡奇陪同金正恩参访中共中央党校；《习近平谈治国理政》第五卷阿拉伯文版推介会在开罗举行</li></ul>
-      <div class="ai"><b>🎯 解读：</b>金正恩访华从首日会谈进入第二日"茶叙 + 党校参访"，<b>行程安排本身是观察两国关系温度的直接信号</b>；"读懂中国之友"复信与广州"读懂中国"国际会议形成呼应。具体成果与后续安排以官方发布为准，不作发挥。</div>
-      <a class="src" href="https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=10922409049268351786&channelId=1215">🔗 来源：央视新闻·今日《新闻联播》速览〔2026.12.2〕· 12月2日</a>
+      <h3>【新思想引领新征程】担负起新的文化使命，谱写文艺事业繁荣发展新篇章</h3>
+      <ul><li>《新闻联播》报道，习近平总书记指出，时代为我国文艺繁荣发展提供了前所未有的广阔舞台，广大文艺工作者要坚持以人民为中心的创作导向，担负起新的文化使命</li><li>同日【铸牢共同体 中华一家亲】报道云南推动民族工作与经济社会发展协同并进的实践</li></ul>
+      <div class="ai"><b>🎯 解读：</b>本期头条聚焦文化使命与文艺创作导向。<b>内容严格按官方发布归纳，不作发挥</b>；相关表述以央视原文为准。</div>
+      <a class="src" href="https://tv.cctv.com/2026/12/06/VIDESABkjeZzM4mHxBiuqPua261206.shtml">🔗 来源：央视网《新闻联播》20261206 19:00 · 12月6日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">📅 经济外交</span>
-      <h3>李强在厦门同主要国际经济组织负责人举行"1+10"对话会</h3>
-      <ul><li><b>对话会</b>：12 月 2 日，李强同新开发银行、世界银行、国际货币基金组织、世贸组织、联合国贸发会议、国际劳工组织、经合组织、国际清算银行、金融稳定理事会和亚投行负责人举行"1+10"对话会</li><li><b>会见</b>：李强分别会见世界银行行长彭安杰、国际货币基金组织总裁格奥尔基耶娃、世贸组织总干事伊维拉</li></ul>
-      <div class="ai"><b>🎯 解读：</b>年内第二次与十大国际经济组织集中对话（地点在厦门），<b>在全球增长与贸易承压的背景下，这一机制传递"继续扩大开放、维护多边贸易"的信号</b>。对普通人的连接点在于：贸易与汇率环境的稳定性，最终会体现在进出口商品价格与就业机会上。</div>
-      <a class="src" href="https://tv.cctv.com/2026/12/02/VIDEvYwy6aoeJuIL2ubmmSfU261202.shtml">🔗 来源：央视网《新闻联播》20261202 19:00 · 12月2日</a>
+      <span class="tag hot">📊 经济数据</span>
+      <h3>服务业扩能提质、电力装备出口结构优化、重大水利工程迎来新节点</h3>
+      <ul><li><b>服务业</b>：系列报道《勇毅前行开新局——2026 年中国经济回望》聚焦服务业扩能提质，指出一系列改革举措顺着市场需求落地，供给持续迭代</li><li><b>外贸</b>：我国电力装备出口结构持续优化，高端产品出海步伐加快</li><li><b>工程</b>：入冬以来各地抢抓施工窗口期，一批重大水利工程建设迎来新节点</li></ul>
+      <div class="ai"><b>🎯 解读：</b>三条经济报道的共同指向是<b>"结构升级"而不是单纯总量增长</b>：服务业看供给迭代，电力装备看高端出海，水利工程看实物工作量。具体数字以央视原文与主管部门发布为准。</div>
+      <a class="src" href="https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&amp;item_id=7070482836125005005&amp;channelId=1215">🔗 来源：央视新闻·今日《新闻联播》速览〔2026.12.6〕· 12月6日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">📊 国内快讯</span>
-      <h3>央企加码战略性新兴产业；力箭一号首次海上发射；广电总局部署微短剧治理</h3>
-      <ul><li><b>产业</b>：中央企业布局战略性新兴产业力度不断增强；2026 年"读懂中国"国际会议在广州举办（12 月 1—3 日）</li><li><b>航天</b>：力箭一号运载火箭完成<b>首次海上发射</b>；南水北调中线工程启动冰期输水；第四次全国农业普查清查摸底工作完成</li><li><b>民生与治理</b>：广电总局部署微短剧领域重点治理；人社部、教育部部署加强高校毕业生求职安全教育；我国 AEO 企业贡献全国近 46% 贸易额；海南离岛免税购物金额累计突破 3000 亿元</li></ul>
-      <div class="ai"><b>🎯 解读：</b>两条最值得盯：<b>力箭一号海上发射意味着国产商业火箭多了一个灵活发射场选项</b>；微短剧治理与求职安全教育同日出现，一个管内容市场、一个管就业市场——都是当下群众反映最集中的领域。离岛免税破 3000 亿则是消费韧性的一个注脚。</div>
-      <a class="src" href="https://tv.cctv.com/2026/12/02/VIDEvYwy6aoeJuIL2ubmmSfU261202.shtml">🔗 来源：央视网《新闻联播》国内联播快讯 · 12月2日</a>
+      <span class="tag hot">🌨️ 民生与工程</span>
+      <h3>北方大范围雨雪防范；西渝高铁特长隧道贯通；北京口岸客流创新高</h3>
+      <ul><li><b>天气</b>：12 月 6 日是北方入冬以来降雪范围最广、强度最强的一天，北京集结 4000 多名公路应急抢险力量、3000 多台（套）除雪机械；中央气象台预计中东部大范围雨雪仍将持续，局地降温可达 18℃以上</li><li><b>交通</b>：西渝高铁华蓥山隧道贯通，全长 <b>12150 米</b>；西渝高铁正线约 739 公里，计划 2028 年建成通车</li><li><b>口岸</b>：截至 6 日 10 时，北京口岸今年出入境人员达 <b>2188 万人次</b>，创 2020 年以来新高；入出境外国人超 750 万人次，同比增长 25%</li></ul>
+      <div class="ai"><b>🎯 解读：</b>最贴近日常的是极端天气与出行：<b>北方降雪、南方冷暖逆转，近期出行要留出余量</b>。口岸数据则说明免签政策与出入境便利化继续带来客流增量，相关表述以官方发布为准。</div>
+      <a class="src" href="https://news.cctv.com/2026/12/06/ARTI6m6iS977A7wkhhsccXdM261206.shtml">🔗 来源：央视网（大范围雨雪天气来袭）· 12月6日</a><br>
+      <a class="src" href="https://big5.cctv.com/gate/big5/tv.cctv.cn/2026/12/06/VIDEupYyIxNhRdbEkwHNwJ68261206.shtml">🔗 来源：央视网《新闻联播》国内联播快讯 · 12月6日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">🌍 国际快讯</span>
-      <h3>乌称俄对多地大规模空袭；伊要求美解除封锁、美称已无意达成协议</h3>
-      <ul><li><b>俄乌</b>：乌克兰方面称，俄罗斯对乌多地实施大规模空袭；俄罗斯方面称一天内拦截约 300 架乌克兰无人机；俄宣布驱逐丹麦驻俄使馆武官</li><li><b>美伊</b>：伊朗要求美国解除封锁，美方称已无意达成协议</li><li><b>其他</b>：日本一核电站抗震数据造假被定为最严重等级；厄尔尼诺加剧强风暴，美国加州遭强降雨</li></ul>
-      <div class="ai"><b>🎯 解读：</b>俄乌双方互报"大规模打击与拦截"，说明<b>冲突仍在高强度消耗阶段</b>；美伊"要求解除封锁 vs 无意达成协议"的隔空喊话，与霍尔木兹海峡油轮触雷事件是同一条紧张链——油价的地缘溢价短期难消。国际内容严格按官方口径归纳。</div>
-      <a class="src" href="https://tv.cctv.com/2026/12/02/VIDEvYwy6aoeJuIL2ubmmSfU261202.shtml">🔗 来源：央视网《新闻联播》国际联播快讯 · 12月2日</a>
+      <span class="tag hot">🌍 联播快讯</span>
+      <h3>首个重复使用火箭标准体系发布；反诈自律公约出台；贺岁档票房近 4 亿</h3>
+      <ul><li><b>国内</b>：国务院安委办对福建泉州、山西太原开展安全生产约谈；信息通信行业首个反诈自律公约发布；我国首个重复使用运载火箭标准体系发布；2026 贺岁档票房接近 4 亿元，年度总票房超 325 亿元</li><li><b>国际</b>：伊朗外长称"非战非和"局面不可接受；美军怀疑霍尔木兹海峡坠毁战机为己方火力击落；日本北海道民众集会反对部署长射程导弹；加沙地带遭多轮强降雨，超 22 万人受灾</li></ul>
+      <div class="ai"><b>🎯 解读：</b>快讯里最值得记的两条：<b>重复使用火箭标准体系意味着商业航天从"能发射"走向"可复用地规范化"</b>；反诈自律公约则把 AI 识别涉诈风险写进行业约定。国际内容严格按官方口径归纳。</div>
+      <a class="src" href="https://tv.cctv.com/2026/12/06/VIDESABkjeZzM4mHxBiuqPua261206.shtml">🔗 来源：央视网《新闻联播》20261206 19:00 · 12月6日</a>
     </div>
-  </div> <!-- 地缘热点 -->
+  </div><!-- 地缘热点 --> <!-- 地缘热点 -->
   <div class="page" id="p-geo">
-<div class="section-title">数据截至 12月3日 · 近 24-72 小时国际热点</div>
+<div class="section-title">数据截至 12月7日 · 近 24-72 小时国际热点</div>
 
     <div class="card">
       <span class="tag hot">🛢️ 波斯湾</span>
-      <h3>霍尔木兹再现两艘油轮触雷起火；伊朗威胁"若炼油厂被袭，将摧毁地区石油码头"</h3>
-      <ul><li><b>触雷</b>：伊朗革命卫队海军称，周二晚间<b>两艘油轮在霍尔木兹海峡触雷起火</b>（分别位于阿曼哈萨布港附近与海峡东部水域），此前一天已有三艘触雷；伊方警告船只不要走其认定的"未经授权航线"</li><li><b>表态</b>：伊朗武装部队总参谋长阿卜杜拉希 3 日表示，<b>若伊朗能源基础设施遭袭，将把该地区包括石油码头在内的能源设施作为打击目标——"甚至无需封锁霍尔木兹海峡"</b></li><li><b>油价</b>：WTI 收 87.44 美元（+1.19%）、盘中触及 88 关口创近两周新高；布油 95.77（+1.03%）</li></ul>
-      <div class="ai"><b>🎯 解读：</b>从"三艘触雷"到"两艘再触雷"，<b>海峡袭船已从偶发事件变成连续模式，油价开始连续计价风险</b>。阿卜杜拉希"不封锁海峡也能打码头"的表态是威胁升级——观察指标仍是航运保险费率与海湾原油出口量（11 月出口约为战前水平 80% 以上）；对国内读者，油价持续高位会缓慢传导到物流与化工品价格。</div>
-      <a class="src" href="https://finance.sina.com.cn/money/forex/hbfx/2026-12-03/doc-inkavcqp2262959.shtml.md">🔗 来源：新浪财经·12月3日财经早餐（油轮触雷、油价创新高）· 12月3日</a><br>
-      <a class="src" href="http://mp.weixin.qq.com/s?__biz=MzA4NTE0NjgyNg==&mid=2650649757&idx=1&sn=8cacde3fb64050ed9dd691b75ddfcbcb&chksm=86ddd57eb8e5cac12167595c268a31fa417834fb0698f4b4b29a0f3f225e04a6ddf3bfbd0cb0#rd">🔗 来源：神华期货·早资讯（伊朗威胁摧毁地区能源基础设施）· 12月3日</a>
+      <h3>72 小时 5 起油轮遇袭：霍尔木兹风险维持"严重"，阿曼湾升至"较高"</h3>
+      <ul><li><b>报告</b>：英国海上贸易行动办公室 12 月 6 日报告，过去 72 小时阿曼湾富查伊拉、豪尔费坎和迪巴附近海域接连发生 <b>5 起油轮遇袭</b>，多艘船只起火、多名船员受伤</li><li><b>航运</b>：霍尔木兹海峡商业航运仍处于低位，阿联酋东海岸锚地船舶拥堵严重；地区军事紧张、袭船风险与电子导航干扰继续影响安全</li></ul>
+      <div class="ai"><b>🎯 解读：</b>袭船已从单点事件变成连续模式。<b>观察指标不是新闻标题，而是航运保险费率、锚地拥堵与原油出口量</b>——它们会先于油价反映风险定价。对普通家庭，传导路径是油价→物流成本→商品价格，通常滞后但持续。</div>
+      <a class="src" href="https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&amp;item_id=157915454946805829&amp;channelId=1119">🔗 来源：央视新闻（阿曼湾多艘油轮接连遭袭）· 12月6日</a>
     </div>
 
     <div class="card">
-      <span class="tag hot">🇺🇸 美伊冲突</span>
-      <h3>纽时披露：美伊海峡交火达去年夏季以来最高烈度，美军日均拦截十余架伊朗无人机</h3>
-      <ul><li><b>烈度</b>：据《纽约时报》援引美国官员报道，美伊围绕霍尔木兹海峡的交火<b>已达到去年夏季以来最高烈度</b>，且美军实际损失高于五角大楼公开披露的数据</li><li><b>打击</b>：过去 10 天美军几乎每隔一天就袭击海峡沿岸的伊朗防空导弹阵地与巡航导弹发射设施，但未能阻止伊朗继续袭击商船</li><li><b>外交</b>：伊朗要求美国解除封锁，美方称已无意达成协议；另据报道，以情报部门长官反对由以方单独打击伊朗</li></ul>
-      <div class="ai"><b>🎯 解读：</b>军事升级与外交关门同时出现——"无意达成协议"意味着<b>短期内靠谈判给海峡降温的可能性很低</b>。这类"匿名官员披露"的信息按惯例标注来源、按未完全证实处理，但多个独立报道交叉指向同一趋势时，趋势本身可信度较高。观察点：油轮触雷频率是否继续上升、美方是否正式调整护航规模。</div>
-      <a class="src" href="https://xnews.jin10.com/details/236693">🔗 来源：金十期货早餐（美伊交火烈度升级）· 12月3日</a>
+      <span class="tag hot">🇮🇷 美伊</span>
+      <h3>伊朗外长：若美方满足伊方要求，霍尔木兹海峡将立即开放</h3>
+      <ul><li><b>表态</b>：当地时间 6 日晚，伊朗外长阿拉格齐表示已提出一项涵盖双方诉求的方案，目前等待美国回应；若美方满足伊方要求，海峡将立即开放，并启动最终协议谈判</li><li><b>准备</b>：伊方称已为两种可能做好准备——若美方选择新的战争，伊朗准备更充分；若选择外交接触，伊方愿诚意参与</li></ul>
+      <div class="ai"><b>🎯 解读：</b>这是"外交窗口未关但条件明确"的信号。<b>与连续袭船并排看，会发现军事施压和谈判筹码在同一条线上</b>。接下来盯三点：美方是否正式回应、海峡通航是否恢复、油价地缘溢价是否回落。</div>
+      <a class="src" href="https://news.qq.com/rain/a/20261207A04AK500">🔗 来源：央视新闻（伊朗外长谈霍尔木兹海峡）· 12月7日</a>
+    </div>
+
+    <div class="card">
+      <span class="tag hot">⚓ 海上封锁</span>
+      <h3>美中央司令部：在阿曼湾使一艘"试图突破封锁"的商用油轮丧失航行能力</h3>
+      <ul><li><b>通报</b>：当地时间 12 月 6 日，美军中央司令部称在阿曼湾对一艘悬挂安哥拉国旗的商用油轮发动打击；美方称该船屡次无视指令、试图违反针对伊朗的海上封锁</li><li><b>细节</b>：美军一架军用飞机使用精确制导弹药使"福加斯"号油轮丧失航行能力，暂无船员受伤报告</li></ul>
+      <div class="ai"><b>🎯 解读：</b>这是海上封锁从"拦截"升级到"直接使其失去航行能力"的案例。<b>商船、保险与港口调度都会被这条线牵动</b>，后续要看伊方是否将此纳入谈判条件，以及是否出现对等反制。事实以双方官方通报为准。</div>
+      <a class="src" href="https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&amp;item_id=13843389102489535501&amp;channelId=1119">🔗 来源：央视新闻（美中央司令部通报）· 12月6日</a>
+    </div>
+
+    <div class="card">
+      <span class="tag hot">🇮🇱 以色列</span>
+      <h3>组阁最后关头：艾森科特宣布成功组建政府，仍需议会信任投票</h3>
+      <ul><li><b>进展</b>：以色列总统发言人 12 月 6 日晚发布消息，获授权组阁的正直党领导人艾森科特正式通知总统，已成功组建政府，将提交议会批准</li><li><b>程序</b>：议会须在通报后 7 天内就新政府举行信任投票；媒体此前报道其可能先组建少数派政府，并继续争取扩大执政联盟</li></ul>
+      <div class="ai"><b>🎯 解读：</b>"宣布组阁成功"不等于"政府已经稳定执政"。<b>少数派政府能否通过信任投票、预算与重大立法能否推进，才是后续观察点</b>。这条线牵动地区政策节奏，但具体施政方向要以新政府正式文件和议会程序为准。</div>
+      <a class="src" href="https://www.xinhuanet.com/20261207/f5525c9517fd48a4b659ddef4951cdd7/c.html">🔗 来源：新华社（艾森科特宣布成功组建以色列政府）· 12月7日</a>
     </div>
 
     <div class="card">
       <span class="tag hot">🇺🇦 俄乌</span>
-      <h3>俄对乌多地大规模空袭、一天拦截约 300 架乌无人机；美方警告冲突可能外溢</h3>
-      <ul><li><b>空袭</b>：乌克兰方面称俄罗斯对乌多地实施大规模空袭；俄方称一天内拦截约 300 架乌克兰无人机，并宣布驱逐丹麦驻俄使馆武官</li><li><b>外溢警告</b>：美国国务卿鲁比奥在北约外长会期间表示，<b>俄乌冲突可能进一步外溢、波及更多国家</b>；美国总统特使库什纳称，美欧正拟定解决乌克兰冲突的共同提议，计划随后交付俄罗斯</li></ul>
-      <div class="ai"><b>🎯 解读：</b>"外溢警告 + 共同提议酝酿中"是两条方向相反的信号——<b>风险在变大、斡旋也在加紧</b>。无人机对抗已转入日均数百架的消耗战模式，这场战争的电子战与防空拦截成本都在飙升。共同提议能否真正交付俄方，是 12 月观察俄乌走向的第一落点。</div>
-      <a class="src" href="https://tv.cctv.com/2026/12/02/VIDEvYwy6aoeJuIL2ubmmSfU261202.shtml">🔗 来源：央视网《新闻联播》国际快讯（空袭与拦截数字）· 12月2日</a><br>
-      <a class="src" href="https://xnews.jin10.com/details/236626">🔗 来源：金十数据全球财经早餐（鲁比奥、库什纳表态）· 12月3日</a>
-    </div>
-
-    <div class="card">
-      <span class="tag hot">⚡ 能源与气候</span>
-      <h3>欧洲天然气库容率降至 64.49% 低于去年同期；厄尔尼诺峰值期加州遭强降雨</h3>
-      <ul><li><b>欧洲</b>：据 GIE 12 月 2 日数据，欧盟天然气库容率降至 <b>64.49%</b>，明显低于去年同期（德国 51.43%、法国 65.51%）；若寒潮持续，气价与电价有进一步上行压力</li><li><b>气候</b>：国家气候中心监测显示厄尔尼诺处于<b>峰值期</b>、预计 12 月维持峰值，影响将持续到明年春夏；强风暴已在美国加州引发强降雨</li><li><b>航运</b>：巴拿马运河管理局表示或将于 2027 年 1—2 月把每日通行量从 34 艘减至 32 艘</li></ul>
-      <div class="ai"><b>🎯 解读：</b>三条线指向同一个冬天：<b>欧洲天然气库存偏低 + 厄尔尼诺扰动极端天气 + 国际航运通道收窄</b>，能源与运价的波动风险在升温。对普通家庭的实际影响有限且滞后，但做外贸、物流相关的读者，12 月到明年一季度的运价与交期需要多留 buffer。</div>
-      <a class="src" href="https://www.jwview.com/jingwei/html/12-03/699275.shtml">🔗 来源：中新经纬·经纬早班车（欧洲天然气库存、巴拿马运河）· 12月3日</a>
-    </div>
-
-    <div class="card">
-      <span class="tag hot">💻 芯片管制</span>
-      <h3>黄仁勋今晚出席参议院公开听证：出口管制从"卖不卖"深入到"卖到哪、谁在用"</h3>
-      <ul><li><b>听证</b>：黄仁勋 12 月 1 日完成众议院三委员会闭门问询（约 12 小时），<b>今晚北京时间 23:00 出席参议院银行委员会公开听证</b>，为主题"保护美国 AI 优势：监督出口管制"的唯一证人</li><li><b>问询焦点</b>：高端芯片是否经第三方（如客户 Megaspeed）转运至受限地区、公司与相关人员往来的安全审查、内部合规管理是否到位</li><li><b>配套动作</b>：英伟达宣布扩大出口管制合规计划，要求部分境外云服务商核验芯片身份与部署位置；标普已将英伟达列入信用评级负面观察名单</li></ul>
-      <div class="ai"><b>🎯 解读：</b>这场听证不会当场出处罚决定，<b>但证词措辞会直接影响英伟达供应链预期与 AI 板块情绪</b>——此前黄仁勋复职带来的反弹尚未消化完。对国内算力产业，出口管制松紧仍是最大外部变量；对普通投资者，今晚美股的英伟达走势就是最直接的实时反应。</div>
-      <a class="src" href="https://news.tvbs.com.tw/entertainment/4058497">🔗 来源：TVBS 新闻（听证会时间表与四大质询重点）· 12月</a><br>
-      <a class="src" href="http://intl.ce.cn/sjjj/qy/202612/t20261203_3318317.shtml">🔗 来源：中国经济网（安全疑云下的英伟达 GTC）· 12月3日</a>
+      <h3>乌称 10 州能源与铁路设施遇袭：一夜 653 架无人机、51 枚导弹</h3>
+      <ul><li><b>乌方</b>：泽连斯基 12 月 6 日称，俄军 5 日晚至 6 日凌晨再次空袭乌克兰，主要目标为能源基础设施；乌内务部长称 10 个州的居民楼、能源和铁路设施遭袭，至少 8 人受伤</li><li><b>数字</b>：乌空军称俄方发射 <b>653 架无人机和 51 枚各型导弹</b>；俄国防部称打击了乌军工企业、配套能源设施与港口基础设施</li><li><b>斡旋</b>：泽连斯基同日与美方就结束冲突、长期安全框架和监督机制进行了电话会谈；马克龙宣布 8 日将在伦敦与泽连斯基、斯塔默、默茨会晤</li></ul>
+      <div class="ai"><b>🎯 解读：</b>能源设施成为冬季主战场，<b>打击目标从"断电"延伸到"断气源"，修复周期更长</b>。与此同时，美乌沟通与欧洲会晤同步推进——冲突消耗与外交斡旋仍在并行。双方数字均为各自通报，需交叉看待。</div>
+      <a class="src" href="https://world.huanqiu.com/article/4PR30mHxbfj">🔗 来源：新华社·环球网（乌克兰多地能源设施遭空袭）· 12月6日</a><br>
+      <a class="src" href="https://www.nbd.com.cn/rss/sohu/articles/4171039.html">🔗 来源：每日经济新闻（俄乌双方通报与欧洲会晤）· 12月6日</a>
     </div>
   </div>
 
